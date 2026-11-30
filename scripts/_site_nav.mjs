@@ -31,6 +31,8 @@ const sidecar = read(`public/data/quiz_${SESSION}.es.json`);
 // The classroom link text lives with the rest of the classroom copy, under the
 // same approval rule (build_classroom_page.mjs refuses unapproved Spanish).
 const classroom = read('i18n/classroom.json');
+// Likewise the about page's link (build_about_page.mjs refuses unapproved Spanish).
+const about = read('i18n/about.json');
 
 export const billSlug = (billId) => billId.toLowerCase().replace(/\s+/g, '-');
 export const billPath = (billId, lang) => `${lang === 'es' ? 'proyecto' : 'bill'}/${billSlug(billId)}`;
@@ -135,6 +137,7 @@ const FOOT = {
       ['/quiz', 'The quiz'], ['/districts', 'Find your representative'], ['/bills', 'The bills'],
       ['/charts', 'Charts'], ['/fact-sheet', 'One-page fact sheet'],
       ['/open-data', 'Download the data'], ['/classroom', classroom['cls.footLink'].en],
+      ['/about', about['ab.footLink'].en],
     ],
   },
   es: {
@@ -144,6 +147,7 @@ const FOOT = {
       ['/es/cuestionario', 'El cuestionario'], ['/distritos', 'Encuentre a su representante'], ['/proyectos', 'Los proyectos'],
       ['/graficas', 'Gráficas'], ['/hoja', 'Hoja informativa de una página'],
       ['/open-data', 'Descargar los datos (en inglés)'], ['/maestros', classroom['cls.footLink'].es],
+      ['/acerca', about['ab.footLink'].es],
     ],
   },
 };

@@ -1,1481 +1,1489 @@
 {
   "_meta": "The day each static page last changed, keyed by path, with the SHA-256 of its committed HTML. Written by the build (scripts/_page_dates.mjs) and read for the sitemap lastmod. Do not edit by hand.",
   "pages": {
+    "/about": {
+      "sha": "ec760327300d898ebf05f3cde8b10ae0db963ff23260fe4b1877acb7337ebb93",
+      "date": "2026-11-30"
+    },
+    "/acerca": {
+      "sha": "c2489f54706e7756f21af46ec2ff78bc10be382d785ae0f7972250d6d62daab5",
+      "date": "2026-11-30"
+    },
     "/bill/sb-2": {
-      "sha": "4ea932b4b8afd414ec1a798e003d87d50a4f82a990d745024c41993d46e9ad03",
-      "date": "2026-11-25"
+      "sha": "cdd7666d6cd98a57001f890eb62a4569b1e367857a59cd29ebe20c0638847b5f",
+      "date": "2026-11-30"
     },
     "/bill/sb-3": {
-      "sha": "8f891e4eaaf1215942af2a728d4e1831236a3abc07f5f4e03cbe1d201406134f",
-      "date": "2026-11-25"
+      "sha": "41f7bf556db00287974aacdd793f14bf8e9c81e291793753fb98c3f01943642d",
+      "date": "2026-11-30"
     },
     "/bill/sb-5": {
-      "sha": "b61d9328d86841f64196690d8d2dbbfd1b37d049f1c9673a81a9e45a087968c4",
-      "date": "2026-11-25"
+      "sha": "ec86f7e86a11c67d2220799cfaa181137d36f4384cbc6445a3beeadd79df04e4",
+      "date": "2026-11-30"
     },
     "/bill/sb-6": {
-      "sha": "d0886833c71320abfeff88b6e408b76fc05128132078bcca0f8605c62cdb6451",
-      "date": "2026-11-25"
+      "sha": "d84699929a81ac91441dd613f97b9244d39fdb9529d53affdf42e1b30dde8879",
+      "date": "2026-11-30"
     },
     "/bill/sb-8": {
-      "sha": "61c488ed4d4c918f112dc626d4628db7d370b65967700c4c7fbb3a0262935c4c",
-      "date": "2026-11-25"
+      "sha": "a89584baabd144139a4facb145d164a21782d921ec6111f6829b1d630835161a",
+      "date": "2026-11-30"
     },
     "/bill/sb-10": {
-      "sha": "105825aab1f860cf36dc8ff708d1db3fc9ec41f0538731e2f76270e36219c1d6",
-      "date": "2026-11-25"
+      "sha": "a1c7cb4b2a4447e4dca430aa2dfe93530c78dcdfe2e93293e3e1c411f2371841",
+      "date": "2026-11-30"
     },
     "/bill/sb-14": {
-      "sha": "446385e81c36693a6abe5f781e5f719e264ebae1cbeaeb748d868a5c26ea8afb",
-      "date": "2026-11-25"
+      "sha": "9003fda0595855dfe89ebb2edab1fe92f569d02853eb67ba8ebc662bc55d4f24",
+      "date": "2026-11-30"
     },
     "/bills": {
-      "sha": "06d01004edcf9e7845d58ff20acdb0b5359ae36b458dbef7c4ddb4bd2edd4d83",
-      "date": "2026-11-25"
+      "sha": "b8e0b46684de23e7f959f86a7f6287c0ea92962a75bb2bc9dc9c39dfbc201a83",
+      "date": "2026-11-30"
     },
     "/charts": {
-      "sha": "cc6efdc361b48fdc8b9530153ce8e6ccff7449076447850877380874a331106b",
-      "date": "2026-11-25"
+      "sha": "ecb95231aa67a4ab36a0ae2b443fda5cba1d706a095d7627edf8dd325ee67bac",
+      "date": "2026-11-30"
     },
     "/classroom": {
-      "sha": "2c7e2b46a269a343edef2159aeb2ae7ea1214b0a81bea9b01b0e79f9b3110be5",
-      "date": "2026-11-25"
+      "sha": "808a66ea6832679e33f3f4cea8274e75f1bad6040e96dfae1bcd0b36ed05ecb1",
+      "date": "2026-11-30"
     },
     "/contienda/gobernador": {
-      "sha": "7b351a06eac5e205285f281cdaae29ac8527f4588ab258730bacc7bc94aaadde",
-      "date": "2026-11-25"
+      "sha": "fe50720c9d16ce2e466886e665dc838651bb92890c9e0dc84b7bcdbb3444e18f",
+      "date": "2026-11-30"
     },
     "/contienda/senado": {
-      "sha": "c2e9d43b266df6b4e71335c70c517990f91f9e25a04865fb2914664f60280e03",
-      "date": "2026-11-25"
+      "sha": "3ea53e0cc53b15d2f5731817cbaf9440cc2f34fd026edbbf2a901e20f2d1057e",
+      "date": "2026-11-30"
     },
     "/contienda/vicegobernador": {
-      "sha": "d762da5eb73663e5ef9257a01d896d220bb584cada010daac68cf42a8afe9388",
-      "date": "2026-11-25"
+      "sha": "b50a2b1c15ccf22393c27e7b142adeed731b3783f2af47b09787021d215dc12b",
+      "date": "2026-11-30"
     },
     "/district/1": {
-      "sha": "31b15bd1cc4acb914f9fb40353e71ba8f14dbdefa98afc1b5a724720bc7dad7d",
-      "date": "2026-11-25"
+      "sha": "e1d8b89b22e9af5686b85fbbad371f529fedc15a99f25ddcadc47e98a947fd26",
+      "date": "2026-11-30"
     },
     "/district/2": {
-      "sha": "5059259c7a128eb5a8bea1bb86a16bffad10e5fba8425726bb1b93e3a4bea8bb",
-      "date": "2026-11-25"
+      "sha": "4b24c6f010f2982bdfa9145842bf66727065bbee70e100fc6fa8034f38960aea",
+      "date": "2026-11-30"
     },
     "/district/3": {
-      "sha": "f4fb12fc5c4ef5c2824ffab2efc6d8ee548e5ea4841b7a3b112242e52b003143",
-      "date": "2026-11-25"
+      "sha": "7ed041382deccd2381f2c3ef3e84acce995e9078eeaab1352ba06168dedb8332",
+      "date": "2026-11-30"
     },
     "/district/4": {
-      "sha": "3b8eeed5aa2450b071fb3de0af1ecb7195cd630eb9ba5c803f8f591ba69efa25",
-      "date": "2026-11-25"
+      "sha": "b790c7c80bffe07d6ab3e5f8c9d6b8b8e33174e707143ae0ca34b26fe8670b83",
+      "date": "2026-11-30"
     },
     "/district/5": {
-      "sha": "0441a3142eef51d4ea979d15311932439614ff4e50ecea1bcdc3b097e961064a",
-      "date": "2026-11-25"
+      "sha": "aebe1fefeaa2e3728e54480bbcb8e58bafff6f22e94223141744caee71f5c5f6",
+      "date": "2026-11-30"
     },
     "/district/6": {
-      "sha": "ef961d34a7f594008d32d0d4dc9ab6a2becfe21d8b41192c11181aeac35197fc",
-      "date": "2026-11-25"
+      "sha": "a8c666025984a7c3928cfe52b11652ec3f4526b6c30944baea8e69ba0865bd1a",
+      "date": "2026-11-30"
     },
     "/district/7": {
-      "sha": "26c96dae2947a878d07bbe97b4d24ab9f37759edd98d15e095f2abdb6c3255c3",
-      "date": "2026-11-25"
+      "sha": "78d183c9e82f5a68dc0e6ac80dd02ce2356397b6659347725ac4838f25159cc1",
+      "date": "2026-11-30"
     },
     "/district/8": {
-      "sha": "e718bb99b5365ff4299aef285b570ff79b8831ca93f970509249c942a024e01b",
-      "date": "2026-11-25"
+      "sha": "1518d75c10aba40aebba479599371974b7ab82c425376f25327ee2312bdf8cc8",
+      "date": "2026-11-30"
     },
     "/district/9": {
-      "sha": "ab818e2ad574ad3e29289bb1b43f60459acc99e3a5cc07f0a7cb3d3585da4d56",
-      "date": "2026-11-25"
+      "sha": "472094b9b501736c2cd529f0554c27f5ceb5b1b7f8f8fd61f8b16b06390bb967",
+      "date": "2026-11-30"
     },
     "/district/10": {
-      "sha": "da73f04ef51f0ceccbe05290d5978253b703e3f8cc665da34325766236f192ca",
-      "date": "2026-11-25"
+      "sha": "0c9cb7ecf6378147c9a66ba2e975f8a9efa5485cde6946e3a538b073f1c86150",
+      "date": "2026-11-30"
     },
     "/district/11": {
-      "sha": "724db9d30fea9498868e5c89fc197b821e8efacafeb22a3126e66b4930a28419",
-      "date": "2026-11-25"
+      "sha": "83c7ed6269d99305ddecb79509421be6bf5bdc9ea3e1c96ed5721fd80c2cf9e9",
+      "date": "2026-11-30"
     },
     "/district/12": {
-      "sha": "4f0f9088c177bf303614a24a4fe023bb1ff39421772a30f3ac6d27120a6250a3",
-      "date": "2026-11-25"
+      "sha": "066d2a06b86bea288e97c4d2b5e9f11a91656efb5bd3669953b37a6b3bafc662",
+      "date": "2026-11-30"
     },
     "/district/13": {
-      "sha": "fd3617ac41e97560909a43886d7dcdbdfbfaa750bb321df7a98e2be5db5096b8",
-      "date": "2026-11-25"
+      "sha": "38ba85b9a148bed01011ed1b4a64bfb3a04ec7e33adf96d1f194192c4e50ce07",
+      "date": "2026-11-30"
     },
     "/district/14": {
-      "sha": "8dbe6afc14d2001a3b5ace005b7b9b3eaf83b05c5eb74098a5445d6785d77cdb",
-      "date": "2026-11-25"
+      "sha": "16178c16f69a521ab72c578ecd6f5f016d6c645e9689772955124deac9356337",
+      "date": "2026-11-30"
     },
     "/district/15": {
-      "sha": "8aff0c527f4a30cecef74acc4de717d8352db0a902b180611f5d63d90011a131",
-      "date": "2026-11-25"
+      "sha": "48e08b87dfefb4aa4154942f12963935001a4aa821953827edb939c96fca00b5",
+      "date": "2026-11-30"
     },
     "/district/16": {
-      "sha": "37331efea8176648d9e2a0ae7423ac462ba0f933c884de81906721b30d23d323",
-      "date": "2026-11-25"
+      "sha": "b984c639dd1196411354295821e938b10c16b3b096ea90d20f5ea4131473dcb9",
+      "date": "2026-11-30"
     },
     "/district/17": {
-      "sha": "6bccb4a98c4998fc18aec2201d4b012787d046c7cac4483dcfc41b028265e21b",
-      "date": "2026-11-25"
+      "sha": "7bacaa7b88bb125228ac2ee765ef74118b4ec9efa15192047256f3752e0d6943",
+      "date": "2026-11-30"
     },
     "/district/18": {
-      "sha": "75c3e6d2f93fd5c9e45e084ce8d4148a519438bd40a2924966be4dd324a84f98",
-      "date": "2026-11-25"
+      "sha": "b56eed91192ef7fd3ab288b9633168a3955c899c9cf48ad758bffdc9113acdc8",
+      "date": "2026-11-30"
     },
     "/district/19": {
-      "sha": "234e9553f1630c5a4902bd39ccd71788c06df0b72baeccec80711f20bf6f85b5",
-      "date": "2026-11-25"
+      "sha": "31615c609272990d6e5f84107a84b74a40389c6d05498ea3b3b3111d935158ee",
+      "date": "2026-11-30"
     },
     "/district/20": {
-      "sha": "bc86698ca17d5ea2993355466c297231d8db176a9a614f13d3b69e96128eb2db",
-      "date": "2026-11-25"
+      "sha": "c0d97b2b66b5e18dcfae65d95cf2a8b7540c2964650c328c0f65e7ce5e52b39e",
+      "date": "2026-11-30"
     },
     "/district/21": {
-      "sha": "6aec0c81e538678120d08fdd4ce1e26458d86c1eb08939339d0c12edcf845b3d",
-      "date": "2026-11-25"
+      "sha": "dec614cf075d9c2082754eca9480c3b7d219dc113bb314af93421dc0e4a87f65",
+      "date": "2026-11-30"
     },
     "/district/22": {
-      "sha": "3cd4f2021dc1566a44f17aa40b9729a029972c1462f201d612126e0e37311ece",
-      "date": "2026-11-25"
+      "sha": "4b71bfeea88696cf2cd4e0a38727d0a965877bf60a1ca046e7c965b07c5b641e",
+      "date": "2026-11-30"
     },
     "/district/23": {
-      "sha": "75497cae65478de53a3484fa1dc9372989d9cd107a9dd12743f522d51c9b6ca6",
-      "date": "2026-11-25"
+      "sha": "823f6b3ab83c529d5f6a17314f4d0a0ee5bed32b646cb635d9c5d20a222f2b82",
+      "date": "2026-11-30"
     },
     "/district/24": {
-      "sha": "74cb0cadc26320adbf6c914bd211f0372a69cae3c1e9bcb9d6f59918fbe626b0",
-      "date": "2026-11-25"
+      "sha": "0c96bdf5f11135c9a7176c90d04a01ca74a48cb76fa151a01702038516c9828e",
+      "date": "2026-11-30"
     },
     "/district/25": {
-      "sha": "caabd9e1b511ce3075a72ccb77049698ba4777cd4c3da442fd0a6ead23d5809d",
-      "date": "2026-11-25"
+      "sha": "95c3e8ac28294dd1c42e63dd56730cb4ed6cd45c41ecdb823053c3786a6aa936",
+      "date": "2026-11-30"
     },
     "/district/26": {
-      "sha": "53e0208bbda3671d430a4b3806dce192db26e0cdec7f0b4acb02c62ff581558a",
-      "date": "2026-11-25"
+      "sha": "721fcc810e7ede082c063be19b9cc46839b82a228ff9bb5c538f0fa82ab5d851",
+      "date": "2026-11-30"
     },
     "/district/27": {
-      "sha": "0c1378723584d03db2493d9cf6ef767fea0193fe9db69daba6fdcfba849f06cb",
-      "date": "2026-11-25"
+      "sha": "ce11a060b7d9b95c0c08baf522d400aee0a4ba4f523d6cf682f6167c7032f754",
+      "date": "2026-11-30"
     },
     "/district/28": {
-      "sha": "f1006626be0e0da9159c53f049006eb6544fc9efecae8ea7f943705899016159",
-      "date": "2026-11-25"
+      "sha": "47db8800b5384338d93e60eba685fd8dfe85b5614df18c3b1c626de20d75391b",
+      "date": "2026-11-30"
     },
     "/district/29": {
-      "sha": "4e51b00a88dbd6f027781ea06e48a2465b1a061674a598c0e2d1016ce42190fb",
-      "date": "2026-11-25"
+      "sha": "f33d334bba19a7704754abed1c1ce55f3d60483b74e8525d2f12008c1d74fa3b",
+      "date": "2026-11-30"
     },
     "/district/30": {
-      "sha": "cee3c939c919b07711214b877dc96814063a750f51cbb4693b886c279832b2ff",
-      "date": "2026-11-25"
+      "sha": "34d1958a2812e22d50b7607f1343384f04c0f6699e1b9c36da1de6a5d9fceef4",
+      "date": "2026-11-30"
     },
     "/district/31": {
-      "sha": "af7018c59e233398eec23c097f81c339baec8283dc7f2f66524dd840e88e28da",
-      "date": "2026-11-25"
+      "sha": "c968c45ea98f11fe75dc1110d8ca464d45b6c2ba685e0f7ba9e3d840245c94ae",
+      "date": "2026-11-30"
     },
     "/district/32": {
-      "sha": "d027c62a58c88f4e953406e927b7b62315e5e361456a53c58f5ae09f41800ce3",
-      "date": "2026-11-25"
+      "sha": "c6f7c8bb66090acd0f37c5a18085f148235d08b27d18730b66a00551865a8d4e",
+      "date": "2026-11-30"
     },
     "/district/33": {
-      "sha": "0974ab6475fb562303404fd7b1f9acce41759332ba769f4d750e313efcdeee82",
-      "date": "2026-11-25"
+      "sha": "be49d9286219d8ea529963468efcf92e3567032d2777fe6a1e712b9d91a23939",
+      "date": "2026-11-30"
     },
     "/district/34": {
-      "sha": "6d934ffdd88dceac2b31abd81acecba9e5fc3f15aadf064633676d91b2b5e6cf",
-      "date": "2026-11-25"
+      "sha": "2449ee9b9b70ce7e8356d43eb3832e3859e01f1cc49c3f2955b2ec98fd84801c",
+      "date": "2026-11-30"
     },
     "/district/35": {
-      "sha": "4f1166a2e294e8f2d83bf9f335a838558c97fc6730aeec2ff8ad3a6f3868b7e6",
-      "date": "2026-11-25"
+      "sha": "c4322218d117517b306a112b24a07e77cc5bf4f26f5cbb90b21574690967912f",
+      "date": "2026-11-30"
     },
     "/district/36": {
-      "sha": "3724d6d9f7f3feaf97cbf4c337d0100b6ec3e8ba0ea6d75da7a66a45d5579102",
-      "date": "2026-11-25"
+      "sha": "ea5674cae40164b6aa67236ab5a389ecb52b15331a587c2db17d2a38e7da5861",
+      "date": "2026-11-30"
     },
     "/district/37": {
-      "sha": "02bdebd247b606d7c5afff406162b413a9a865068944fca6c172b0e34c98b164",
-      "date": "2026-11-25"
+      "sha": "e1d0558d6dea1924c673a96dcd1ff20bc0633cde32fd010bc0dd9509572433b6",
+      "date": "2026-11-30"
     },
     "/district/38": {
-      "sha": "0f52a02c47ca67f457427c1373c05befcb88a94ce70962888f1d8dc2e46e0ec7",
-      "date": "2026-11-25"
+      "sha": "c62330a32c4c9bbbff0199bebd3c2ece4a0024c3b22a7d7b7316481b6b90b2d6",
+      "date": "2026-11-30"
     },
     "/district/39": {
-      "sha": "4863bcf566bfaf562e2b2c942cc275ebb4050bbf1ab336b7c297495785c568ba",
-      "date": "2026-11-25"
+      "sha": "12fa0541abd0b9d239300c3c86b07d63b5984fc56b5f8d40583f2d8732bf4461",
+      "date": "2026-11-30"
     },
     "/district/40": {
-      "sha": "a8951c9eae1cd2194dd1ef1a1a8073b04e50562d806e8127fdc793817df166e1",
-      "date": "2026-11-25"
+      "sha": "02a6db755e399319abf5e5b3ba6ecdc7ce3fe48690dc2cc213ae3cfe893d724c",
+      "date": "2026-11-30"
     },
     "/district/41": {
-      "sha": "301e1b22a9718c81b8ea1f45253408954a3a9a685a2247bce56c25fc6c77e5fa",
-      "date": "2026-11-25"
+      "sha": "323763b717a49e35505f54894a6075cbbc6ba36d7f0e0325cf1e17f055182116",
+      "date": "2026-11-30"
     },
     "/district/42": {
-      "sha": "c020510e6c03906e18e1e1aec92b1cb2b8da0372473b141d4c35801918fef247",
-      "date": "2026-11-25"
+      "sha": "3368aac89e7802a7a58578cf5f991e6a790f9db1950acfb873f74e6ea62f8702",
+      "date": "2026-11-30"
     },
     "/district/43": {
-      "sha": "1ce65134d93ce51f41aeddc5bc00afce310e9ccbef6e74617a20f724c745ca45",
-      "date": "2026-11-25"
+      "sha": "28ee7e29ddebd687e30f31933c584be6003861938ed7a346ee5411ecf43df225",
+      "date": "2026-11-30"
     },
     "/district/44": {
-      "sha": "2e8c81c12898000d69323d04c447e07de3ee0962c7a3feaacf4efe3255d10088",
-      "date": "2026-11-25"
+      "sha": "78f86c7d7b08104b8041c1f687bc4673293b25e7a5212f1ea022ca1e2502fc7c",
+      "date": "2026-11-30"
     },
     "/district/45": {
-      "sha": "80e420d87263fcd3df155b2284e0e871d08e7884ece16703e2cc6c367732473e",
-      "date": "2026-11-25"
+      "sha": "502c246313a48fa06e2750e03280d98e7918e34480b6a43734405ad0dbb5166a",
+      "date": "2026-11-30"
     },
     "/district/46": {
-      "sha": "8260966a09a74110231bdf72d0eb4dd0e144b02af813772b1f6e69abe1fee162",
-      "date": "2026-11-25"
+      "sha": "e4e974b48a48fd821832512afe72ef1f676ed50b280884cf5d2affb42abd699b",
+      "date": "2026-11-30"
     },
     "/district/47": {
-      "sha": "b479afe88ecc73f872e6191a325a849487b96ddf07cde6b51c69eb82cc5f1989",
-      "date": "2026-11-25"
+      "sha": "4ed2d408a17e6fe616caf0056ee064a4c2e8eb9a3ffbb235f9d24c8436505036",
+      "date": "2026-11-30"
     },
     "/district/48": {
-      "sha": "dcc432d7ce4eeb4f30256d5600bf6495e74a20880ad1f9f741f063192202c218",
-      "date": "2026-11-25"
+      "sha": "734bad1ae82fe2e789f2f5727755ffba5a4602b726f2fc1b73c6253d9ceb5b62",
+      "date": "2026-11-30"
     },
     "/district/49": {
-      "sha": "04a1491b5963fada4387275aa1c3c48460e7580bea4e22cb39dc5d4e60087826",
-      "date": "2026-11-25"
+      "sha": "deeac5121be84284353c00476437d39e60bfa57c60907489d9c0578519872ceb",
+      "date": "2026-11-30"
     },
     "/district/50": {
-      "sha": "f79a96eabf668bb310797e59090d23de32683cefe12e55be13ffd72380fad205",
-      "date": "2026-11-25"
+      "sha": "8261fa367ebd76d94725adb43e6c4beb66c9c9869fd4aab6dc0600ba51563170",
+      "date": "2026-11-30"
     },
     "/district/51": {
-      "sha": "8f35d77eb8c199b2ae91ff74ae5cab9c29ea18442b86ace131b896e574e28748",
-      "date": "2026-11-25"
+      "sha": "594e4e3d9fc07bf85304be98d0da4682adbe634a69d0b6447be24bb71dcb9af7",
+      "date": "2026-11-30"
     },
     "/district/52": {
-      "sha": "14be9dd6f559a31c27a918f73271a041b8450bc89b0a2cd60b6c8c4c24cb0e8d",
-      "date": "2026-11-25"
+      "sha": "1a38ac65522f302a1647a0c1c43f5d8f9fece78099042857e4441718d242c8bb",
+      "date": "2026-11-30"
     },
     "/district/53": {
-      "sha": "7d387cda9776d1f7f2a19083e622f27c969bcd1a5bd68e9c3f3113f45404db37",
-      "date": "2026-11-25"
+      "sha": "6b4a2a0f04f76fb2487ca55486e12390dd9453181ae3bede6044496839b6abc4",
+      "date": "2026-11-30"
     },
     "/district/54": {
-      "sha": "afb135ade317b48217fb7fb425bfa8d24be29bb6a5b1b2cb222915c8bb5f4aae",
-      "date": "2026-11-25"
+      "sha": "32bff416629e47576b95fd2f9785becfe1b40436d210a9a018ac7a16fafa74b2",
+      "date": "2026-11-30"
     },
     "/district/55": {
-      "sha": "f91cd25c8e2e5b13b26845db1cd530d1e0fa7edb85eda88f9113c58a7e457fc8",
-      "date": "2026-11-25"
+      "sha": "18c7714fe1fe59606631c70918a3ba6634d9da773f83788d9d69fc4ecea01fe4",
+      "date": "2026-11-30"
     },
     "/district/56": {
-      "sha": "abd89b5eea05e4e020a323b7ee06c94954ca5a36efd19cc11ca3c74e8129c5f8",
-      "date": "2026-11-25"
+      "sha": "a484a5b6910b5e8e2eb18c51cadd98552aa94439ccaca9babe0e294036c10c29",
+      "date": "2026-11-30"
     },
     "/district/57": {
-      "sha": "96bb86cb236eed9d80fb5816c310b9cce36a7cc89d3b1157dff02621510ae232",
-      "date": "2026-11-25"
+      "sha": "8426dbfe04b9449d9ac99eb62cdb8520b6ba7e7baf4dd4352da6cc2a98e28080",
+      "date": "2026-11-30"
     },
     "/district/58": {
-      "sha": "49083170ea8d77799f59d7d9274bbe4eee51db2fb5ee5e39c864659abde5752d",
-      "date": "2026-11-25"
+      "sha": "13a8d0a74ee831adfaf4d92032fbd613c344d5f3d03617e2db3f5d8e3801618b",
+      "date": "2026-11-30"
     },
     "/district/59": {
-      "sha": "663f9aa704880a892b565634b3c61b1fcab095e33f32f0d4a0b064538ac47bbd",
-      "date": "2026-11-25"
+      "sha": "6e627e78ecefc1373bc76fd76eec433916eb5a7494ec5a69c2a84bb38597937f",
+      "date": "2026-11-30"
     },
     "/district/60": {
-      "sha": "ad2ecdafb79f0db68e72f17dd1d61c932bdd559a584071baaaa5ddb7ed71352c",
-      "date": "2026-11-25"
+      "sha": "b113625ba0256777f0fc316e3e1d6df3fceb282155a859ba028fa58ed61c7f71",
+      "date": "2026-11-30"
     },
     "/district/61": {
-      "sha": "e26998dfc7f17f777c973bc38ccd86dd4df3400d7d7c5c9a00fbc6b68ea5266e",
-      "date": "2026-11-25"
+      "sha": "cfd8bdb025216a8aa63defa4d80a2abcecc17c4733930c2acdd8fffe6c80ebf4",
+      "date": "2026-11-30"
     },
     "/district/62": {
-      "sha": "e5aa27e8cdea654ace9152267872e6fb5fda7016a5ee115f4f5f30d1ffa0f320",
-      "date": "2026-11-25"
+      "sha": "0ee968f754ad3c8fdecc298ab6d7b507844409fe88e727667d5082a873e42036",
+      "date": "2026-11-30"
     },
     "/district/63": {
-      "sha": "2cafc596a4c99da7c8290e15efb0d3e76442add94c7e837faabb5723677c0f51",
-      "date": "2026-11-25"
+      "sha": "f2cd7ab2159160968aba0d6e964b72ee96362cacd9fb98cf0be2de75c2ec232a",
+      "date": "2026-11-30"
     },
     "/district/64": {
-      "sha": "4a7619eba96dfe919bf882752ebd781e699b2cad1f48fa355fa69a3fb479806c",
-      "date": "2026-11-25"
+      "sha": "c2185b27cff00107cb856e3677e93ca3d3e7696eaeeaf5ece80081c9e9a76e5b",
+      "date": "2026-11-30"
     },
     "/district/65": {
-      "sha": "42c214b9ecebe925142eb1efa2e967af7963bc678f0d821e12920a18c599fa84",
-      "date": "2026-11-25"
+      "sha": "1afc13f9d8198225f7fe66efebe6cbacb7016068c203c5efe0a1212104f28cb0",
+      "date": "2026-11-30"
     },
     "/district/66": {
-      "sha": "78415656fb0630efdf5fddccf65f267ebd4bded768cd9bd2e89bf358bfabbe57",
-      "date": "2026-11-25"
+      "sha": "830d70f7b33303040ce9bcc6a63215d915976b381d32b55da940e39dbe84a69d",
+      "date": "2026-11-30"
     },
     "/district/67": {
-      "sha": "c9c6b487f6236b1c9bc48fbb818d7bdd43fd07780b581584d1cfeaf561c23b41",
-      "date": "2026-11-25"
+      "sha": "b78f654a22d4dff2871a2a60d5103f16f4b32f9aed85670f337ec4d79bdfedcc",
+      "date": "2026-11-30"
     },
     "/district/68": {
-      "sha": "c5d849cafe7eb135e1199b325f1541bddc9083e23c2b548d193321d066b4fd07",
-      "date": "2026-11-25"
+      "sha": "457ab8e60bb492c807b3102097a4077464a184e733ab63fe30023efb0663bd22",
+      "date": "2026-11-30"
     },
     "/district/69": {
-      "sha": "0b56909e2219436650ecf462c6bb5d498adbcf8614389aa5046cb6f241a69c04",
-      "date": "2026-11-25"
+      "sha": "d1394664ee221af1aea526f45f9ec5228052b7b72c6291b74a1583283f6cb44d",
+      "date": "2026-11-30"
     },
     "/district/70": {
-      "sha": "110bc8cf595c5ce8113783e606544b8abd2d5549a670a48016cba72ce9a3bccf",
-      "date": "2026-11-25"
+      "sha": "38480e04ffbc24fdea4040c6be859811969f8e4127db166b93a0a95c45a8bb23",
+      "date": "2026-11-30"
     },
     "/district/71": {
-      "sha": "ef14743da6a7c7d63ac5b2362ced2f1dcf9ebdcbe576dab0d9c43cf8d5b30e9e",
-      "date": "2026-11-25"
+      "sha": "cfea7f986ce18157a865f125fce7380b99282903cc4b0e15a7a69c0fa54d43ca",
+      "date": "2026-11-30"
     },
     "/district/72": {
-      "sha": "586f30d0e1f7bf674253099d3abc003b6d1d8a7dfd8b8f8bb1221b147b7fd424",
-      "date": "2026-11-25"
+      "sha": "d299e8b6df2e7f094b30af41ddbc2781e79520a1483539757d9013a0051051b3",
+      "date": "2026-11-30"
     },
     "/district/73": {
-      "sha": "01d26f5188a1577937fa9c0755dc493dd335effadab63d80b95a6fc62e6f6602",
-      "date": "2026-11-25"
+      "sha": "f94945f154c019f9143e0803551f2e1a43cd63c6c12f5dea4dc190a86fb7439b",
+      "date": "2026-11-30"
     },
     "/district/74": {
-      "sha": "bdc8f25eb1dbf293947fd7f1a05f964ad0c19eb1059e27371f0bc4790e5f800e",
-      "date": "2026-11-25"
+      "sha": "3ac6367c12d6c342d02e6b3f80cbf03b070eb582d065fc04e88b1d9126a51399",
+      "date": "2026-11-30"
     },
     "/district/75": {
-      "sha": "b46346cfb1037bef0383fa4cc39dc76a5960609fa84847689c10647ecb50f18b",
-      "date": "2026-11-25"
+      "sha": "dbe3ef4d991036257917de2f9fd806341c87fad4676cd41654c06449f4045a43",
+      "date": "2026-11-30"
     },
     "/district/76": {
-      "sha": "90dbe780a2385aeb045b7876656361f48c07bc64235fb34e7a0d747b607512b7",
-      "date": "2026-11-25"
+      "sha": "844ab52eba9d53b0ac34c78fe364e157c5ae2416cdb49f917fae8859a11aec35",
+      "date": "2026-11-30"
     },
     "/district/77": {
-      "sha": "d964eab2b45a840c88c7242fd1bc8cc5a1dab746dc5e890f4fe8409840e0c925",
-      "date": "2026-11-25"
+      "sha": "e4bfc6d6b33546976cefa583b0a5ab545888db8852a348888d085557ffa39be6",
+      "date": "2026-11-30"
     },
     "/district/78": {
-      "sha": "9869ede3dcf186c5b02eefa831df9daae73924f053c80d91573be72785936751",
-      "date": "2026-11-25"
+      "sha": "b472606a4ed69f00b03ebc716ef96aea856f2a6e76881b50d0b5f2c885f19a05",
+      "date": "2026-11-30"
     },
     "/district/79": {
-      "sha": "e9e1f25dad6aabf2c0ea039a91525b125e705e08bbed1167060634cd619714e3",
-      "date": "2026-11-25"
+      "sha": "a1051f0b5da5ba65dc57efd4dba6a7a4417c68a87f0f154cee750104dbe47908",
+      "date": "2026-11-30"
     },
     "/district/80": {
-      "sha": "a58eda93e67be046190e1d0f8f4ee5e1eaaecb8b6b9c104f3f379919b9946b81",
-      "date": "2026-11-25"
+      "sha": "2e192a99296f1a1c07ef1dccdad36ada977a48763decf1fbc2fbf750fc72c311",
+      "date": "2026-11-30"
     },
     "/district/81": {
-      "sha": "361b86fa36e4cf582e9aca840c9fedc7e59ca0bc1092a9784c367afd1bb66edd",
-      "date": "2026-11-25"
+      "sha": "64c85df9915b987ed20e1b35a970a54dcd0df6afc7cbe7ac12167910789c5af1",
+      "date": "2026-11-30"
     },
     "/district/82": {
-      "sha": "b7f1811eac15ce5b83339c3ebce66a6127e1c585f31d295c62cebff1e7f56b85",
-      "date": "2026-11-25"
+      "sha": "2076f2d67f234328c0dfdf50f5a0ee96e63dfb081afab1edb51abae1134de2f3",
+      "date": "2026-11-30"
     },
     "/district/83": {
-      "sha": "c385242868344c6179779fb9687972a2b3880b4cdc7c717377eccb406dfdb457",
-      "date": "2026-11-25"
+      "sha": "e599d0edd06d483ca7178bb9e062b02bdb419c4f466fbc29b08c30366444c2c1",
+      "date": "2026-11-30"
     },
     "/district/84": {
-      "sha": "3426dee15e14ba81f375f5aaf0e4b5c1d5641f61401e3db90ce67230021c71b6",
-      "date": "2026-11-25"
+      "sha": "be0fab701998915f264cf11cedf7cbc99412db2532a381944378fd93fa165960",
+      "date": "2026-11-30"
     },
     "/district/85": {
-      "sha": "d8f9e63cd013c32b6fe7606d013336b074131d355c280bd4783cf0d16be401d4",
-      "date": "2026-11-25"
+      "sha": "4fc922e069a2c93acbfddf302c45f041f6dc0e941a0d6dbe793f43e06391637c",
+      "date": "2026-11-30"
     },
     "/district/86": {
-      "sha": "2a61736704ed930d5b4c5af312291e7c8b81b0df902470a777e60f514ce2414d",
-      "date": "2026-11-25"
+      "sha": "e9429787dc6837be318ba678eb926a3cf50ea6df3e04ef2450a5f3effbc46c47",
+      "date": "2026-11-30"
     },
     "/district/87": {
-      "sha": "2c97753c6731375b1a9c87a03f8b89271b60f487d3c56a9a968d100d88bb2f6c",
-      "date": "2026-11-25"
+      "sha": "764fb1c00e860d027420120be276dee8f0b64a2cad0ddda367492eb4be1d1a73",
+      "date": "2026-11-30"
     },
     "/district/88": {
-      "sha": "d9e4c873d17c447945146ad955a6f33afb4d0b3bf80e4248dc795a447108919b",
-      "date": "2026-11-25"
+      "sha": "df75c12b9ffe2132d631c061b9d26a90864c314f925a7d2da22575378bb62e9f",
+      "date": "2026-11-30"
     },
     "/district/89": {
-      "sha": "6c4db1e9f4c0309ca0d024bede72a8f519cd665392c9f1f7d49e92ea93cd300b",
-      "date": "2026-11-25"
+      "sha": "705855bafdfe312cfdc4a808925cedd3cb30096951a210fbe38c509752610a8f",
+      "date": "2026-11-30"
     },
     "/district/90": {
-      "sha": "828538f092737ca6ab1846dabd26835ee37098eeb76ecd1721ce2b36d6c2afa1",
-      "date": "2026-11-25"
+      "sha": "a7c565ad00936ba3b33bb3151a836c965a846f9fd6705eb0bd60128cc7d18824",
+      "date": "2026-11-30"
     },
     "/district/91": {
-      "sha": "33b40a1e50fead8b45b74dfe638012e2963a710e428c6effb5875d5297d66760",
-      "date": "2026-11-25"
+      "sha": "b8d79850e2395125d6c386098729ddb03c2ef92995a5a50e64ec32fc1d1896df",
+      "date": "2026-11-30"
     },
     "/district/92": {
-      "sha": "50b7106fe17f1c6194c3eaef5e7b24f42b653647b86f014097b7ec2a48a93435",
-      "date": "2026-11-25"
+      "sha": "f9d8825935adeb248389c3dc0b74a13e7ba92f309b3319676e0b311c34f7a020",
+      "date": "2026-11-30"
     },
     "/district/93": {
-      "sha": "5052ad138cdf4efb0a93318e7a1944423dfaae1dca0810b61fd97a9b1c6ff755",
-      "date": "2026-11-25"
+      "sha": "8326df77f5f5eaf059f533af7a494a328c7cf7308d5d4fc167133328b8f4cd12",
+      "date": "2026-11-30"
     },
     "/district/94": {
-      "sha": "a5ca75ba96a1c2c056aaeafbaab514a66ba4aafb24bcdac915c73584fe04eee7",
-      "date": "2026-11-25"
+      "sha": "c1c8c37aa2f78627baf9e01cdce3d59c6d322198b0582ccddb6dff60b1c6fca2",
+      "date": "2026-11-30"
     },
     "/district/95": {
-      "sha": "5f1c583b9a670d26fce862cb656c0a908f4d4e5806b2925b6c49c9fa64f93e71",
-      "date": "2026-11-25"
+      "sha": "deaed091a623fd688416773ce8d6384a4c5964e1579a770fc14514387c338b86",
+      "date": "2026-11-30"
     },
     "/district/96": {
-      "sha": "6e5e654d49ca33780af55c5d083f28d7ae958a6154656ecdc012c020f84ad991",
-      "date": "2026-11-25"
+      "sha": "c5de5b90bb3f18c2b1d397224de8e15b8fbc389f72c3810cce2b66727ff5c792",
+      "date": "2026-11-30"
     },
     "/district/97": {
-      "sha": "03f46b4742c2d3212f8925d611fda5733ab11ac8da84bd7db17b9bc5a8983f1c",
-      "date": "2026-11-25"
+      "sha": "75484535293ca3b8f2c737b6483b33d435afe9c7a6cc2a86d0a3f99d3eac6631",
+      "date": "2026-11-30"
     },
     "/district/98": {
-      "sha": "902720957ad9a42ef77a2886fad69b908bb780c38b44f9a1c53548e2ad6faa4c",
-      "date": "2026-11-25"
+      "sha": "b1555fc41abe98207a0eec170db6af8a5af9c593da2239ca00fc1678e04a6200",
+      "date": "2026-11-30"
     },
     "/district/99": {
-      "sha": "e676ab2b0e34fe413af74938e65f888d83628c28ad68f0d5594e1a1fb4dd7e02",
-      "date": "2026-11-25"
+      "sha": "e5ff5ef1bfa5dbd8e5165999c964af3ea3bba88fa5428fc4e4a3b80bf554eb72",
+      "date": "2026-11-30"
     },
     "/district/100": {
-      "sha": "8659cf2c085531960837a89ef3b89e000e1ea3397c9d2d533f6bd1c6ee159053",
-      "date": "2026-11-25"
+      "sha": "cedad38b57df2878c11a50af2442f963b59fd393c771472b6c5572c012cb477e",
+      "date": "2026-11-30"
     },
     "/district/101": {
-      "sha": "ea32ed0e9742b21e3a59fb1bc3587d49e21e206bf022a482974b3a47aacc5ac5",
-      "date": "2026-11-25"
+      "sha": "6f210453df9325da944bb1ed39c3afb8ff74b48e1e3ae48caac772a0f5940d8e",
+      "date": "2026-11-30"
     },
     "/district/102": {
-      "sha": "d157d3ac799d86f8d4536be3992e7db6457bf3f66251848733322b853c8613d6",
-      "date": "2026-11-25"
+      "sha": "f2ad3e39106d76de2b32698e83c1cbe265b6bcd09b046d1864e2db1abac2bafb",
+      "date": "2026-11-30"
     },
     "/district/103": {
-      "sha": "4dd746b19c082b5aa1bd35de534032afcf335a94697fce736024cade25973738",
-      "date": "2026-11-25"
+      "sha": "bed462e6db729832f5a394a7c5a45e23e49d494cccb914da1d2b4f1c27943c8f",
+      "date": "2026-11-30"
     },
     "/district/104": {
-      "sha": "9be83b56daf6f88177374f8ce1b22ed6bb3ecadb4390eece97fbf9f18ff02885",
-      "date": "2026-11-25"
+      "sha": "72190270ef236c0f178a0d4157f4dc402f961bc7a95d845dc9f0d33fb0335d02",
+      "date": "2026-11-30"
     },
     "/district/105": {
-      "sha": "29d3b76c92eef58349483601aa4f843ef04585b4f9dc57a807b0f56c5f191560",
-      "date": "2026-11-25"
+      "sha": "f798e97107ed70997656346965807a71a8926921ee37764df37fc965049ef599",
+      "date": "2026-11-30"
     },
     "/district/106": {
-      "sha": "aac3aae2cc087c2eac5c13894d30b1b534579c05fe5ca72d1973d65864e0ab62",
-      "date": "2026-11-25"
+      "sha": "725b127bc218488c54ce47a8d8461c12839f26b71a0c4c5fae316b80577b9826",
+      "date": "2026-11-30"
     },
     "/district/107": {
-      "sha": "0b9df5f1b50343ff34e6591fd78ac5f9b557c050752519362b47f78cd8797d99",
-      "date": "2026-11-25"
+      "sha": "57de9303a8e31a99d65af0167f4ec8011dd9e2af71b390d5cbda86ba578092d9",
+      "date": "2026-11-30"
     },
     "/district/108": {
-      "sha": "e4482ff08820aeb91900d5545bab21ba2f7aa7260fcd2fd8891a55da07b5bb46",
-      "date": "2026-11-25"
+      "sha": "14993d47f412542eb0e3ef592683da889d3b2d3b852b360802c4e91507f06f27",
+      "date": "2026-11-30"
     },
     "/district/109": {
-      "sha": "46e73cf2c9d1f23abb18ec95a9e9166c20152028becc32241a96e618903911a5",
-      "date": "2026-11-25"
+      "sha": "fa1f26ea6962b6e51f8ec3edba968dc7acba29547054ccfc53930d3ab7efe300",
+      "date": "2026-11-30"
     },
     "/district/110": {
-      "sha": "ae57f065d81a05f4a23290c1875e1e841c4d6fef147dc4056b20789de26c4bd5",
-      "date": "2026-11-25"
+      "sha": "fd85233b187dcf3158587b162e991ef4c30fda7a60962c0f6592a3fb5ef92e34",
+      "date": "2026-11-30"
     },
     "/district/111": {
-      "sha": "b8b9fcc348b99308f1c0a506f1dc4a10a8a6c390745fe5a2f4cf32543463fd32",
-      "date": "2026-11-25"
+      "sha": "a2e75192ef8f628a63f0fa087d8a42b4849a70b6eb39ff00bada20ae6a23b27d",
+      "date": "2026-11-30"
     },
     "/district/112": {
-      "sha": "1efcd911354d5c6703b4af69c8da458614d246c681f789f2ce99e7ff53f6f55b",
-      "date": "2026-11-25"
+      "sha": "d5b36caa7976828d5ad56e3972aba44d3d4fa4e99d70e1f2f73983f151913275",
+      "date": "2026-11-30"
     },
     "/district/113": {
-      "sha": "faab80c57606d03db64143dcbb539c0f8741ae2d24a27e12b5384eb54653fdcc",
-      "date": "2026-11-25"
+      "sha": "60a9776b7b743c3b15a3c3ab14602b546a20b4f8c97538aa386579f5b146b47c",
+      "date": "2026-11-30"
     },
     "/district/114": {
-      "sha": "1b68a5bdaf384dd6915efb7c339f767c1419f41ada6166649511398563167a71",
-      "date": "2026-11-25"
+      "sha": "1503d1cdb00433f51fbd5f492c617ab7acd4c4c749d66264aa16f6b7fefc2339",
+      "date": "2026-11-30"
     },
     "/district/115": {
-      "sha": "81f1070bd4cb98475ed1927074a266274d3ec942c0f18b623f8a843a84e397ea",
-      "date": "2026-11-25"
+      "sha": "60727daae0ed5b7b4338df2dccd31e2855c9f59481baa1f65a32d247ea44c993",
+      "date": "2026-11-30"
     },
     "/district/116": {
-      "sha": "a24f66ff7ba8847098fbf95deb4bca0724358ecab5af42ad3a0ca6f50e3d192c",
-      "date": "2026-11-25"
+      "sha": "f6eb50f48d39d1f23dba7d736a2a55c0b3e85a5dedee1326fa687f04db445611",
+      "date": "2026-11-30"
     },
     "/district/117": {
-      "sha": "f982576bbc7bc9f4692930bf1a9a3b6702b4cd0315d4bcd0d9b717e333360f32",
-      "date": "2026-11-25"
+      "sha": "d417ce3cf92d573542d7fe2ebbd383271e716d4e94a323d799efd1c66598a5d4",
+      "date": "2026-11-30"
     },
     "/district/118": {
-      "sha": "c6c858c20ef6b8e6131d6a4f6754c6040d71672cf0bc85007173b283ac7586db",
-      "date": "2026-11-25"
+      "sha": "8e48a6d5aa46564a526fc7a6e2f2c5b19ea01ebaa9ecedf671a4ec7bece1e397",
+      "date": "2026-11-30"
     },
     "/district/119": {
-      "sha": "5f2e1783c522db83b9b26a0153958483edab39dd4743a12d1f4f362a707ba71c",
-      "date": "2026-11-25"
+      "sha": "842552126b9e1a7d2bbe7cd5bcd97bad8875a4c765469049bcd3c557fce51896",
+      "date": "2026-11-30"
     },
     "/district/120": {
-      "sha": "27adc25f914db46f8e0ad3f5635552367389cc368d726f0822550890e520e8b4",
-      "date": "2026-11-25"
+      "sha": "177ab743b8164c2a3cd46906e54988f934ab66c8b75df689e23b5d3eb4ac89eb",
+      "date": "2026-11-30"
     },
     "/district/121": {
-      "sha": "99d7dd2e289431a9f3068ee39fd15f6206181380fc7f897d453baaf3258d76f2",
-      "date": "2026-11-25"
+      "sha": "1855fc9f491e0f4da40bbf5f1df9734c4a4f7f8e90a59a619294bf1b2d5af3fa",
+      "date": "2026-11-30"
     },
     "/district/122": {
-      "sha": "7acdd7a827749c3cab924d2559de363cf72826e4bb458216f3d189bd3a8123a3",
-      "date": "2026-11-25"
+      "sha": "add6632976941d583db23fb3d0abc96ae71a3dd9fa46d7f517dc7c72b5dc3fa2",
+      "date": "2026-11-30"
     },
     "/district/123": {
-      "sha": "4acb7ae4cf3a3c06b402b0435b500564225ab275711731fbef07b3ce72dcf8a0",
-      "date": "2026-11-25"
+      "sha": "e08cc1ad75bbf97555da9cdd95a92027fc147c7375d7c2a1c7b890efc642b372",
+      "date": "2026-11-30"
     },
     "/district/124": {
-      "sha": "19bd9266c56117199b00feb1aa263059d18a5ebf9a93c1bca882dbc04a5b9b25",
-      "date": "2026-11-25"
+      "sha": "f531f207d31971a056eb225d6b6aafcfcf1748ef0e717c376fa10119fe5c4ce7",
+      "date": "2026-11-30"
     },
     "/district/125": {
-      "sha": "6c44e4a4b9586b9bd6c35d0a86a3fcfba9584b3fbdd07032aaafc9a3d9b2a236",
-      "date": "2026-11-25"
+      "sha": "92486f25c232417f0a516742f90ef5ae3a31b1548e373f9bebfeb7d0d7ab7c0d",
+      "date": "2026-11-30"
     },
     "/district/126": {
-      "sha": "6760ec70ba44a353eed19815eb9a09b2a6fdbf7249ec31080b553966f3e55db5",
-      "date": "2026-11-25"
+      "sha": "d73bfa499c10eb4b0063ec759e6264595a147aafca9fcc388c393e3f2efb6a4b",
+      "date": "2026-11-30"
     },
     "/district/127": {
-      "sha": "e1355f261bf8d3c4d1646ed77b98449df540296bd9c9b0b80c97815a69d0b925",
-      "date": "2026-11-25"
+      "sha": "58a15522189af76d0302b7fadbc2e6a609090dcf19bd3a789f90ee683aa06d0e",
+      "date": "2026-11-30"
     },
     "/district/128": {
-      "sha": "9494a53f45396f302d7d76a366f0328049dfd09e81f47a2d9304ae03a623228c",
-      "date": "2026-11-25"
+      "sha": "1b94b982079e0feb00760b1dd41a88c08e6d338e3a5a72147f65f51a072656c8",
+      "date": "2026-11-30"
     },
     "/district/129": {
-      "sha": "01dc00b660c9a3dc12679306046302952d7c3127f83e00f9ddb18fe2507c7505",
-      "date": "2026-11-25"
+      "sha": "019f4bd7295b1ea01c88fed114f4b15f49787cc4940026c388ce67ee35af541f",
+      "date": "2026-11-30"
     },
     "/district/130": {
-      "sha": "1f611d1813ed4b9b87b141c8c1e1d98fe591cd78a0bc63424f141ab15ae5d420",
-      "date": "2026-11-25"
+      "sha": "cdbb7addb28d49d03cf4b7b0fc6b7f716d7cce1a351926ac050057a105b13491",
+      "date": "2026-11-30"
     },
     "/district/131": {
-      "sha": "aae6ff6de9ce56056f7a6dda73a60a22e025eb1c2ec693587f21e07a5194706e",
-      "date": "2026-11-25"
+      "sha": "a809e828431777ac4bc391f3a90abe370e3409f4a6f20e90d68dc59b238fde2d",
+      "date": "2026-11-30"
     },
     "/district/132": {
-      "sha": "3740043f3cdc73f5cd0e8fc2dc96dd3c00f0517520e3d53e1536faaa41ad5f38",
-      "date": "2026-11-25"
+      "sha": "71b65686e00c9c5b2f58f43b1845a7a0c4e3d0a47d4b4f46e076cf1ec4b19591",
+      "date": "2026-11-30"
     },
     "/district/133": {
-      "sha": "0455b4f91c43447e2f3c5214e23ee70ac23635eb042c7f177bf3d932cf05cb7f",
-      "date": "2026-11-25"
+      "sha": "cf1b07dfc474b3ed832729cccce46a4b051a0cbccff1469ad845cdb7bc4b7a83",
+      "date": "2026-11-30"
     },
     "/district/134": {
-      "sha": "d6baff1aca09bc44ed865caab01ec8f091cbeaecc3c2a5a9df0bb9adf693dfc0",
-      "date": "2026-11-25"
+      "sha": "39842006193aa1b70027c910494d04dfe811a68be56480d4b91975a7470f5925",
+      "date": "2026-11-30"
     },
     "/district/135": {
-      "sha": "3cd3f7268fa9cbf47c644de342ad49bdc5417bd8b46a7520ee3b79f6b20eae22",
-      "date": "2026-11-25"
+      "sha": "8c9a6572904c358f2817372c725cf3dee6e0a724083c1b7adec4263c5a543837",
+      "date": "2026-11-30"
     },
     "/district/136": {
-      "sha": "078b4c33cd6f9d13172ef47c71f69f93e4c704ba0389fefe0d17ed6b6f6f592c",
-      "date": "2026-11-25"
+      "sha": "9125e6c03a5838b7894ff9ba9b1e807b1b665a1ef5d2243fd268c3e0074deffd",
+      "date": "2026-11-30"
     },
     "/district/137": {
-      "sha": "84d47fe8c1ee387d2905a535302ed9aacc2918a72c02e75ef045c6c28661c2d0",
-      "date": "2026-11-25"
+      "sha": "8ac9771496b429c511ff2834a88ee07a70ca29982473c10665c0ae9dba0ca1b7",
+      "date": "2026-11-30"
     },
     "/district/138": {
-      "sha": "d1c7f51fe6b5913db798b7d8cbec8468c3f2ebcbc329b51c6bcff4bacb3b889e",
-      "date": "2026-11-25"
+      "sha": "8a915523f179c840e0d811a2aadbc4b4a20f8c5e1c8690befc722c695efa54f6",
+      "date": "2026-11-30"
     },
     "/district/139": {
-      "sha": "f4b571f2cb05ecdc7bd665cb6bae31c6691bbc41d418f6189de4f31767c7a6be",
-      "date": "2026-11-25"
+      "sha": "36487715a7fd830dccf58b48f69a157ac61f9118061d418cad827c5ec97731c6",
+      "date": "2026-11-30"
     },
     "/district/140": {
-      "sha": "f3478b1d20985024884bfc303a88209edeae29879826a158253d9c28acce96a8",
-      "date": "2026-11-25"
+      "sha": "b3bb1fdd7112212d236032ff5daf4aeb41012d64561d8c1cf031fbf459373b7a",
+      "date": "2026-11-30"
     },
     "/district/141": {
-      "sha": "36fc9bad5ce2aa5c7f39c03913b58ff53662dc8bfd4e821860ba3efed7c14c2d",
-      "date": "2026-11-25"
+      "sha": "2ecf14e7a7175bf63606353cd90220e7f7fda6dec104fc06921dcf75e4d4600f",
+      "date": "2026-11-30"
     },
     "/district/142": {
-      "sha": "d2b63fa77bb17799e1b7663fba9cc57f00d8f79907d1d536ec4e146416b81586",
-      "date": "2026-11-25"
+      "sha": "8d848619c6ae6d8a13b940f4370fd5ad87aebdd7e7c49c6387e85ff94da85cdd",
+      "date": "2026-11-30"
     },
     "/district/143": {
-      "sha": "042386e2045c342b008572d48f3c15200cc31afc88c92eea1a2f6976b4ea7dad",
-      "date": "2026-11-25"
+      "sha": "58a992b73283c9a0fae85c0cc46664240e6e6f37c8d41ee7c2d6449c1fee155d",
+      "date": "2026-11-30"
     },
     "/district/144": {
-      "sha": "3777effcd5c900d5c98718a859ec7a3ca769d84263762b46215d3933e7f6085c",
-      "date": "2026-11-25"
+      "sha": "bd0c6c98eabe43fa80e07f9b4eee11032bf308157c90d4198e530938fba25361",
+      "date": "2026-11-30"
     },
     "/district/145": {
-      "sha": "32a4b64b0b8cf3771a0eb9514bbd2e0121c579e410bf4b19beab951f433b0362",
-      "date": "2026-11-25"
+      "sha": "222f888c62a3ccff100db87dae400eed6728adbf32b100631cd58664cbd612d0",
+      "date": "2026-11-30"
     },
     "/district/146": {
-      "sha": "c4a6a85acb743ae2a012b1edc57105acbe7b55be36b163d3087464ade7d779ee",
-      "date": "2026-11-25"
+      "sha": "390c5b0f3184f8cce269e0303d384b85d473c5a81fe8f06cacc8b2618277f839",
+      "date": "2026-11-30"
     },
     "/district/147": {
-      "sha": "6fb001e08093f0c0de0c52033680bb76399d2a934ebdf48e54ef13c183f6b005",
-      "date": "2026-11-25"
+      "sha": "2889d8c2fd69a0159d8e50d5991ed07eddf561c8d79cc005ae942bdcb3c04489",
+      "date": "2026-11-30"
     },
     "/district/148": {
-      "sha": "5fd26454cdc1e5558061b8b34c8fec72e2d69215bc73dce386c49c148139c9aa",
-      "date": "2026-11-25"
+      "sha": "1e960db963424cda5c0dbd546606ddb5830b13d8f2130e46e63e4a5adab6eb09",
+      "date": "2026-11-30"
     },
     "/district/149": {
-      "sha": "17aef415b0352f06a640c60536faeae42995c9ca069f55307fe77db36305645b",
-      "date": "2026-11-25"
+      "sha": "39f6e44befbf13636febb39f76374e4f0049923517bca1d26360f453d76b4800",
+      "date": "2026-11-30"
     },
     "/district/150": {
-      "sha": "60b7bac42b6feea61eeea04cff8928ab43fcac8dfe4c5ce47415692106c07d7e",
-      "date": "2026-11-25"
+      "sha": "7d6e59d303eb44eeb60ed6900e93c3de31e988bb93e8daf98b4ecb8d0ca2137a",
+      "date": "2026-11-30"
     },
     "/districts": {
-      "sha": "9e5212f7ef364cd0f5b3428e674b7747b2ce4c5a1903cf4ad04fb2233fe09ea4",
-      "date": "2026-11-25"
+      "sha": "c6644dfda0895d046eb9e8975a06b49fe75eed75b8177e484efb837a2688d1f3",
+      "date": "2026-11-30"
     },
     "/distrito/1": {
-      "sha": "f101d73602926c265e82e629b2b0fe5006ba83203a5d649e5d6cb9ab8272897d",
-      "date": "2026-11-25"
+      "sha": "87e6abc7011c0f023c2f9a425b2c553ff0962f935a8ed551614c5a7f565f31d9",
+      "date": "2026-11-30"
     },
     "/distrito/2": {
-      "sha": "cb3a034b3ae6d70eae49b9c7c4a6478fa493bb375dc98448f719d6e5f60d3729",
-      "date": "2026-11-25"
+      "sha": "71f3e12619c66e6aae8784b30167bbea716e9266018cad7340523af109c2bef3",
+      "date": "2026-11-30"
     },
     "/distrito/3": {
-      "sha": "458c9316ab525020638b7c5367b2960439917004bed7a0111d459a3296c37728",
-      "date": "2026-11-25"
+      "sha": "cc487e2ce296131a69ca1670fe74a4f77a3c329b2d5cae507085d70dc7bdefca",
+      "date": "2026-11-30"
     },
     "/distrito/4": {
-      "sha": "d58ee1719dc8422c101994314cc44cc83d8aa9cf84816974c9336a54b52438e9",
-      "date": "2026-11-25"
+      "sha": "c177e8d455e2619030b3fdf46ddfa511bfcd02ab1dd4f9f474e5bb7be12d9d9f",
+      "date": "2026-11-30"
     },
     "/distrito/5": {
-      "sha": "282925f63cb0ae35004684b235f0ac33ec11c2bca041c779207d42be0f09d80b",
-      "date": "2026-11-25"
+      "sha": "400eb74cdb0dd0e579eebf00ac03d586e8dc06ae391fe796a17f9fa8ffbd5c21",
+      "date": "2026-11-30"
     },
     "/distrito/6": {
-      "sha": "cfb008411584b59c013da1515f7049d1bf1979defeb0b3ed236a0fb32c5dfd6c",
-      "date": "2026-11-25"
+      "sha": "b7237f19f11754bad318f9017b87d955138ac0252d69f4e96b1cbd820b246f38",
+      "date": "2026-11-30"
     },
     "/distrito/7": {
-      "sha": "318c103d9ef762896d48e6d0c899d37b95be7a49908e73f3ddc6f0fda61f391f",
-      "date": "2026-11-25"
+      "sha": "01d3e380df46b78211bf4f1fac936d61c731058701730789953c76d7f47bf6f5",
+      "date": "2026-11-30"
     },
     "/distrito/8": {
-      "sha": "96f078a62a1a2f2efb4fc90a7e4d206412abce42378b6237a6e6df21b4568dd9",
-      "date": "2026-11-25"
+      "sha": "34d3ae5249acd86458edfeeae2039fedc5dd1ad20cae2e407d627d3a0e872986",
+      "date": "2026-11-30"
     },
     "/distrito/9": {
-      "sha": "4a3f53e899610305cf1eb4a60967d04b23e49d1d70bb07e06bef6a53d2a95ffb",
-      "date": "2026-11-25"
+      "sha": "a27d66aedbe799a8bbec12ea6dd4d9e5cae09b8f9911efcf0f73e735f7e360f2",
+      "date": "2026-11-30"
     },
     "/distrito/10": {
-      "sha": "f03a9cbb6628dddc71d09b5d9e58ad30e2e267a00726a304a691289973bfa8a9",
-      "date": "2026-11-25"
+      "sha": "ee3006e9cc7a033cba551ba0c67f74c6a4940790afe130ee2a85c2310c7745a4",
+      "date": "2026-11-30"
     },
     "/distrito/11": {
-      "sha": "c6b1d009b2a9c1d4094a72ff2fec44a113e38a02835353b20e41fa3ae1360816",
-      "date": "2026-11-25"
+      "sha": "7832e5f008d36f47a9f153810b706508dfcda7f6799ede6ba5cb756bf9164a55",
+      "date": "2026-11-30"
     },
     "/distrito/12": {
-      "sha": "4d9e5761e086924f1874d9ed20ed6fa981525817913f79dddc845a4bca21dcc5",
-      "date": "2026-11-25"
+      "sha": "9f1dc5ac9d349a9ee47ea193ca9614a1e080e2c285aade07db02de02f58b1790",
+      "date": "2026-11-30"
     },
     "/distrito/13": {
-      "sha": "a3ff04572fdb17a86f6964a19ddad907fd5398508394d427659a9d81f684a903",
-      "date": "2026-11-25"
+      "sha": "82e1965f38876be96cf087cb0f3182ed83673f863986ddcf636601016749a9a1",
+      "date": "2026-11-30"
     },
     "/distrito/14": {
-      "sha": "c68cbedd27bd34ae059d325b2ed9b96175035f8c26354ef50e77d103e1866ae9",
-      "date": "2026-11-25"
+      "sha": "933e6788c86a91442ec7e1e5310e385b3962197d4914dd75edeb0a7b3d3416e2",
+      "date": "2026-11-30"
     },
     "/distrito/15": {
-      "sha": "d68be0306d8dfae4928c3d921249de8127ac8b2f432de3fd24e078cf99151da9",
-      "date": "2026-11-25"
+      "sha": "6f9a1651dce18cd41631bccf872a621d132d0b2bcb3dcecba44390c00a333ea8",
+      "date": "2026-11-30"
     },
     "/distrito/16": {
-      "sha": "eba95b761835a2cabb67dfba4d1a480dbc404cea8ed65d0ba239db8b2269f116",
-      "date": "2026-11-25"
+      "sha": "1e05cc9e35e649592b258ae56fa34ee8ac70a3d6a1229d9db994a03a0a7d9802",
+      "date": "2026-11-30"
     },
     "/distrito/17": {
-      "sha": "7b24c6884f93b3c4746734149c62beef9a39e524c21036b4724547c923c61ef8",
-      "date": "2026-11-25"
+      "sha": "c2ce8f1cb7f744145f2fb54efe0960cd67bbdbdba999579b9f3575e65d406462",
+      "date": "2026-11-30"
     },
     "/distrito/18": {
-      "sha": "b995724f96395883f579fcd773b2da704a7c5702a4c7c653b0e9e8205dc7a47a",
-      "date": "2026-11-25"
+      "sha": "d1eb91c09d9cfc21506a6e410ba378fb7aae4c81130b0b3529d7198cc94ce6bf",
+      "date": "2026-11-30"
     },
     "/distrito/19": {
-      "sha": "3ca7950dce137bb5b1dce759124e25d1da3338bed99155e324a7b9077fe09335",
-      "date": "2026-11-25"
+      "sha": "e2e94f656b98ae491bbf0554dcd6795331c76a09c55a53d7c6afd0026eb97d90",
+      "date": "2026-11-30"
     },
     "/distrito/20": {
-      "sha": "8985b23b38d9047ebe8eaf3593d0070394df84a400569e748fe2d15e0ed1c787",
-      "date": "2026-11-25"
+      "sha": "c737d21a03690ddfe0f1748829db28e5a9b32048cc22bd12396cff0d3271c3c5",
+      "date": "2026-11-30"
     },
     "/distrito/21": {
-      "sha": "dd845e98666428e4e82b9370470aef5042c54c18e56322beaab75636e7966c44",
-      "date": "2026-11-25"
+      "sha": "6f08544e5e09b29e50edc380d03bd0ccba29a263dc4a43c0ac1ecb4462124f39",
+      "date": "2026-11-30"
     },
     "/distrito/22": {
-      "sha": "c7ff9e197b58b6d031e526bfd872c49e9b08ccf5466b787f8b4c90b42222dde1",
-      "date": "2026-11-25"
+      "sha": "a47e9b61ef50eff176c235686e5929af9c7e01059816fafb89f49083379239a9",
+      "date": "2026-11-30"
     },
     "/distrito/23": {
-      "sha": "a465055042686d673f73ab8d31d0c40f80865ffc11705281fabf8c6ec03e95d4",
-      "date": "2026-11-25"
+      "sha": "30f41b734094f56f86e8e706658a31e8fee08edb3b449b7b16342553d8443aba",
+      "date": "2026-11-30"
     },
     "/distrito/24": {
-      "sha": "dee8afa32451bea59846725d5f4024c0a120cd0d84706a4f8f31fcdc3992219c",
-      "date": "2026-11-25"
+      "sha": "9aa0b7cfbbb0395d7c6ed3d4bf7b8ab5d9461f0c1e32f813bc1846be61817579",
+      "date": "2026-11-30"
     },
     "/distrito/25": {
-      "sha": "0d72a322a71fbc446270e71dcde5b390110420d0f091a52bd83db3aca4b48fec",
-      "date": "2026-11-25"
+      "sha": "61641f2dad729b42f4401a98ab26aa7352a1dff97df10d979b5837fc5f7a51ba",
+      "date": "2026-11-30"
     },
     "/distrito/26": {
-      "sha": "11a78e45bfb0b6b4bfccc291e6ce189c8ec57c575308bd80950ee35bdf3e538a",
-      "date": "2026-11-25"
+      "sha": "7642c4863ff04165419641349cdee50186f464cf95022f677fb6ceabf10917e3",
+      "date": "2026-11-30"
     },
     "/distrito/27": {
-      "sha": "db8368536d4f3efd1d28da6a1ed3d7a3386f069ac1835900390ba83fdafe4aad",
-      "date": "2026-11-25"
+      "sha": "348a1f78ca3891937e83f8987ae1781a74150a2dfd605f7355ba4e894b7e040d",
+      "date": "2026-11-30"
     },
     "/distrito/28": {
-      "sha": "a09bfb908aef15530ad4a354bccfa4510e83a89f7618704619555c32c5bf23df",
-      "date": "2026-11-25"
+      "sha": "0a1500e0e0dc84f8059b2163d49c81bffe90200f3191420e412b8b90e4087594",
+      "date": "2026-11-30"
     },
     "/distrito/29": {
-      "sha": "369924a099dd2bfaa520d1ff253891644c0ddee6a64473b7171c5cced8f65579",
-      "date": "2026-11-25"
+      "sha": "aaf0bba5fa2f0b0b18a6b909f3e69a757a1c7b5a06b770b5e7872293eca41c6d",
+      "date": "2026-11-30"
     },
     "/distrito/30": {
-      "sha": "ff897f2947e542be415405f5cfc33769b627e5550754d252dae6bd954973c6ac",
-      "date": "2026-11-25"
+      "sha": "f18ff478787672e2a87ff9bddf20af23e9c8d3364f97de16924ef109cb6775c4",
+      "date": "2026-11-30"
     },
     "/distrito/31": {
-      "sha": "e99539bd6b5a75fe41b465909f5a7a1a48c2cc5f7114821d5e4e78d4a5661673",
-      "date": "2026-11-25"
+      "sha": "6e90034512de61ba5b607650baaa2071f8d958c921b9155b6f4a5d6aded1be31",
+      "date": "2026-11-30"
     },
     "/distrito/32": {
-      "sha": "aa740115926efd96c41a32d48f6131874875374f405506092fde035c5d5bca90",
-      "date": "2026-11-25"
+      "sha": "36ffc8971df86df81011713548f86b575235b14012b94ce674bce091d9d284e8",
+      "date": "2026-11-30"
     },
     "/distrito/33": {
-      "sha": "2a50b0b6082084b59a0204545ee3d486cf9079d7b4013e3be95803b15931d818",
-      "date": "2026-11-25"
+      "sha": "229bd7adad74a80559e774e4374aad821aecbbba55409097e0a56657a8880ef6",
+      "date": "2026-11-30"
     },
     "/distrito/34": {
-      "sha": "3dc5448ed7794e2b33cc1413e1c9b8f6b8723e449b4336ec50266228a1c6c35a",
-      "date": "2026-11-25"
+      "sha": "2ab3683d54d995960a797559b765bd8c053ad82ca237a2f132ab86d560b286ff",
+      "date": "2026-11-30"
     },
     "/distrito/35": {
-      "sha": "e34195c1c7189867a18cf0f56342341b4005a69e09e7e0514cb9312bc0ee0fcd",
-      "date": "2026-11-25"
+      "sha": "fd4f2ea907087712068ca5190f03db2f6ff7d56e7739fad922757eddb0a05a90",
+      "date": "2026-11-30"
     },
     "/distrito/36": {
-      "sha": "b3c2fcbd7ce89826bb37331042e91244b42ea4f77c740e953a42162c4ea06b19",
-      "date": "2026-11-25"
+      "sha": "e3a1c59397a4260bb2339ef232f8f181b317b2f204fe76a57ade49047a0a55df",
+      "date": "2026-11-30"
     },
     "/distrito/37": {
-      "sha": "3fc8dcddef55aacad14e03f69db34ca2fb79b571431877cb26e1964e73f29a7d",
-      "date": "2026-11-25"
+      "sha": "18c2d7e2c2139f93d984446ae845d829693f4e44b4402c48da2f63004ed10d25",
+      "date": "2026-11-30"
     },
     "/distrito/38": {
-      "sha": "55922ffe1abedf13406131fe1992156d4a097e7f72f23ea9b7293f135ca181f6",
-      "date": "2026-11-25"
+      "sha": "465ff0ae71634bced636e4791feabac6ba88e32bd1c74327b9020b23ffe355e9",
+      "date": "2026-11-30"
     },
     "/distrito/39": {
-      "sha": "58e398b89114eda5865c184b598bc28773c8f4cc63d483283164618de43dd562",
-      "date": "2026-11-25"
+      "sha": "2a6bac5e27f327f05c09a2633672a999329ff5145076ec80e92f4d20f0f3db92",
+      "date": "2026-11-30"
     },
     "/distrito/40": {
-      "sha": "c9bc5b2aaa6d08c5aae13956f53165bf4da371bb4cd860dbfdfbb9c98c8212d3",
-      "date": "2026-11-25"
+      "sha": "74df24cc6c5c3a2d1153ac85fe26753b7d37b57516335910c51356b7d606eec2",
+      "date": "2026-11-30"
     },
     "/distrito/41": {
-      "sha": "e432ab16067cdafee76c6e7c6f939b17072439dae5ef87e05696f07165886e7d",
-      "date": "2026-11-25"
+      "sha": "257d595fd2c0c828f11e2b184fbbc174e50a99c58a19a0bd84dd7c866a31ed5b",
+      "date": "2026-11-30"
     },
     "/distrito/42": {
-      "sha": "36097cd298204cdd555ab6c9807b4409f0dd7efd09401cc9ac2ed300ce058e84",
-      "date": "2026-11-25"
+      "sha": "6635ee7ee6bfcbee6175b8206082a97b9996f690f00f893ec8f8e0a7b6d92ad9",
+      "date": "2026-11-30"
     },
     "/distrito/43": {
-      "sha": "64a8f1d03e736df2f9d5bfaf3d414064dfa70127fd4d5d0ba90b5f053ba096fc",
-      "date": "2026-11-25"
+      "sha": "f04f6b1d8ce0eee721cd2ead6afa5601d4e2ae4399468f579125037323af4a51",
+      "date": "2026-11-30"
     },
     "/distrito/44": {
-      "sha": "fcf76a34f0f92bc5f210ec7ddd444221f27b9eb52c6be20ab3ac96615f1f2317",
-      "date": "2026-11-25"
+      "sha": "b4dafbbddea3f7fd9cdf5b6f42e90287ab06d1b4cc81849f2e38bbb338befc48",
+      "date": "2026-11-30"
     },
     "/distrito/45": {
-      "sha": "6a9d959af64310693da1e07037ac3653aa489670888dd71415ba03c63c3eb63e",
-      "date": "2026-11-25"
+      "sha": "7e80ed197d560a66aa31f80ddcb1ed1bd25a778d38d43d8dbbc446a6bf1bcef9",
+      "date": "2026-11-30"
     },
     "/distrito/46": {
-      "sha": "e7b537372079a08a5fad62a18b554e48507888f6059afa7b5aa7f8cf807b6845",
-      "date": "2026-11-25"
+      "sha": "fa938fdecccbe7efcf7b8ed393bb333e46fba3ce69ff59688f2dac7605705e82",
+      "date": "2026-11-30"
     },
     "/distrito/47": {
-      "sha": "4610e97f6cf3970b5a973783d57c90a9c8865171970088a35d1733b94016b592",
-      "date": "2026-11-25"
+      "sha": "eb224694a1751189e85d5b1c89afe981c909d513f0a3a2b4ca8bad17099e442c",
+      "date": "2026-11-30"
     },
     "/distrito/48": {
-      "sha": "0a140d1d83ffe14da637922faf268e58c5c04ac12b9f2e456dcacd272b33dda5",
-      "date": "2026-11-25"
+      "sha": "3c57e120870381b14228f89e0d05290eaf145a9ae8b5327fb37db62760380d26",
+      "date": "2026-11-30"
     },
     "/distrito/49": {
-      "sha": "1f2a185ab2e1390dc65c02eb531bd848c8b5226824d3265b3b98bd6a1a28fb71",
-      "date": "2026-11-25"
+      "sha": "3da3c90b655ce100e034b272cd5f57999ed0a30081817c252efd5953e9c310c6",
+      "date": "2026-11-30"
     },
     "/distrito/50": {
-      "sha": "9a465b950a57728d411aed64cfa38b04102a8de39b7d0f821113b1b21a0c01f4",
-      "date": "2026-11-25"
+      "sha": "2facbb08162d2082ef4560799997380c8a1fd6b9a8b19facc639983f56640d30",
+      "date": "2026-11-30"
     },
     "/distrito/51": {
-      "sha": "2c2a48d4a6115876436a3d8bb550dfa0523bcb37c9e1a8cfe06e777602dca3e1",
-      "date": "2026-11-25"
+      "sha": "22df9e8f5870ad1c8a99b026a0444204b5834247b9a25ce777eb93e59be4aedd",
+      "date": "2026-11-30"
     },
     "/distrito/52": {
-      "sha": "5b57f18a62453c9dad5bafbd7aab2f92f9d983671b770a7f3a58be3f80dd086a",
-      "date": "2026-11-25"
+      "sha": "cd6c0ea0037868205b569e45fa3aa369490379a7ce4fdcc70c594dde4f204721",
+      "date": "2026-11-30"
     },
     "/distrito/53": {
-      "sha": "448fe131b88363f7f3c5c20d21f52a9fe24c95c449facaa387e1dc7b73eecb85",
-      "date": "2026-11-25"
+      "sha": "070737ba982438255215d8815c31781aa02dadc80e6802013ad232decc523189",
+      "date": "2026-11-30"
     },
     "/distrito/54": {
-      "sha": "e702c5f2984ca49b8dfd22e4d45cad37b6e4588e088dbd5495a82fe50a057005",
-      "date": "2026-11-25"
+      "sha": "d9edb6288f74385f8d32286ef3d32a8f8be1c194386aa5b7e5959b6a6177b652",
+      "date": "2026-11-30"
     },
     "/distrito/55": {
-      "sha": "36ac992db9a97ebada259820470232691b1c9823f21e1adeea673a557d4260fd",
-      "date": "2026-11-25"
+      "sha": "b2c17398f48c3d6541a759d1469f5c20dc6b85ca22d595f6db0999a251f443e6",
+      "date": "2026-11-30"
     },
     "/distrito/56": {
-      "sha": "a4901b27ad5439bdf6f7078b44571daf86d5c1e2f255b2100a3258a006f74933",
-      "date": "2026-11-25"
+      "sha": "827b712b5fa7088016e2c5bf84e6d2a3c7ec5820a5e6f936c8a79b67da47195b",
+      "date": "2026-11-30"
     },
     "/distrito/57": {
-      "sha": "662ecb65e79b36d66c6cd364ab1c4634bee3d12a92b2bafd00e4979d9b3fbc2d",
-      "date": "2026-11-25"
+      "sha": "03a8da9becae6f5b8f82c457c746827b1edc71c58d035929202db1542866f54c",
+      "date": "2026-11-30"
     },
     "/distrito/58": {
-      "sha": "f69bedf63f99c0eaec10647b0b032c1e7381be3ba086c2b632f8ee51518bca4d",
-      "date": "2026-11-25"
+      "sha": "4919c013777e2e4b5e4758956c257df7c5425f0d9fefc9cc3f82e2a8fdbc5388",
+      "date": "2026-11-30"
     },
     "/distrito/59": {
-      "sha": "506955dbb1cb3cd93dbaaa6579c26dc4f864fdd5abd0ce932015e5f54b630c69",
-      "date": "2026-11-25"
+      "sha": "8a825c2928fd3632bf20c2fe4d15de5591f5323e72261c5b15bac772e401369a",
+      "date": "2026-11-30"
     },
     "/distrito/60": {
-      "sha": "d1622673fae2e99a3a8aac07adda32f43ab2b51fb5c27d0239d7544c02d1617a",
-      "date": "2026-11-25"
+      "sha": "5c146642dd07bdceb0f6604aead71bd33584c7332c6caed61beed5564bdfab89",
+      "date": "2026-11-30"
     },
     "/distrito/61": {
-      "sha": "bf4099fab1ea9b6b469e3ddb8f7ddf7d01fa7c12e4150357e6ee8824bf2dd793",
-      "date": "2026-11-25"
+      "sha": "b6412dbbf2a01fd47115b7e17ace9f95b4623e0dca04e9b007fe75b5f7c5fec5",
+      "date": "2026-11-30"
     },
     "/distrito/62": {
-      "sha": "075abd523e616e2a67b3b5556100031063e9b22da1c43a3dac5d0c6de8fffd04",
-      "date": "2026-11-25"
+      "sha": "5638af15d8f0ab855f90e48c8479b8d3b99d9630f8209546f8b633a887ffe498",
+      "date": "2026-11-30"
     },
     "/distrito/63": {
-      "sha": "4bd9a2261313aec0d8fbeea43574a44548fddb4d7040f4d4597992de709635e9",
-      "date": "2026-11-25"
+      "sha": "5b51357635b48d2b8b95ad2a5d96e6ab3a31f71386065a2944c9c676e27065c0",
+      "date": "2026-11-30"
     },
     "/distrito/64": {
-      "sha": "2dc32836ddc9166fb46181d6312354a635e6b31439b919c1c557d7f625ee14f1",
-      "date": "2026-11-25"
+      "sha": "9fcc48ec4e9e4e8491c7f15e6e96cfd5b2746b195e71b071833c4f0fbcdda575",
+      "date": "2026-11-30"
     },
     "/distrito/65": {
-      "sha": "8698fb909089ceb38b5f21dd581ba7cd2524dc2a5ee68de38551c389d3c41738",
-      "date": "2026-11-25"
+      "sha": "3aaaccd3dbfa6f80e30d9b2fd2254d5ae30e1f81627671cabccc009ff49184b5",
+      "date": "2026-11-30"
     },
     "/distrito/66": {
-      "sha": "bb0041637a19f3a872b6557d21472c8fe0315a65c56ab37efa529c76fd7434f7",
-      "date": "2026-11-25"
+      "sha": "2df75b8b18ff578884c9cd430b6cc444e1758a29468c26fb53e051a9784c4c63",
+      "date": "2026-11-30"
     },
     "/distrito/67": {
-      "sha": "971a6d0efcbae23d7c61eec7c958887dd51e702d45dada935adfe44391904be6",
-      "date": "2026-11-25"
+      "sha": "65e0132d5d960a3d27fa141f34d51ffc1973752c8814daf4f5b11d7f37113bd8",
+      "date": "2026-11-30"
     },
     "/distrito/68": {
-      "sha": "933a128686462b0bbf0ebc57ca8f17daa796d15d88bf74ef1bdcf9ee520df79d",
-      "date": "2026-11-25"
+      "sha": "dbb0f899869e59cfcf6c523f5f5f36785ff070c3f103e68ea0161be94b3bab42",
+      "date": "2026-11-30"
     },
     "/distrito/69": {
-      "sha": "0b64b4c2b7ac07daa67dd6169276888d32b1823adedb5d6a0021cb2301f121df",
-      "date": "2026-11-25"
+      "sha": "d733cfc2718c5e21500ef84453c428f12323a1c46e965f96eef1643cf1b6b74d",
+      "date": "2026-11-30"
     },
     "/distrito/70": {
-      "sha": "3d902ca43ac9c854ee03c161860b324ce4565a1022514567e1188c9a63e0f198",
-      "date": "2026-11-25"
+      "sha": "af0dbda0618b5729f78f5310ea07c7bb09942e7528dd7e8c3113279a8eecbd66",
+      "date": "2026-11-30"
     },
     "/distrito/71": {
-      "sha": "911b062be3f21452162f9a5e048e2916cbf9e75c85d619a7769eae08b6ffc60e",
-      "date": "2026-11-25"
+      "sha": "4dc662ec971beea552dc086517b04f5c856635388ce25e1a1e6649fde64b3110",
+      "date": "2026-11-30"
     },
     "/distrito/72": {
-      "sha": "c03cdc15b3f82ca4641c82225e5ec6cbb23c30e9124d410abfe9812921c7cd42",
-      "date": "2026-11-25"
+      "sha": "321a2827d435809828160be66055f734f59d04eaca88908db7a8f3343d706eb1",
+      "date": "2026-11-30"
     },
     "/distrito/73": {
-      "sha": "441b65bd3ac2e43fb48483720cc7abb40e0ae8b60f30bf0dacfde98cca99f7cf",
-      "date": "2026-11-25"
+      "sha": "45bceb6d263a31019a8d322526fdf83b3743de72dc0bf4ab478f85ab4be63d5f",
+      "date": "2026-11-30"
     },
     "/distrito/74": {
-      "sha": "e483a45d5f2b2e780212bd60b326989fe22f6cb69827dea3d536980c9b8c8b16",
-      "date": "2026-11-25"
+      "sha": "41cae7556bc27bf1ecda55eb84df3bb0313330745a32c3f5f3c0e6ea909ef740",
+      "date": "2026-11-30"
     },
     "/distrito/75": {
-      "sha": "aced1852d12123f90e7a2117d2cb64bed6cdb7a4ece103334129f94e0466a426",
-      "date": "2026-11-25"
+      "sha": "6a06be189898b19d7d6178b8604a93b31a9e8557649492f46ef6af0385eb4000",
+      "date": "2026-11-30"
     },
     "/distrito/76": {
-      "sha": "62dfe572fbc79620a1fdc3a552754a7a041564ec68240fa68e3d0f5e948fa3e7",
-      "date": "2026-11-25"
+      "sha": "18b237457b076b040fae6ee632daee70932b89efc5af52adc0b0805135c054e4",
+      "date": "2026-11-30"
     },
     "/distrito/77": {
-      "sha": "1cd591c564fe8c4b9fe479f1b042861dc63ba1459c352f7e8ed3ee0bc684ef61",
-      "date": "2026-11-25"
+      "sha": "8f097ee205e5c8b80366a29e24f39c8612d6620561cbe19a879539c8cf254c06",
+      "date": "2026-11-30"
     },
     "/distrito/78": {
-      "sha": "da3c6cfba19d34e4576b92ef6adf4c23908770f98b3b75805132ed9d81f6d0b4",
-      "date": "2026-11-25"
+      "sha": "b5fe5e731b8818211a265274e82461eb0021843c96d17d2dcf024c18bdd1db21",
+      "date": "2026-11-30"
     },
     "/distrito/79": {
-      "sha": "af86748f8f176fce2f09b3ca7b5e8da7e605db640c29cf881453771ee399959b",
-      "date": "2026-11-25"
+      "sha": "ea295e4eccde2f343ea428619cff00a2fa1881f6c73f971c510da60e365dbb57",
+      "date": "2026-11-30"
     },
     "/distrito/80": {
-      "sha": "e7b18711733b273fb78f523f26e87b8832ec71ff54034f49e2c612d7dc4d8b05",
-      "date": "2026-11-25"
+      "sha": "bd380e151dd4bbc6a9f2156f0b1af2c1b39c94789cc445dc9444023dd1cc32ca",
+      "date": "2026-11-30"
     },
     "/distrito/81": {
-      "sha": "a8c165f98a5682862dbb961112f7219e23b17fc6a43c50f04efc433a38431793",
-      "date": "2026-11-25"
+      "sha": "1b56e0711284ae6dea794bd835e0149576596ad2ab0dc1851b9892815cb89b82",
+      "date": "2026-11-30"
     },
     "/distrito/82": {
-      "sha": "517bfe88c5a36da78687cda21ae9be3b0f200b0fc1e6599bcad1e65a0895e7ba",
-      "date": "2026-11-25"
+      "sha": "da46c3eab9dd3a77fa788c56e08c0a98b8ba41cc89ea7d0bc4cc8b371e7e2123",
+      "date": "2026-11-30"
     },
     "/distrito/83": {
-      "sha": "a2c1b762a5d89a2ded769bef98b0d4c1919efc1f2f1facdbb96c83b14b5d228f",
-      "date": "2026-11-25"
+      "sha": "99e2990d62df71214757da50a156daa09f132432eed2e8484f2e73f1dcd170c6",
+      "date": "2026-11-30"
     },
     "/distrito/84": {
-      "sha": "b1667d932a6e7e8de20a5075448d1ba870d1fc5a772228d3708d58a7d41db70e",
-      "date": "2026-11-25"
+      "sha": "3ece748d88877fbcfdc3bc7bbbff7ab68981834356967da285209568f4a05c5b",
+      "date": "2026-11-30"
     },
     "/distrito/85": {
-      "sha": "56c04206659ba5ffc52a510aed455587bf09099abefb02401ac5f2a688e7188d",
-      "date": "2026-11-25"
+      "sha": "2dfbfccd4787b305477ff3955e85fda09a472f3defee01c0140c22028241cab4",
+      "date": "2026-11-30"
     },
     "/distrito/86": {
-      "sha": "3e3988848e5b9ecf257e42da4d94b5ee2c06808f2253af2367390543af220a93",
-      "date": "2026-11-25"
+      "sha": "75166773a71aaab984361c2b1a1252ea24c57b7eebf3c2d4289872ded643e28b",
+      "date": "2026-11-30"
     },
     "/distrito/87": {
-      "sha": "2b58a940c3cce118071384ee63ec6368298a5ac9f2f98dcbc9007e47469b1d6c",
-      "date": "2026-11-25"
+      "sha": "a4c31a3fd79341d194867740f888a9ec75dc0a5fd0d838dde1894835a0a5ba1a",
+      "date": "2026-11-30"
     },
     "/distrito/88": {
-      "sha": "77c9a762c3dbe0a6b9ddc04c7b2e793f3488ae0946cd59ef3d1821482fc7f35b",
-      "date": "2026-11-25"
+      "sha": "0a8e43215b3bf3e8a0c815cac70f9a10f5896f3e5e73f106b8ff35f10bd4a071",
+      "date": "2026-11-30"
     },
     "/distrito/89": {
-      "sha": "7d1fe79b7de6e62ed27b611b0cce759990ab69b05ed89e1e69ef64b1da65bd64",
-      "date": "2026-11-25"
+      "sha": "410878d8f90962dc8003e7de75a90a61e48d4eeec6f403e55baf0d9b7ef7b0f4",
+      "date": "2026-11-30"
     },
     "/distrito/90": {
-      "sha": "34322923d33564bde8e75cf8637027caccf88b022d406ee623d5ab061b4b409a",
-      "date": "2026-11-25"
+      "sha": "23de237aa7557149122353c832f8789b3aa4212bc1570c137370e4068f19bb9c",
+      "date": "2026-11-30"
     },
     "/distrito/91": {
-      "sha": "98d902e5db5226656c72c6d058297da70de7c29a41dbb7f04477e6b943ea8421",
-      "date": "2026-11-25"
+      "sha": "4a16b753cdc418a5d16ccb78a67f59cfb485edb4c9ce60e709b9d4e423147b9e",
+      "date": "2026-11-30"
     },
     "/distrito/92": {
-      "sha": "e116678fff641e49d4240f1f92d148dcbad85c56287216d1354b8e7add2bec65",
-      "date": "2026-11-25"
+      "sha": "7f2d659e187ca62a1305006ba762e8a856b4c1ad160d8c7f08395a5feb4a948c",
+      "date": "2026-11-30"
     },
     "/distrito/93": {
-      "sha": "70618071b6f89acb5565d3788c850b4100639e649234fb8af67b3a03214c16bd",
-      "date": "2026-11-25"
+      "sha": "128429d14c4bc66b46bbc3adc49b77977429a5e3786dbba92ed0554645ba69fa",
+      "date": "2026-11-30"
     },
     "/distrito/94": {
-      "sha": "c07fd60f0fbfbaad8c9356a4bdec061edd1911b84f873ba947ddcd3f5da92592",
-      "date": "2026-11-25"
+      "sha": "77bf9d0be9491ebcbf9046b6b0d4bf9145b8d1723aa8ce569094f5e67171f3e9",
+      "date": "2026-11-30"
     },
     "/distrito/95": {
-      "sha": "f19d9ec87e3439d1c83aa042c972619b0aac2b9b153681f01f033aa7ddcc73e8",
-      "date": "2026-11-25"
+      "sha": "5b2e1f9db17eda2c96caba4acb91be8ba410370e104d7ab13e9bc80cabb0c901",
+      "date": "2026-11-30"
     },
     "/distrito/96": {
-      "sha": "8c24d26247545f4f8704a54dfa892ab4f37206b34cdeebd901f9fb520c56017a",
-      "date": "2026-11-25"
+      "sha": "8e86499178795d3a1bc906e5244a5fe7ffb0c543c31051d0da4ca5c4965e4819",
+      "date": "2026-11-30"
     },
     "/distrito/97": {
-      "sha": "4b0e7a78ba22c223f6e7c2c01d2e0bb13ac45a7603ac04cb722b956fb62e75e5",
-      "date": "2026-11-25"
+      "sha": "90c0b12533ff5f892983f79e3f1ebf95caf386f59c186708969d17682c472251",
+      "date": "2026-11-30"
     },
     "/distrito/98": {
-      "sha": "034893b3bfb1f38b399e274908887368980e76d663c75035f31706762f6660bd",
-      "date": "2026-11-25"
+      "sha": "340ac3b84f978950224768493e017a22ed69983e53477d21656980be9115e522",
+      "date": "2026-11-30"
     },
     "/distrito/99": {
-      "sha": "bfb451bc08d735b07afe37256f06599eadd333488ed26a5f9d7ee512eff41739",
-      "date": "2026-11-25"
+      "sha": "0b3b10e20f96e4a53d72a1e89f3719b2afccd4dd0eb8e47cb48786d6c96bc2c0",
+      "date": "2026-11-30"
     },
     "/distrito/100": {
-      "sha": "811eb0d27ae0d1dbe5d09cd3b65ceb8ffa6a7c242ce0c955f1e844e738049003",
-      "date": "2026-11-25"
+      "sha": "628632d202d6b947fee3ad2ce15f49272796044e5509122a0c8fef1e408b6640",
+      "date": "2026-11-30"
     },
     "/distrito/101": {
-      "sha": "887fbc58c67f2b573afc86a8cd4f55f71f969614413305e93c81cdb0db3ce7fa",
-      "date": "2026-11-25"
+      "sha": "0177b19f96e2884486179214e2f2adb6bd3043769c7953886015f240067a279a",
+      "date": "2026-11-30"
     },
     "/distrito/102": {
-      "sha": "11fc8b5910be44ba856f268fe4475961b176143cb788a4849ff81bd92dab687d",
-      "date": "2026-11-25"
+      "sha": "13a265f7dc8a5bb387d00a368c3e8ab022c80ba26d9f8c1be401a1288f926c6e",
+      "date": "2026-11-30"
     },
     "/distrito/103": {
-      "sha": "caea7c5e6ec09c179510ab1546aa9f0926a2ff33151a1a2dcdecda1141f0e811",
-      "date": "2026-11-25"
+      "sha": "201be2f36af3e636fc7ebbae5b66ce21f46e515ac913c8ebb813b2ec0bfa5887",
+      "date": "2026-11-30"
     },
     "/distrito/104": {
-      "sha": "c55cd303799d659f503f18662715b0b3fe736472fe431481a245ac022b793638",
-      "date": "2026-11-25"
+      "sha": "d4d73976062fb00dad887f0d54477a89d99433d8ecc773a522e673fde34eecc0",
+      "date": "2026-11-30"
     },
     "/distrito/105": {
-      "sha": "4e3561b2863860adc4ee69b28d6b5fed59c1fb91ede97c4ab499c1f5794d4775",
-      "date": "2026-11-25"
+      "sha": "28b2dd82a2e93deec593aa52588b691011f3f9f5a6a687a62ba57a1c6c65b9ac",
+      "date": "2026-11-30"
     },
     "/distrito/106": {
-      "sha": "4a1880f789446fa157a6683e73358b444c8557c08a74c4e956fe0bdc9a392c5c",
-      "date": "2026-11-25"
+      "sha": "333032c01f933b297d66a5998b60b6f44dc689687c75de8132429ba5c77996fb",
+      "date": "2026-11-30"
     },
     "/distrito/107": {
-      "sha": "adb190574f2060eea69633425220b2c6440d8be38717efcd288c74a139634f37",
-      "date": "2026-11-25"
+      "sha": "04683df4266aa8293a865deb77073f83844e47f4390bbc83df7b0e3b81e5505d",
+      "date": "2026-11-30"
     },
     "/distrito/108": {
-      "sha": "4ed58043d03c0930b49032609fe8b2526d033ec69f0a695413b9898d68bd7633",
-      "date": "2026-11-25"
+      "sha": "e7854e9a72de7ed90c1d8e0085e2d222a0159da50104888f557ea6e967251894",
+      "date": "2026-11-30"
     },
     "/distrito/109": {
-      "sha": "b78744dfbaa76d1f3b4e8241e39622cf8be0909e24a2ae83da55bb3066d8b0f7",
-      "date": "2026-11-25"
+      "sha": "800d32e69f2cd13f663f7bc99b80b9f660c43936c7b4a642b8214b59fba9ccec",
+      "date": "2026-11-30"
     },
     "/distrito/110": {
-      "sha": "640825ac8ce848c602d49f566906f84678e88f01a00b3db490e3cf2068a49c63",
-      "date": "2026-11-25"
+      "sha": "079248df125a834b74d4e7c36b9b3512cc6cfce46d8ce6445fd90588adaab109",
+      "date": "2026-11-30"
     },
     "/distrito/111": {
-      "sha": "9134061a66506500cf43030ac8a7bcaba8fbbfd6663dbe11e2629320b33484b7",
-      "date": "2026-11-25"
+      "sha": "bd7d22b5f9b038ce78a71e0df0d312e845c2c9332a02d4c26ed35b2a28be760f",
+      "date": "2026-11-30"
     },
     "/distrito/112": {
-      "sha": "94ac896021190136ee74b316548c5827dfb3d4502648a5b27d15c882b5ef2a66",
-      "date": "2026-11-25"
+      "sha": "3884f8a67755dca33d337b433aa42040ad54ff85af1eacebe744bb796abcd590",
+      "date": "2026-11-30"
     },
     "/distrito/113": {
-      "sha": "146fc4b2b57ca1f0ada42cf1a373a7b44bc903e111735c6670bebfe236d06dff",
-      "date": "2026-11-25"
+      "sha": "e98dbb45a7e0170f469fcbdbadf719468f6fe64156b5dbde96f8d13def0e85ab",
+      "date": "2026-11-30"
     },
     "/distrito/114": {
-      "sha": "774c798e95c00caa5c8f35079e48314d2f22e6402b567ce79528798c4a54f4ae",
-      "date": "2026-11-25"
+      "sha": "2e41b91541e2a29f4aadf471ed20c3a93cb94ff2438c92fb48009f32fc6da030",
+      "date": "2026-11-30"
     },
     "/distrito/115": {
-      "sha": "5aea4a12cca1eadeae5902e101111460e91064ce4343544e81dcfd4ee51c05ca",
-      "date": "2026-11-25"
+      "sha": "7cdda8b1cb19ce28fe10ac4048f59231efe0f6c38c24e2504e37d9d6edd74d90",
+      "date": "2026-11-30"
     },
     "/distrito/116": {
-      "sha": "b3c1ec25c56781abc274220c2ad29ce81024d67a81813150b791233b2a0fccaa",
-      "date": "2026-11-25"
+      "sha": "20fb4237bd033a6636d4e92c77bbeb9f81d2c5992b9863f5155adf1030a62457",
+      "date": "2026-11-30"
     },
     "/distrito/117": {
-      "sha": "f435667d1d8a61ea6661533732e27eaa2f4e0c888121d233b00f65d5e36774dd",
-      "date": "2026-11-25"
+      "sha": "07ec97378701cc96d5808d88d0cf79bbd922ac7b0be8f6acc751adf77ce7ce79",
+      "date": "2026-11-30"
     },
     "/distrito/118": {
-      "sha": "038efab8cf4ba38ff747ac8e136796d1fcde805c983638dc08fbd6be6022d97f",
-      "date": "2026-11-25"
+      "sha": "5f191c61687a47ec57d1669603eee05b9c3691a7ffe18ee2d658562eb8c4193b",
+      "date": "2026-11-30"
     },
     "/distrito/119": {
-      "sha": "ab37672bc24b391e6c3b6575c9b1532e75ab6d2c33e753b67219053c05a6585e",
-      "date": "2026-11-25"
+      "sha": "d7ea0287904005f320954be77607acf24c9c08670f8856490d33e14a67262fc0",
+      "date": "2026-11-30"
     },
     "/distrito/120": {
-      "sha": "224a1443fe3beb9a6fd8e07f9817b65a68e46333dc308b8d626d0d4177b83ead",
-      "date": "2026-11-25"
+      "sha": "7914baa504060ec4c5ece6215ef3988afb5fe320f5b795632c4070931e512423",
+      "date": "2026-11-30"
     },
     "/distrito/121": {
-      "sha": "13c22b8b87224218cc41b44d48d94ffaca47b2218b661925a7ad83b093cc980d",
-      "date": "2026-11-25"
+      "sha": "7939230a744c972197f90de1461c0567d93cb36e5603182d3805ecc4b21eae4b",
+      "date": "2026-11-30"
     },
     "/distrito/122": {
-      "sha": "0c6336cd0154c6d593583696c62e0ad858f97a3854d9b22fda07ead8cf70d3b8",
-      "date": "2026-11-25"
+      "sha": "020843a2cf3616ada47c6659777075d6c41320526aa12eb2a104d41c4fcb9341",
+      "date": "2026-11-30"
     },
     "/distrito/123": {
-      "sha": "44626128f46f67e54c400760d889a2aec6f49c047ba82fb660d5efc6cec2be99",
-      "date": "2026-11-25"
+      "sha": "84413da057e46e50aeae6517d77b283ed931a8484971a9bb69cd1353949a23a3",
+      "date": "2026-11-30"
     },
     "/distrito/124": {
-      "sha": "034c148c3bd7a000472884f058564ab08761e8e8eb28a359ef7d6d727e263553",
-      "date": "2026-11-25"
+      "sha": "135fee1bf5821c9edb9e36a7267dcb27d195c3add7230c8ce32665ade6da5b05",
+      "date": "2026-11-30"
     },
     "/distrito/125": {
-      "sha": "2dd690c2943bb47e08b51e23b8cfaf88d1ac0119ccfc7e369b90fc56a234956f",
-      "date": "2026-11-25"
+      "sha": "af2304525fdaa9d85cb96dec8a2bb6a8751f4187550a47af47da983bb24c40ce",
+      "date": "2026-11-30"
     },
     "/distrito/126": {
-      "sha": "37e783c2b88ba98ccc73027bb3533084b1f1898990acb9fad7f42acb8394d5c7",
-      "date": "2026-11-25"
+      "sha": "b44792539e6c94d88e2c601646f5e27420e332c191ed69b0e5592b527a2be240",
+      "date": "2026-11-30"
     },
     "/distrito/127": {
-      "sha": "f97774d29d03234d12e83884542cc420cae99e3e3df28b14053093e13d33f1cb",
-      "date": "2026-11-25"
+      "sha": "af613a727fffa892345cd0c5157b541ede0d421866233482dcbe8cb443642414",
+      "date": "2026-11-30"
     },
     "/distrito/128": {
-      "sha": "067f7c13ff4e6284038d28459d45b79c0c322b36b35aa0ed23baa204b2614220",
-      "date": "2026-11-25"
+      "sha": "5191a08f9a797f248acab4be03d059c8f2873a948ac82abbe0939c0e4c33f198",
+      "date": "2026-11-30"
     },
     "/distrito/129": {
-      "sha": "64010c45fbc8f28713eb775720fe4da16c4b7f84b41b5f755cbf99fc5bc6bafe",
-      "date": "2026-11-25"
+      "sha": "609392e798b922a930ec4cf9e5951feac5573782c3f67757c88c04a96878cd86",
+      "date": "2026-11-30"
     },
     "/distrito/130": {
-      "sha": "ca9c44484a042f52966660a79292ba11d9ff079d120ce9fa22b928e8ba26302d",
-      "date": "2026-11-25"
+      "sha": "b45bb68266c1450c2d47a79224c62e7c19957f5fb212bf6dc516e4187840dd09",
+      "date": "2026-11-30"
     },
     "/distrito/131": {
-      "sha": "940f94fc09b2f80967998643df9fcf0d68b0d89534005846293c6ccbee679882",
-      "date": "2026-11-25"
+      "sha": "eb2c8c9de19416ef37e0a924d0183bb9ff45ce5ac3b144434b9b7ab53eeeeaf6",
+      "date": "2026-11-30"
     },
     "/distrito/132": {
-      "sha": "9e2f6bf4196d609e79d2d52a7764bd5d21a8c8d119285534746e4e197f53464d",
-      "date": "2026-11-25"
+      "sha": "468700b3a84e1f7bb1fa8816912a25d25c1f3949a0c748b2c02c6dc5ea88cfdd",
+      "date": "2026-11-30"
     },
     "/distrito/133": {
-      "sha": "0cd2a77286403eed1f7ec773ccfafda2c9eed7472deebb63c4c8173831bc7c37",
-      "date": "2026-11-25"
+      "sha": "1cda95405e645e7a706f64f03914f8a3898fdf8c6226be66312b9933321118ae",
+      "date": "2026-11-30"
     },
     "/distrito/134": {
-      "sha": "25a58bf0f55babaaadfa463759fc69a6ed7bafba0d7bda2831fe33b1cfd4a211",
-      "date": "2026-11-25"
+      "sha": "531eca22506bfbe8d20a526ef51804ab6a1c5c2cf9333010cb0557d370873f89",
+      "date": "2026-11-30"
     },
     "/distrito/135": {
-      "sha": "6823133dce22c613f7acb5215c83cfc3a629b781c27616fef35209dd21c93a08",
-      "date": "2026-11-25"
+      "sha": "e3b92cfd39557223a6ec947f88f5098bb6bfe3290c432187463fc3a8a07a8669",
+      "date": "2026-11-30"
     },
     "/distrito/136": {
-      "sha": "34ebed6aeec18b05880af6e57e3fe50da97db36d94e85c8303aa3cc2ba454825",
-      "date": "2026-11-25"
+      "sha": "3cb4b39ea050f9b6515c9c3da56f0a17fbebeeec35a4237e2f43a61c74f2bad6",
+      "date": "2026-11-30"
     },
     "/distrito/137": {
-      "sha": "d9793d59a3486cd37ab15e3c7349fed33f293a5d0955ab93ce3abffa527344fa",
-      "date": "2026-11-25"
+      "sha": "cf7e1999df47efd493747887cbdcb3ebb51aa83ff15526d01c7a6f2439f5d0aa",
+      "date": "2026-11-30"
     },
     "/distrito/138": {
-      "sha": "fa5c8a63f03b5d3faef9549d622948396af5b9f001afef804a980fb49d7f78fa",
-      "date": "2026-11-25"
+      "sha": "31293e2da69a1cd7bc8edb7ccd430f638e8247d4dec951a0dbd0140754b7ea36",
+      "date": "2026-11-30"
     },
     "/distrito/139": {
-      "sha": "828ff93b006ee1a6ab74eeb4c7bd4ba7f77b59265f3e35ea3307da208b115109",
-      "date": "2026-11-25"
+      "sha": "cbb174b4bd0d33e655bcb0e0aa164c3f3fe03b23d7a778785c66fd1c151958b8",
+      "date": "2026-11-30"
     },
     "/distrito/140": {
-      "sha": "859773e801f53f2025cb3fa733554865db015d4fd24afb5e2cb9b610541cfe40",
-      "date": "2026-11-25"
+      "sha": "2e24e8f51e833fdd2c72d3dd8c2e8c5795185d7663f91c1dec3a76b5a0d2b95f",
+      "date": "2026-11-30"
     },
     "/distrito/141": {
-      "sha": "ac5e4262cb778e930c44db1e3eba484754871611773cdb2fb460060d31737fba",
-      "date": "2026-11-25"
+      "sha": "cc9a44365824a5b38766cc2e1ddc69b373e2b3992446f0085945bc3c9762b08d",
+      "date": "2026-11-30"
     },
     "/distrito/142": {
-      "sha": "03c97f335bbcc479df2115274ddfc07d283e4aee1542e287d39fc6447cb51b4b",
-      "date": "2026-11-25"
+      "sha": "2a8207eb8f20d54b288fd0a2686835e4a34cece6fb721da6d96e9ec88567a611",
+      "date": "2026-11-30"
     },
     "/distrito/143": {
-      "sha": "7731d9ab3377ee4db8115d77d56f686d53f82ed4e4e5e3088303c043140982de",
-      "date": "2026-11-25"
+      "sha": "d62cfc00304dc9542a8ad02545471f370e9778ea463206cda302ca9933771d25",
+      "date": "2026-11-30"
     },
     "/distrito/144": {
-      "sha": "b1257fd3b6d96b46a6cde8569ef7061c126a1ae8a434671477f762750dffbaf3",
-      "date": "2026-11-25"
+      "sha": "360a1c3307638217f6e8724c0d4acff42419441e34214ca0eb3ac47779ff85e8",
+      "date": "2026-11-30"
     },
     "/distrito/145": {
-      "sha": "738fd6306c3dd05f3c8007e055ed74747cd2e8ae0159031a8752d033e367c51f",
-      "date": "2026-11-25"
+      "sha": "e2e5460517718c6e9a76c48d6d343180d657825bcd9e9e2c6dbc63422c9078f5",
+      "date": "2026-11-30"
     },
     "/distrito/146": {
-      "sha": "950611d177cdcb32c7aa828c9fd9f5151fae04e61442a4ddc22fd4074ae9898e",
-      "date": "2026-11-25"
+      "sha": "fcc05961a0ea9754e46604a081cbb2e2cc363b48497617fae377bfaa424105c4",
+      "date": "2026-11-30"
     },
     "/distrito/147": {
-      "sha": "6bda41c06a045e0fb65747ee2a625f7930f43549b3608abe76afee3eac124407",
-      "date": "2026-11-25"
+      "sha": "42ad04d390b07d5d4dc426afbd20e25d5d62c12a1494fc66847a51eabcf399c3",
+      "date": "2026-11-30"
     },
     "/distrito/148": {
-      "sha": "f650f85610b8e03a62f210a88d28391f52eaf74c5c9946829b1d98b264154bb7",
-      "date": "2026-11-25"
+      "sha": "66acccd19901314c0403966d5ae177b408abb03ff149a654ce2ecae5ed0a2968",
+      "date": "2026-11-30"
     },
     "/distrito/149": {
-      "sha": "834211510fb2de2ba45cfd4257073641f6aa1f6ccbfab7487c65d89fa41788f0",
-      "date": "2026-11-25"
+      "sha": "7c2f94cc0db1baf6bd764678fbdcf6fb19cd0e86edba973dd14e93de857a1831",
+      "date": "2026-11-30"
     },
     "/distrito/150": {
-      "sha": "7b1ef27e88d4d74b5dd74463f48f9b44f20afefa7b7c2e2730299121b868a76e",
-      "date": "2026-11-25"
+      "sha": "36730b25835a0abf6409196062f5949a85c2645a28b1bfc08a410bf4dd497ce7",
+      "date": "2026-11-30"
     },
     "/distritos": {
-      "sha": "adf68153c2042e33a3b032f8c1e61eb3b6071c9688680859ceb9406679b68f68",
-      "date": "2026-11-25"
+      "sha": "86a183af226d4d015b38475cb00ff99169b135550808e8424d24afbc419476c5",
+      "date": "2026-11-30"
     },
     "/economia": {
-      "sha": "55f95ad015b6a1a2df5f20aa77e43ce1c9d0db32c2ddd25349cd4a38c38013c0",
-      "date": "2026-11-25"
+      "sha": "0d10b37090633050aa8ab2a0f2f0182d79fb059d09b1afbeb02fd2f1bf7c89c5",
+      "date": "2026-11-30"
     },
     "/economia/explorar": {
-      "sha": "9c90d175fba685d6d40fea23207abadb477b0099bce1befc1cb25f1c97a6a6d7",
-      "date": "2026-11-25"
+      "sha": "8d37f4d785fbf46f875df8ad4dadc84a4ee59f76f347895618344863b396c66e",
+      "date": "2026-11-30"
     },
     "/economia/metodologia": {
-      "sha": "c19b10917a1a6b9241b0b5777f950ace02acb72c64f0f962113df2e70399b4c6",
-      "date": "2026-11-25"
+      "sha": "ed6c2930a0705dd32deb9a8e9a06b114895227d28c4e0b09c2cefb29ccd3afca",
+      "date": "2026-11-30"
     },
     "/economy": {
-      "sha": "0dc3d5991b93931af5948ddb24660cc2dc40d788b8d65803d384853052580298",
-      "date": "2026-11-25"
+      "sha": "55702966c77d1ce36f9b4c870080ea287d085aff782f7943f59846b27fd43cab",
+      "date": "2026-11-30"
     },
     "/economy/explore": {
-      "sha": "40f92748971554598a92251e8000cd92c5a622646d978543e68279a38a95c169",
-      "date": "2026-11-25"
+      "sha": "4ce673c3de801cb23dcc85202c169b6f1f546da317a549a9357299d7fadad801",
+      "date": "2026-11-30"
     },
     "/economy/methodology": {
-      "sha": "ecaedf6053aa70331d8c751908630b18311830d5e5debadc587d003177d19930",
-      "date": "2026-11-25"
+      "sha": "d8781b4d5046718c324017fb72803b9ba1eefeb74ba240e9afbc6defbcba4872",
+      "date": "2026-11-30"
     },
     "/fact-sheet": {
       "sha": "c3bd6d6c42d4e5be8c3712292b308eea27a153e3a1a7878166b6100a105561c1",
       "date": "2026-11-12"
     },
     "/faith": {
-      "sha": "645fd0d3fdf5e0ff3116c772d8c9fda93b6a561f21bc7aa69f98631ccdd6a463",
-      "date": "2026-11-25"
+      "sha": "07df54f50c1b1a3e21ed18ade16a2f3b2f2cfb80fbb28dc8473f6bf309cabb23",
+      "date": "2026-11-30"
     },
     "/faith/ame": {
-      "sha": "c7de948f6e217a395d47893edc45baae69f1642def7c3acb1e25024c72de66b0",
-      "date": "2026-11-25"
+      "sha": "a469e4e88084616f5e0002fade8868c8d1192d0fae3e9c6fab92c6d8cd27b181",
+      "date": "2026-11-30"
     },
     "/faith/assemblies-of-god": {
-      "sha": "893e97ae43ba2770ea8f9b24c5965dc5de3f0dd62af15037519e56ef85e88290",
-      "date": "2026-11-25"
+      "sha": "f8082b17c341af12752af4cc4e35b5fc41e5214125f3f4665be1220817ee79f4",
+      "date": "2026-11-30"
     },
     "/faith/catholic": {
-      "sha": "0556ed1e35de9a45b614c0f2a5d7b6509eb231f972654819b0af144c4e1883ff",
-      "date": "2026-11-25"
+      "sha": "9f7dbbc068ee1b2f3fcab5aa1fc9c4ffd4645329892b75d39c7b95d865586e1c",
+      "date": "2026-11-30"
     },
     "/faith/catholic/texas-house": {
-      "sha": "62248b901234a3786e1cc8dbd8b9f81ed3a278b6df0a0df672f1c95102a1181a",
-      "date": "2026-11-25"
+      "sha": "96adf3acaa48ec704ed4589e7e347500fdbd8b56eaa38493a419beb68ea04b73",
+      "date": "2026-11-30"
     },
     "/faith/congress": {
-      "sha": "64614e1d85e262cbdc90e0e8bea346c9e3e1df8af6f652d94d7f0c9f186b77bf",
-      "date": "2026-11-25"
+      "sha": "93649be042ef2c5920e00e19c1e1bc680ad43a6cf2af76b2951c68f0d3921418",
+      "date": "2026-11-30"
     },
     "/faith/conservative-judaism": {
-      "sha": "2ee65b1c811bd392e52e857fe755cec376ea0a0855b362b0688ac92354938466",
-      "date": "2026-11-25"
+      "sha": "4b9ad916aec55f539b2943cde63ef067e0b877d30d6e36ab37147b62ccee694a",
+      "date": "2026-11-30"
     },
     "/faith/members": {
-      "sha": "3bd208debd7683aff4673f018509bcbc60c2cf11cd512992d34cd61ad2bd57e5",
-      "date": "2026-11-25"
+      "sha": "e778f98a8b5655e0cc8aa85ee86b73796751c1da0f4b2f8f7f15585217467fd2",
+      "date": "2026-11-30"
     },
     "/faith/methodology": {
-      "sha": "a4c27255333e97cd87757ed8fd03f9ad9e917dad0025133fc7e22d67777aa345",
-      "date": "2026-11-25"
+      "sha": "a529e69e2720d4b6c4da8cd85a3930a3247374b1fcc223835ce6b8090ebf8759",
+      "date": "2026-11-30"
     },
     "/faith/orthodox-judaism": {
-      "sha": "bc706b8a019ec6cc3b686eb33d0de564fb40e2ddb7d9f38f7124179e406f2c19",
-      "date": "2026-11-25"
+      "sha": "078f4730fca5a75a3d909b8f8caf810515cfb8889de575e937c1e788b44f1295",
+      "date": "2026-11-30"
     },
     "/faith/reform-judaism": {
-      "sha": "1c26361d5bb3c695c1784ba7e673d4672f06429aeb962b804fe23178d4aa40e4",
-      "date": "2026-11-25"
+      "sha": "29696754c981048ab33b2102cd41767a8b807e649c4f40f88bb3738b3a3be632",
+      "date": "2026-11-30"
     },
     "/faith/scripture": {
-      "sha": "51f75dbcff0720903df4aadca52609daaaf17a22d2902faddbccf3e12d32e33b",
-      "date": "2026-11-25"
+      "sha": "06bf7611b943bea57e6c02d508d9d731ea14b0c8f11bd89636d736b2f65b47ad",
+      "date": "2026-11-30"
     },
     "/faith/sides": {
-      "sha": "524642d0aaf87c48b12b882161e9a1adafe0c27f03f5aef0411f6cdbd8d2af0d",
-      "date": "2026-11-25"
+      "sha": "2a1237a29391ffb43829cebc534f535b1d6c1a13b99a9bfa31bffc90dd15800e",
+      "date": "2026-11-30"
     },
     "/faith/southern-baptist": {
-      "sha": "f7b8a54b7d49bcea154c1e10bd0d108605e84cdde040b5117d90e692a4d67be7",
-      "date": "2026-11-25"
+      "sha": "08abaa5d133a1660232d2b683f50d31accfb2591ec73273dd4a8faaffaee0080",
+      "date": "2026-11-30"
     },
     "/faith/united-methodist": {
-      "sha": "81d31b99fcba64b891e2a04473be6631ca527d9e55f0a75c1b93b3a6191ee9d6",
-      "date": "2026-11-25"
+      "sha": "cd88bc3a8d04af3e648c2dc74d6aadeca80cd2c873e5c29aabe3ba0ab33a9772",
+      "date": "2026-11-30"
     },
     "/fe": {
-      "sha": "3e2e0cbed565b22656ce0bd3bc47c3913872dd2e6e5952518b74d905bd2abf3f",
-      "date": "2026-11-25"
+      "sha": "d0e4bff9cd2126b70ff288325c641818af3608542a32c764a5dd6a64c898822f",
+      "date": "2026-11-30"
     },
     "/fe/ame": {
-      "sha": "bb8f55ce1e808a6549d359093e1e29e784c1dd6fe1e566d15afcd2a223fb1d91",
-      "date": "2026-11-25"
+      "sha": "ff35bf1d9dbdfd3e6292bab8090f6509dd599c3411aee85399ab32baddd253af",
+      "date": "2026-11-30"
     },
     "/fe/asambleas-de-dios": {
-      "sha": "5cc85b44fae2ab7d86846709898d422347851876140059e990be2cd2577a6488",
-      "date": "2026-11-25"
+      "sha": "9822eead004f84a178b4cab92902892d310bf75994b412680edda10ba479fad4",
+      "date": "2026-11-30"
     },
     "/fe/bautista-del-sur": {
-      "sha": "51c61446c8aea6b34789979918c713235321a7da3f0359311e1a688df5d27d83",
-      "date": "2026-11-25"
+      "sha": "3cc4de0f6d6f2d68ea43280a2c743cbc152e583224dd54e333cb30d5fc1cd9f2",
+      "date": "2026-11-30"
     },
     "/fe/catolica": {
-      "sha": "84e43e4a391509b850cd3a6c807209978c0c02b52c4b8e41b080a704e552c3f7",
-      "date": "2026-11-25"
+      "sha": "57a53712408e84fc06fe5ae8a1be7a859aa34d583b6ad4bcf507152bd6e63550",
+      "date": "2026-11-30"
     },
     "/fe/catolica/camara-de-texas": {
-      "sha": "521cff03dd8848cb2202343b6bc92ba21d0c8b1917289bc55dd3c9bafea98d0b",
-      "date": "2026-11-25"
+      "sha": "7d856c01023c35126a087b56aaccfe3967bcee6d83ffa6ea8ec86b22d2063a80",
+      "date": "2026-11-30"
     },
     "/fe/congreso": {
-      "sha": "d5f97c0bcc90416032d45f87a931ebca2e7274dcb5f2a682594969e7dd9edffc",
-      "date": "2026-11-25"
+      "sha": "8d24bb199686687e6dd31f70f43b1e8f5f33a4e74088b2a168ad8759012d3928",
+      "date": "2026-11-30"
     },
     "/fe/escrituras": {
-      "sha": "00d823e8fbecd89a03edc13fc0748a3de53ebf578bf46f988d85109b5948b4c8",
-      "date": "2026-11-25"
+      "sha": "94636072cbee17aa44686f121ab5a0c5fac0e7b49c1620db11eef6dc719b02ac",
+      "date": "2026-11-30"
     },
     "/fe/judaismo-conservador": {
-      "sha": "baa6563c759f339e4ca861818fa52f752d232405c27b27720f64a165e2cda55c",
-      "date": "2026-11-25"
+      "sha": "a003abc19aa62dcaa4a8f0e51bd8d9d8eaaa5a36f7d34406922adda65891fc0c",
+      "date": "2026-11-30"
     },
     "/fe/judaismo-ortodoxo": {
-      "sha": "d92aaacfa09df8d31cce3aed3e8d0bb885026e3d658c3cea8932bf55f9bcd225",
-      "date": "2026-11-25"
+      "sha": "4333e1aa6677a90d78ac56a71c1f55a6e2ec04440cccde6cb4c724842bc8dfae",
+      "date": "2026-11-30"
     },
     "/fe/judaismo-reformista": {
-      "sha": "73e8e98ba90d9bd9932b106c722f685c493840cd6860763eb99cdea63c043253",
-      "date": "2026-11-25"
+      "sha": "b0d31d6c44db4d80c4ab6094e20d3a3ec05b6a3a8e1f57373f9f13cb4e19ec3f",
+      "date": "2026-11-30"
     },
     "/fe/metodista-unida": {
-      "sha": "7889011c95bf765eb5b98b1ca4a92ff39ad9a9bab04ae19e37054d2c9d047849",
-      "date": "2026-11-25"
+      "sha": "8f6cbbcd7930b6e24539ac60089da6508b38d42e7aa5c04f9153f7bbb3725989",
+      "date": "2026-11-30"
     },
     "/fe/metodologia": {
-      "sha": "df78c28c56f1bf75537578ae24a3c8379bd9d8631dd905d1ff056cb407e9bab7",
-      "date": "2026-11-25"
+      "sha": "a61b7f6b0d000aaf915faa78f498e672a65ee63f15a205dd882fdd860718da13",
+      "date": "2026-11-30"
     },
     "/fe/miembros": {
-      "sha": "a69c5dea91cd24dfd30de37dc42f3902d218d65b203c328c39b6082e44dfa844",
-      "date": "2026-11-25"
+      "sha": "c2602ad47a6f6cbbddf33740701421debde58154b0846699515780bab0f79c6e",
+      "date": "2026-11-30"
     },
     "/fe/posturas": {
-      "sha": "7822352c617172abb3da0970f64e135a6d472c302680ed842cef6cf5f5c9fa1c",
-      "date": "2026-11-25"
+      "sha": "b313510b5d0f83db4cb54cd8d53d2fdf8ef49d58770b812302ff4bad42c80527",
+      "date": "2026-11-30"
     },
     "/graficas": {
-      "sha": "456c8fe612e327c760445025bea23899c1682f726ace9f2bb960f76985cb2041",
-      "date": "2026-11-25"
+      "sha": "59fa2f0f308c126c3c83e3026e46878adf12b23968a81f98123db2d417428bbb",
+      "date": "2026-11-30"
     },
     "/hoja": {
       "sha": "67ae8b2d1419469fb1282cf4b80e2b4204dfe3d4faef0dce7fb8a987091d2aa6",
       "date": "2026-11-25"
     },
     "/maestros": {
-      "sha": "374b0a940e1b18cb194f1bbad25d6fe9e3436528002bd30613e956cb0b8eb56b",
-      "date": "2026-11-25"
+      "sha": "d12ce362493f4e965dea5baa25233a31463ca9b60ff77ae7b3f510c735f8c2e1",
+      "date": "2026-11-30"
     },
     "/open-data": {
-      "sha": "5d31a044082cf65922939be8c11568356a28ddbd54557a204937ebe9199c214f",
-      "date": "2026-11-25"
+      "sha": "c5de9714320ce0bda93cde9ad9542ff4de5eaa3e4d6bd0a00f402e7b7bcfb116",
+      "date": "2026-11-30"
     },
     "/policy": {
-      "sha": "2415527da156d216cfac482581181b6fd9f7e358ab25a2e3cd7d7f6c021c9c65",
-      "date": "2026-11-25"
+      "sha": "b25f7b3aa1c08893be71b9792b498f50a317384854e420a564830836e8421f79",
+      "date": "2026-11-30"
     },
     "/politica": {
-      "sha": "7da1d758f87bce3738eb9026d1bc9acfaf990a5684d0b11241bb41082dbac6f4",
-      "date": "2026-11-25"
+      "sha": "ee895a37809f1a2ab69cd1226a9dad85f5a131c9c1035793236110bd8def17c0",
+      "date": "2026-11-30"
     },
     "/proyecto/sb-2": {
-      "sha": "db4daaf6faf222c1228bfa423fc26ad794ac2e86093aee8729890f6314ca1fe1",
-      "date": "2026-11-25"
+      "sha": "b05abf776b6f4976158414ca7eedd9f57250d9cebbd471eb6667ccd2d47f03fb",
+      "date": "2026-11-30"
     },
     "/proyecto/sb-3": {
-      "sha": "49e7bd11f634769de4b0a124d890e43f4c0411fffc4cf75e3a009d9960f53fdd",
-      "date": "2026-11-25"
+      "sha": "9ea7433ae20b25ab57feed997ca165fc24d4cf6d3f449461cf8dbf34ef14f4ce",
+      "date": "2026-11-30"
     },
     "/proyecto/sb-5": {
-      "sha": "e7351f3237dc024c66da7bf6c22a93cb8621abd189d3e3c638629233b39bdbd7",
-      "date": "2026-11-25"
+      "sha": "e9f2b802e050fab7cb41735bac8435daf8d05c71b8d7a5d36f45ad533d6ba244",
+      "date": "2026-11-30"
     },
     "/proyecto/sb-6": {
-      "sha": "00d57aa83d8374d25845bdb20e68f509763c65a62aaab83a1643fc9b68e1bdb9",
-      "date": "2026-11-25"
+      "sha": "e3e5ef4076b3e63a37719c4eaa1977957f8f1a297185bdbd1aac1337f53bfc16",
+      "date": "2026-11-30"
     },
     "/proyecto/sb-8": {
-      "sha": "aeadba0160a454ad58cc523360cff2569f41fd1438071ad17f5456d8c44f47da",
-      "date": "2026-11-25"
+      "sha": "fd129167028ffde136f8172e64c0bd6b51ebea84538b4f88b8772c31df25e05d",
+      "date": "2026-11-30"
     },
     "/proyecto/sb-10": {
-      "sha": "8f7bee13ab948e656771b41a26afcf2bddef3877ed7de91834acc37cb5abef01",
-      "date": "2026-11-25"
+      "sha": "b39cf128d648a001fdfafe4b7f19b3b0d45a51158d56ce280dedb3888390af2c",
+      "date": "2026-11-30"
     },
     "/proyecto/sb-14": {
-      "sha": "86b71d1ffcdd305ceb7770161b45ecf422216aaa07bd3f48568a042a61c14149",
-      "date": "2026-11-25"
+      "sha": "76e8e280f825954c5c53e79e93cbd546695b9cd52cb666d6b7701c264d5854a8",
+      "date": "2026-11-30"
     },
     "/proyectos": {
-      "sha": "8817a7ee01c5e2a61ebb2a4ee7f981c1cd1a4dcf60705e7fdc92814461346a8b",
-      "date": "2026-11-25"
+      "sha": "150d5b4397693e311558519bfa8616c76b4648eaeddb7cc08ffcf56681ffa070",
+      "date": "2026-11-30"
     },
     "/race/governor": {
-      "sha": "1a7ac60ffe078094d56dd49da674fcab8c67d5ee25e7f136897b10d158a2b53f",
-      "date": "2026-11-25"
+      "sha": "0717745cc8a0660b9823008b195325c4737a6dd0934b86a388d073d48ae255a2",
+      "date": "2026-11-30"
     },
     "/race/lieutenant-governor": {
-      "sha": "508a650627d30c1e59462a00378303089bf2de2f2e219f463bc28864d99aa137",
-      "date": "2026-11-25"
+      "sha": "baa7eab06d4223781d05ab7ed80212bf84f3ca90453b63feee568c8ab2673293",
+      "date": "2026-11-30"
     },
     "/race/us-senate": {
-      "sha": "55021d0bb882a5b2a68e2283246611ac012c65788f4b798b06fce2f92e8ca645",
-      "date": "2026-11-25"
+      "sha": "6db2f931192235fd7037321df34063386250865f4fa06f99816f4d379377da58",
+      "date": "2026-11-30"
     }
   }
 }
