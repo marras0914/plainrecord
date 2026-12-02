@@ -1,0 +1,2041 @@
+{
+  "_meta": {
+    "what": "Votes for each candidate in each Texas House race, 3 November 2026 general election. Candidates in order of votes; the first won.",
+    "source": "https://electionresults.sos.state.tx.us/results.html",
+    "electionId": 53815,
+    "pageUpdated": "11/04/2026 04:59 PM",
+    "fetched": "2026-12-02",
+    "canvassed": null,
+    "note": "NOT OFFICIAL: the count as published before the state canvass. build_district_pages.mjs refuses to print it."
+  },
+  "seats": {
+    "1": [
+      {
+        "name": "CHRIS SPENCER",
+        "party": "R",
+        "incumbent": false,
+        "votes": 44895
+      },
+      {
+        "name": "SEAN HUFFMAN",
+        "party": "D",
+        "incumbent": false,
+        "votes": 17818
+      }
+    ],
+    "2": [
+      {
+        "name": "BRENT A. MONEY",
+        "party": "R",
+        "incumbent": true,
+        "votes": 54261
+      },
+      {
+        "name": "FATIMA LA'JUAN MUSE",
+        "party": "D",
+        "incumbent": false,
+        "votes": 17528
+      }
+    ],
+    "3": [
+      {
+        "name": "KRISTEN PLAISANCE",
+        "party": "R",
+        "incumbent": false,
+        "votes": 56960
+      },
+      {
+        "name": "NICOLE KING",
+        "party": "D",
+        "incumbent": false,
+        "votes": 27918
+      }
+    ],
+    "4": [
+      {
+        "name": "KEITH BELL",
+        "party": "R",
+        "incumbent": true,
+        "votes": 44465
+      },
+      {
+        "name": "MARK A. MOSELEY",
+        "party": "D",
+        "incumbent": false,
+        "votes": 32844
+      }
+    ],
+    "5": [
+      {
+        "name": "COLE HEFNER",
+        "party": "R",
+        "incumbent": true,
+        "votes": 54192
+      },
+      {
+        "name": "HECTOR GARZA",
+        "party": "D",
+        "incumbent": false,
+        "votes": 16229
+      }
+    ],
+    "6": [
+      {
+        "name": "DANIEL ALDERS",
+        "party": "R",
+        "incumbent": true,
+        "votes": 44428
+      },
+      {
+        "name": "LORENZO JOHNSON",
+        "party": "D",
+        "incumbent": false,
+        "votes": 24758
+      }
+    ],
+    "7": [
+      {
+        "name": "JAY DEAN",
+        "party": "R",
+        "incumbent": true,
+        "votes": 43758
+      },
+      {
+        "name": "FANTASHA ALLEN",
+        "party": "D",
+        "incumbent": false,
+        "votes": 21236
+      }
+    ],
+    "8": [
+      {
+        "name": "CODY HARRIS",
+        "party": "R",
+        "incumbent": true,
+        "votes": 45922
+      },
+      {
+        "name": "JEFF CHAVEZ",
+        "party": "D",
+        "incumbent": false,
+        "votes": 15568
+      }
+    ],
+    "9": [
+      {
+        "name": "ROCKY THIGPEN",
+        "party": "R",
+        "incumbent": false,
+        "votes": 49899
+      },
+      {
+        "name": "SHELLEY TATUM",
+        "party": "D",
+        "incumbent": false,
+        "votes": 17582
+      }
+    ],
+    "10": [
+      {
+        "name": "BRIAN HARRISON",
+        "party": "R",
+        "incumbent": true,
+        "votes": 46461
+      },
+      {
+        "name": "MICHAEL MYERS",
+        "party": "D",
+        "incumbent": false,
+        "votes": 39036
+      }
+    ],
+    "11": [
+      {
+        "name": "JOANNE SHOFNER",
+        "party": "R",
+        "incumbent": true,
+        "votes": 44012
+      },
+      {
+        "name": "ROXANNE LATHAN",
+        "party": "D",
+        "incumbent": false,
+        "votes": 18181
+      }
+    ],
+    "12": [
+      {
+        "name": "TREY WHARTON",
+        "party": "R",
+        "incumbent": true,
+        "votes": 51069
+      },
+      {
+        "name": "ANDIE HO",
+        "party": "D",
+        "incumbent": false,
+        "votes": 21621
+      }
+    ],
+    "13": [
+      {
+        "name": "ANGELIA ORR",
+        "party": "R",
+        "incumbent": true,
+        "votes": 40694
+      },
+      {
+        "name": "ALBERT HUNTER",
+        "party": "D",
+        "incumbent": false,
+        "votes": 18747
+      }
+    ],
+    "14": [
+      {
+        "name": "JANET TYCELIA DUDDING",
+        "party": "D",
+        "incumbent": false,
+        "votes": 30780
+      },
+      {
+        "name": "PAUL DYSON",
+        "party": "R",
+        "incumbent": true,
+        "votes": 30465
+      },
+      {
+        "name": "JEFF MILLER",
+        "party": "L",
+        "incumbent": false,
+        "votes": 1568
+      }
+    ],
+    "15": [
+      {
+        "name": "BRAD BAILEY",
+        "party": "R",
+        "incumbent": false,
+        "votes": 45484
+      },
+      {
+        "name": "MONIQUA' S. SCOTT",
+        "party": "D",
+        "incumbent": false,
+        "votes": 31979
+      },
+      {
+        "name": "JESSI COWART",
+        "party": "L",
+        "incumbent": false,
+        "votes": 2516
+      }
+    ],
+    "16": [
+      {
+        "name": "WILL METCALF",
+        "party": "R",
+        "incumbent": true,
+        "votes": 55740
+      },
+      {
+        "name": "BOBBIE CLAYTON",
+        "party": "D",
+        "incumbent": false,
+        "votes": 22392
+      }
+    ],
+    "17": [
+      {
+        "name": "STAN GERDES",
+        "party": "R",
+        "incumbent": true,
+        "votes": 41098
+      },
+      {
+        "name": "MARY ELIZABETH KLENZ",
+        "party": "D",
+        "incumbent": false,
+        "votes": 32432
+      }
+    ],
+    "18": [
+      {
+        "name": "JANIS HOLT",
+        "party": "R",
+        "incumbent": true,
+        "votes": 48367
+      },
+      {
+        "name": "VALORIE BARTON",
+        "party": "D",
+        "incumbent": false,
+        "votes": 18635
+      }
+    ],
+    "19": [
+      {
+        "name": "ELLEN TROXCLAIR",
+        "party": "R",
+        "incumbent": true,
+        "votes": 75611
+      },
+      {
+        "name": "TOM LUCK",
+        "party": "D",
+        "incumbent": false,
+        "votes": 35426
+      }
+    ],
+    "20": [
+      {
+        "name": "TERRY M. WILSON",
+        "party": "R",
+        "incumbent": true,
+        "votes": 51801
+      },
+      {
+        "name": "MATTHIAS-JONAH EARLY",
+        "party": "D",
+        "incumbent": false,
+        "votes": 47451
+      }
+    ],
+    "21": [
+      {
+        "name": "RAY CALLAS",
+        "party": "R",
+        "incumbent": false,
+        "votes": 45987
+      },
+      {
+        "name": "JACQUELINE 'JACKY' HERNANDEZ",
+        "party": "D",
+        "incumbent": false,
+        "votes": 17441
+      }
+    ],
+    "22": [
+      {
+        "name": "CHRISTIAN MANUEL",
+        "party": "D",
+        "incumbent": true,
+        "votes": 32238
+      }
+    ],
+    "23": [
+      {
+        "name": "TERRI LEO WILSON",
+        "party": "R",
+        "incumbent": true,
+        "votes": 37996
+      },
+      {
+        "name": "CHERYL LYNN CLARK",
+        "party": "D",
+        "incumbent": false,
+        "votes": 29801
+      }
+    ],
+    "24": [
+      {
+        "name": "GREG BONNEN",
+        "party": "R",
+        "incumbent": true,
+        "votes": 51402
+      },
+      {
+        "name": "FRANK N CARR",
+        "party": "D",
+        "incumbent": false,
+        "votes": 32098
+      }
+    ],
+    "25": [
+      {
+        "name": "CODY THANE VASUT",
+        "party": "R",
+        "incumbent": true,
+        "votes": 34663
+      },
+      {
+        "name": "MIKE MEADORS",
+        "party": "D",
+        "incumbent": false,
+        "votes": 33517
+      }
+    ],
+    "26": [
+      {
+        "name": "MATT MORGAN",
+        "party": "R",
+        "incumbent": true,
+        "votes": 36717
+      },
+      {
+        "name": "ELIZABETH 'ELIZ' MARKOWITZ",
+        "party": "D",
+        "incumbent": false,
+        "votes": 36583
+      }
+    ],
+    "27": [
+      {
+        "name": "RON REYNOLDS",
+        "party": "D",
+        "incumbent": true,
+        "votes": 60428
+      },
+      {
+        "name": "MAX ALALIBO",
+        "party": "R",
+        "incumbent": false,
+        "votes": 18851
+      }
+    ],
+    "28": [
+      {
+        "name": "SANDY IBANEZ",
+        "party": "D",
+        "incumbent": false,
+        "votes": 45378
+      },
+      {
+        "name": "GARY GATES",
+        "party": "R",
+        "incumbent": true,
+        "votes": 43811
+      }
+    ],
+    "29": [
+      {
+        "name": "JEFF BARRY",
+        "party": "R",
+        "incumbent": true,
+        "votes": 36431
+      },
+      {
+        "name": "KAREN REEDER",
+        "party": "D",
+        "incumbent": false,
+        "votes": 35195
+      }
+    ],
+    "30": [
+      {
+        "name": "AJ LOUDERBACK",
+        "party": "R",
+        "incumbent": true,
+        "votes": 43962
+      },
+      {
+        "name": "CRYSTAL SEDILLO",
+        "party": "D",
+        "incumbent": false,
+        "votes": 17380
+      }
+    ],
+    "31": [
+      {
+        "name": "RYAN GUILLEN",
+        "party": "R",
+        "incumbent": true,
+        "votes": 33740
+      },
+      {
+        "name": "JENNIFER 'JJ' DOMINGUEZ",
+        "party": "D",
+        "incumbent": false,
+        "votes": 20651
+      }
+    ],
+    "32": [
+      {
+        "name": "TODD HUNTER",
+        "party": "R",
+        "incumbent": true,
+        "votes": 39469
+      },
+      {
+        "name": "GABRIEL 'GABE' LOZANO MARROQUIN",
+        "party": "D",
+        "incumbent": false,
+        "votes": 26116
+      }
+    ],
+    "33": [
+      {
+        "name": "KATRINA PIERSON",
+        "party": "R",
+        "incumbent": true,
+        "votes": 46507
+      },
+      {
+        "name": "ORLANDO LOPEZ",
+        "party": "D",
+        "incumbent": false,
+        "votes": 37467
+      }
+    ],
+    "34": [
+      {
+        "name": "STEPHANIE GUERRERO SAENZ",
+        "party": "D",
+        "incumbent": false,
+        "votes": 23765
+      },
+      {
+        "name": "DENISE VILLALOBOS",
+        "party": "R",
+        "incumbent": true,
+        "votes": 19000
+      }
+    ],
+    "35": [
+      {
+        "name": "OSCAR LONGORIA",
+        "party": "D",
+        "incumbent": true,
+        "votes": 26180
+      },
+      {
+        "name": "OSCAR ROSA",
+        "party": "R",
+        "incumbent": false,
+        "votes": 8725
+      }
+    ],
+    "36": [
+      {
+        "name": "SERGIO MUÑOZ, JR",
+        "party": "D",
+        "incumbent": true,
+        "votes": 33235
+      }
+    ],
+    "37": [
+      {
+        "name": "OZIEL 'OZZIE' OCHOA, JR",
+        "party": "D",
+        "incumbent": false,
+        "votes": 28247
+      },
+      {
+        "name": "JANIE LOPEZ",
+        "party": "R",
+        "incumbent": false,
+        "votes": 20470
+      }
+    ],
+    "38": [
+      {
+        "name": "ERIN ELIZABETH GAMEZ",
+        "party": "D",
+        "incumbent": true,
+        "votes": 30476
+      },
+      {
+        "name": "LAURA E. CISNEROS",
+        "party": "R",
+        "incumbent": false,
+        "votes": 10121
+      }
+    ],
+    "39": [
+      {
+        "name": "ARMANDO MANDO MARTINEZ",
+        "party": "D",
+        "incumbent": true,
+        "votes": 36211
+      }
+    ],
+    "40": [
+      {
+        "name": "TERRY CANALES",
+        "party": "D",
+        "incumbent": true,
+        "votes": 32138
+      },
+      {
+        "name": "CELESTE CABRERA-HUFF",
+        "party": "R",
+        "incumbent": false,
+        "votes": 10929
+      }
+    ],
+    "41": [
+      {
+        "name": "JULIO SALINAS",
+        "party": "D",
+        "incumbent": false,
+        "votes": 36028
+      },
+      {
+        "name": "GARY GROVES",
+        "party": "R",
+        "incumbent": false,
+        "votes": 16942
+      }
+    ],
+    "42": [
+      {
+        "name": "RICHARD PENA RAYMOND",
+        "party": "D",
+        "incumbent": true,
+        "votes": 30636
+      },
+      {
+        "name": "TERESA JOHNSON-HERNANDEZ",
+        "party": "R",
+        "incumbent": false,
+        "votes": 12351
+      }
+    ],
+    "43": [
+      {
+        "name": "J.M. LOZANO",
+        "party": "R",
+        "incumbent": true,
+        "votes": 31562
+      },
+      {
+        "name": "JEFFREY T JACKSON",
+        "party": "D",
+        "incumbent": false,
+        "votes": 21977
+      }
+    ],
+    "44": [
+      {
+        "name": "ALAN SCHOOLCRAFT",
+        "party": "R",
+        "incumbent": true,
+        "votes": 42690
+      },
+      {
+        "name": "ERIC NORMAN",
+        "party": "D",
+        "incumbent": false,
+        "votes": 32557
+      }
+    ],
+    "45": [
+      {
+        "name": "ERIN ZWIENER",
+        "party": "D",
+        "incumbent": true,
+        "votes": 62261
+      },
+      {
+        "name": "TENNYSON G. MORENO",
+        "party": "R",
+        "incumbent": false,
+        "votes": 29370
+      }
+    ],
+    "46": [
+      {
+        "name": "SHERYL COLE",
+        "party": "D",
+        "incumbent": true,
+        "votes": 69136
+      }
+    ],
+    "47": [
+      {
+        "name": "POOJA SETHI",
+        "party": "D",
+        "incumbent": false,
+        "votes": 57543
+      },
+      {
+        "name": "JENNIFER MUSHTALER",
+        "party": "R",
+        "incumbent": false,
+        "votes": 33291
+      }
+    ],
+    "48": [
+      {
+        "name": "DONNA HOWARD",
+        "party": "D",
+        "incumbent": true,
+        "votes": 72316
+      },
+      {
+        "name": "ANTHONY GUPTA",
+        "party": "R",
+        "incumbent": false,
+        "votes": 22939
+      }
+    ],
+    "49": [
+      {
+        "name": "MONTSERRAT GARIBAY",
+        "party": "D",
+        "incumbent": false,
+        "votes": 78685
+      },
+      {
+        "name": "ARSHIA PAPARI",
+        "party": "G",
+        "incumbent": false,
+        "votes": 8802
+      }
+    ],
+    "50": [
+      {
+        "name": "SAMANTHA LOPEZ-RESENDEZ",
+        "party": "D",
+        "incumbent": false,
+        "votes": 48804
+      },
+      {
+        "name": "HOWARD OLSEN",
+        "party": "R",
+        "incumbent": false,
+        "votes": 10532
+      }
+    ],
+    "51": [
+      {
+        "name": "MARIA LUISA 'LULU' FLORES",
+        "party": "D",
+        "incumbent": true,
+        "votes": 54825
+      },
+      {
+        "name": "JESSICA MARTINEZ",
+        "party": "R",
+        "incumbent": false,
+        "votes": 9306
+      }
+    ],
+    "52": [
+      {
+        "name": "CHRIS JIMENEZ",
+        "party": "D",
+        "incumbent": false,
+        "votes": 56535
+      },
+      {
+        "name": "CAROLINE HARRIS DAVILA",
+        "party": "R",
+        "incumbent": true,
+        "votes": 48404
+      }
+    ],
+    "53": [
+      {
+        "name": "WES VIRDELL",
+        "party": "R",
+        "incumbent": true,
+        "votes": 60766
+      },
+      {
+        "name": "KATHRYN HARTMANN",
+        "party": "D",
+        "incumbent": false,
+        "votes": 22539
+      }
+    ],
+    "54": [
+      {
+        "name": "BRAD BUCKLEY",
+        "party": "R",
+        "incumbent": true,
+        "votes": 26146
+      },
+      {
+        "name": "DAWN RICHARDSON",
+        "party": "D",
+        "incumbent": false,
+        "votes": 22372
+      }
+    ],
+    "55": [
+      {
+        "name": "AMELIA RABROKER",
+        "party": "D",
+        "incumbent": false,
+        "votes": 30378
+      },
+      {
+        "name": "HILLARY HICKLAND",
+        "party": "R",
+        "incumbent": true,
+        "votes": 29959
+      }
+    ],
+    "56": [
+      {
+        "name": "PAT CURRY",
+        "party": "R",
+        "incumbent": true,
+        "votes": 42125
+      },
+      {
+        "name": "ASHLEY BEAN THORNTON",
+        "party": "D",
+        "incumbent": false,
+        "votes": 26899
+      }
+    ],
+    "57": [
+      {
+        "name": "RICHARD HAYES",
+        "party": "R",
+        "incumbent": true,
+        "votes": 40254
+      },
+      {
+        "name": "RAY STITH",
+        "party": "D",
+        "incumbent": false,
+        "votes": 37335
+      },
+      {
+        "name": "DARREN HAMILTON",
+        "party": "L",
+        "incumbent": false,
+        "votes": 1900
+      }
+    ],
+    "58": [
+      {
+        "name": "HELEN KERWIN",
+        "party": "R",
+        "incumbent": true,
+        "votes": 49133
+      },
+      {
+        "name": "CHRIS OLDHAM",
+        "party": "D",
+        "incumbent": false,
+        "votes": 23358
+      }
+    ],
+    "59": [
+      {
+        "name": "SHELBY SLAWSON",
+        "party": "R",
+        "incumbent": true,
+        "votes": 49009
+      },
+      {
+        "name": "ANDREW TURNER",
+        "party": "D",
+        "incumbent": false,
+        "votes": 16609
+      }
+    ],
+    "60": [
+      {
+        "name": "MIKE OLCOTT",
+        "party": "R",
+        "incumbent": true,
+        "votes": 69404
+      },
+      {
+        "name": "KRISSY GUESS",
+        "party": "D",
+        "incumbent": false,
+        "votes": 18704
+      }
+    ],
+    "61": [
+      {
+        "name": "KERESA RICHARDSON",
+        "party": "R",
+        "incumbent": true,
+        "votes": 44760
+      },
+      {
+        "name": "BRITTANY BLACK",
+        "party": "D",
+        "incumbent": false,
+        "votes": 44626
+      },
+      {
+        "name": "ANISSA CHILMERAN",
+        "party": "G",
+        "incumbent": false,
+        "votes": 1692
+      }
+    ],
+    "62": [
+      {
+        "name": "SHELLEY LUTHER",
+        "party": "R",
+        "incumbent": false,
+        "votes": 52697
+      },
+      {
+        "name": "CATHERINE THORNE",
+        "party": "D",
+        "incumbent": false,
+        "votes": 18963
+      }
+    ],
+    "63": [
+      {
+        "name": "DENISE WOOTEN",
+        "party": "D",
+        "incumbent": false,
+        "votes": 37292
+      },
+      {
+        "name": "BEN BUMGARNER",
+        "party": "R",
+        "incumbent": true,
+        "votes": 35738
+      }
+    ],
+    "64": [
+      {
+        "name": "ANDY HOPPER",
+        "party": "R",
+        "incumbent": true,
+        "votes": 45572
+      },
+      {
+        "name": "JULIE EVANS",
+        "party": "D",
+        "incumbent": false,
+        "votes": 37970
+      }
+    ],
+    "65": [
+      {
+        "name": "MITCH LITTLE",
+        "party": "R",
+        "incumbent": true,
+        "votes": 47256
+      },
+      {
+        "name": "DETRICK DEBURR",
+        "party": "D",
+        "incumbent": false,
+        "votes": 41926
+      }
+    ],
+    "66": [
+      {
+        "name": "MATT SHAHEEN",
+        "party": "R",
+        "incumbent": true,
+        "votes": 47373
+      },
+      {
+        "name": "SANDEEP SRIVASTAVA",
+        "party": "D",
+        "incumbent": false,
+        "votes": 38059
+      }
+    ],
+    "67": [
+      {
+        "name": "JEFF LEACH",
+        "party": "R",
+        "incumbent": true,
+        "votes": 42566
+      },
+      {
+        "name": "JORDAN WHEATLEY",
+        "party": "D",
+        "incumbent": false,
+        "votes": 42363
+      }
+    ],
+    "68": [
+      {
+        "name": "DAVID SPILLER",
+        "party": "R",
+        "incumbent": true,
+        "votes": 61765
+      },
+      {
+        "name": "JASMINE HENDERSON",
+        "party": "D",
+        "incumbent": false,
+        "votes": 12841
+      }
+    ],
+    "69": [
+      {
+        "name": "JAMES B. FRANK",
+        "party": "R",
+        "incumbent": true,
+        "votes": 38766
+      },
+      {
+        "name": "LEILANI BARNETT",
+        "party": "D",
+        "incumbent": false,
+        "votes": 15228
+      }
+    ],
+    "70": [
+      {
+        "name": "MIHAELA ELIZABETH PLESA",
+        "party": "D",
+        "incumbent": true,
+        "votes": 37948
+      },
+      {
+        "name": "GEORGE FLINT",
+        "party": "R",
+        "incumbent": false,
+        "votes": 27120
+      }
+    ],
+    "71": [
+      {
+        "name": "JAY HARDAWAY",
+        "party": "R",
+        "incumbent": false,
+        "votes": 41595
+      },
+      {
+        "name": "DIANA LUNA",
+        "party": "D",
+        "incumbent": false,
+        "votes": 14860
+      }
+    ],
+    "72": [
+      {
+        "name": "DREW DARBY",
+        "party": "R",
+        "incumbent": true,
+        "votes": 38959
+      },
+      {
+        "name": "SHILOH SALAZAR",
+        "party": "D",
+        "incumbent": false,
+        "votes": 14314
+      }
+    ],
+    "73": [
+      {
+        "name": "CARRIE ISAAC",
+        "party": "R",
+        "incumbent": true,
+        "votes": 73350
+      },
+      {
+        "name": "MERRIE FOX",
+        "party": "D",
+        "incumbent": false,
+        "votes": 39380
+      }
+    ],
+    "74": [
+      {
+        "name": "EDDIE MORALES, JR",
+        "party": "D",
+        "incumbent": true,
+        "votes": 31205
+      },
+      {
+        "name": "ROBERT GARZA",
+        "party": "R",
+        "incumbent": false,
+        "votes": 17066
+      }
+    ],
+    "75": [
+      {
+        "name": "MARY E GONZALEZ",
+        "party": "D",
+        "incumbent": true,
+        "votes": 36534
+      }
+    ],
+    "76": [
+      {
+        "name": "SULEMAN LALANI",
+        "party": "D",
+        "incumbent": true,
+        "votes": 44221
+      },
+      {
+        "name": "LINDA HOWELL",
+        "party": "R",
+        "incumbent": false,
+        "votes": 22602
+      }
+    ],
+    "77": [
+      {
+        "name": "VINCENT 'VINCE' PEREZ",
+        "party": "D",
+        "incumbent": true,
+        "votes": 33598
+      },
+      {
+        "name": "HUMBERTO PEREZ",
+        "party": "R",
+        "incumbent": false,
+        "votes": 8760
+      }
+    ],
+    "78": [
+      {
+        "name": "JOE MOODY",
+        "party": "D",
+        "incumbent": true,
+        "votes": 42758
+      }
+    ],
+    "79": [
+      {
+        "name": "CLAUDIA ORDAZ",
+        "party": "D",
+        "incumbent": true,
+        "votes": 37999
+      },
+      {
+        "name": "JESSE ROMERO",
+        "party": "R",
+        "incumbent": false,
+        "votes": 14977
+      }
+    ],
+    "80": [
+      {
+        "name": "CECILIA CASTELLANO",
+        "party": "D",
+        "incumbent": false,
+        "votes": 24028
+      },
+      {
+        "name": "DON MCLAUGHLIN",
+        "party": "R",
+        "incumbent": true,
+        "votes": 21519
+      }
+    ],
+    "81": [
+      {
+        "name": "BROOKS LANDGRAF",
+        "party": "R",
+        "incumbent": true,
+        "votes": 22297
+      },
+      {
+        "name": "CEASAR SANCHEZ",
+        "party": "D",
+        "incumbent": false,
+        "votes": 10717
+      }
+    ],
+    "82": [
+      {
+        "name": "TOM CRADDICK",
+        "party": "R",
+        "incumbent": true,
+        "votes": 34410
+      },
+      {
+        "name": "CATHY BROADRICK",
+        "party": "D",
+        "incumbent": false,
+        "votes": 12448
+      }
+    ],
+    "83": [
+      {
+        "name": "DUSTIN BURROWS",
+        "party": "R",
+        "incumbent": true,
+        "votes": 50310
+      },
+      {
+        "name": "MALIK WILLIAMS",
+        "party": "D",
+        "incumbent": false,
+        "votes": 18143
+      }
+    ],
+    "84": [
+      {
+        "name": "CARL TEPPER",
+        "party": "R",
+        "incumbent": true,
+        "votes": 26023
+      },
+      {
+        "name": "MARGARET DURHAM",
+        "party": "D",
+        "incumbent": false,
+        "votes": 22870
+      }
+    ],
+    "85": [
+      {
+        "name": "DENNIS 'GOOSE' GEESAMAN",
+        "party": "R",
+        "incumbent": false,
+        "votes": 51115
+      },
+      {
+        "name": "LAWRENCE BRANDYBURG",
+        "party": "D",
+        "incumbent": false,
+        "votes": 28613
+      }
+    ],
+    "86": [
+      {
+        "name": "HOLLY JEFFREYS",
+        "party": "R",
+        "incumbent": false,
+        "votes": 47159
+      },
+      {
+        "name": "CULLIN KNUTSON",
+        "party": "D",
+        "incumbent": false,
+        "votes": 15099
+      }
+    ],
+    "87": [
+      {
+        "name": "CAROLINE FAIRLY",
+        "party": "R",
+        "incumbent": true,
+        "votes": 30200
+      },
+      {
+        "name": "DIANA LOYA",
+        "party": "D",
+        "incumbent": false,
+        "votes": 12949
+      }
+    ],
+    "88": [
+      {
+        "name": "KEN KING",
+        "party": "R",
+        "incumbent": true,
+        "votes": 36488
+      },
+      {
+        "name": "HEATHER J. WALLACE",
+        "party": "D",
+        "incumbent": false,
+        "votes": 10259
+      }
+    ],
+    "89": [
+      {
+        "name": "ANGIE CARRAWAY",
+        "party": "D",
+        "incumbent": false,
+        "votes": 44156
+      },
+      {
+        "name": "CANDY NOBLE",
+        "party": "R",
+        "incumbent": true,
+        "votes": 42764
+      }
+    ],
+    "90": [
+      {
+        "name": "RAMON ROMERO, JR",
+        "party": "D",
+        "incumbent": true,
+        "votes": 37460
+      }
+    ],
+    "91": [
+      {
+        "name": "DAVID LOWE",
+        "party": "R",
+        "incumbent": true,
+        "votes": 33009
+      },
+      {
+        "name": "YISAK WORKU",
+        "party": "D",
+        "incumbent": false,
+        "votes": 29669
+      }
+    ],
+    "92": [
+      {
+        "name": "SALMAN BHOJANI",
+        "party": "D",
+        "incumbent": true,
+        "votes": 30501
+      },
+      {
+        "name": "JP WOODRUFF",
+        "party": "R",
+        "incumbent": false,
+        "votes": 15064
+      }
+    ],
+    "93": [
+      {
+        "name": "ERICKA LOMICK",
+        "party": "D",
+        "incumbent": false,
+        "votes": 38972
+      },
+      {
+        "name": "ALAN BLAYLOCK",
+        "party": "R",
+        "incumbent": false,
+        "votes": 38162
+      }
+    ],
+    "94": [
+      {
+        "name": "KATIE O'BRIEN DUZAN",
+        "party": "D",
+        "incumbent": false,
+        "votes": 36713
+      },
+      {
+        "name": "CHERYL BEAN",
+        "party": "R",
+        "incumbent": false,
+        "votes": 33259
+      }
+    ],
+    "95": [
+      {
+        "name": "NICOLE COLLIER",
+        "party": "D",
+        "incumbent": true,
+        "votes": 43460
+      }
+    ],
+    "96": [
+      {
+        "name": "EBONY M. TURNER",
+        "party": "D",
+        "incumbent": false,
+        "votes": 39515
+      },
+      {
+        "name": "ELLEN FLEISCHMANN",
+        "party": "R",
+        "incumbent": false,
+        "votes": 35429
+      }
+    ],
+    "97": [
+      {
+        "name": "BETH LLEWELLYN MCLAUGHLIN",
+        "party": "D",
+        "incumbent": false,
+        "votes": 40985
+      },
+      {
+        "name": "JOHN W. MCQUEENEY",
+        "party": "R",
+        "incumbent": true,
+        "votes": 39546
+      }
+    ],
+    "98": [
+      {
+        "name": "ARMIN MIZANI",
+        "party": "R",
+        "incumbent": false,
+        "votes": 51794
+      },
+      {
+        "name": "CATE BRENNAN",
+        "party": "D",
+        "incumbent": false,
+        "votes": 34645
+      }
+    ],
+    "99": [
+      {
+        "name": "CHARLIE GEREN",
+        "party": "R",
+        "incumbent": true,
+        "votes": 35109
+      },
+      {
+        "name": "MICHELLE WINDER",
+        "party": "D",
+        "incumbent": false,
+        "votes": 31223
+      }
+    ],
+    "100": [
+      {
+        "name": "VENTON JONES",
+        "party": "D",
+        "incumbent": true,
+        "votes": 33971
+      },
+      {
+        "name": "JORDAN SCOTT HOFFNAGLE",
+        "party": "R",
+        "incumbent": false,
+        "votes": 4817
+      }
+    ],
+    "101": [
+      {
+        "name": "JUNIOR EZEONU",
+        "party": "D",
+        "incumbent": false,
+        "votes": 46763
+      }
+    ],
+    "102": [
+      {
+        "name": "ANA-MARIA RODRIGUEZ RAMOS",
+        "party": "D",
+        "incumbent": true,
+        "votes": 31468
+      },
+      {
+        "name": "BONNIE ABADIE",
+        "party": "R",
+        "incumbent": false,
+        "votes": 14228
+      }
+    ],
+    "103": [
+      {
+        "name": "RAFAEL ANCHIA",
+        "party": "D",
+        "incumbent": true,
+        "votes": 37832
+      },
+      {
+        "name": "MELANIE MEDLEY-THOMAS",
+        "party": "R",
+        "incumbent": false,
+        "votes": 10825
+      }
+    ],
+    "104": [
+      {
+        "name": "JESSICA GONZALEZ",
+        "party": "D",
+        "incumbent": true,
+        "votes": 35203
+      }
+    ],
+    "105": [
+      {
+        "name": "TERRY MEZA",
+        "party": "D",
+        "incumbent": true,
+        "votes": 30270
+      }
+    ],
+    "106": [
+      {
+        "name": "JARED PATTERSON",
+        "party": "R",
+        "incumbent": true,
+        "votes": 47082
+      },
+      {
+        "name": "JOE MAYES",
+        "party": "D",
+        "incumbent": false,
+        "votes": 44267
+      }
+    ],
+    "107": [
+      {
+        "name": "LINDA GARCIA",
+        "party": "D",
+        "incumbent": true,
+        "votes": 31529
+      }
+    ],
+    "108": [
+      {
+        "name": "MORGAN MEYER",
+        "party": "R",
+        "incumbent": true,
+        "votes": 51775
+      },
+      {
+        "name": "ALLISON MITCHELL",
+        "party": "D",
+        "incumbent": false,
+        "votes": 40531
+      }
+    ],
+    "109": [
+      {
+        "name": "AICHA DAVIS",
+        "party": "D",
+        "incumbent": true,
+        "votes": 54125
+      },
+      {
+        "name": "WILL CAMPBELL",
+        "party": "R",
+        "incumbent": false,
+        "votes": 10362
+      }
+    ],
+    "110": [
+      {
+        "name": "TONI ROSE",
+        "party": "D",
+        "incumbent": true,
+        "votes": 32329
+      }
+    ],
+    "111": [
+      {
+        "name": "YVONNE DAVIS",
+        "party": "D",
+        "incumbent": true,
+        "votes": 51954
+      }
+    ],
+    "112": [
+      {
+        "name": "ZACH HERBERT",
+        "party": "D",
+        "incumbent": false,
+        "votes": 43251
+      },
+      {
+        "name": "ANGIE CHEN BUTTON",
+        "party": "R",
+        "incumbent": true,
+        "votes": 37499
+      }
+    ],
+    "113": [
+      {
+        "name": "RHETTA ANDREWS BOWERS",
+        "party": "D",
+        "incumbent": true,
+        "votes": 37611
+      },
+      {
+        "name": "STEPHEN W. STANLEY",
+        "party": "R",
+        "incumbent": false,
+        "votes": 18254
+      }
+    ],
+    "114": [
+      {
+        "name": "JOHN BRYANT",
+        "party": "D",
+        "incumbent": true,
+        "votes": 43891
+      },
+      {
+        "name": "TIM MCDONOUGH",
+        "party": "R",
+        "incumbent": false,
+        "votes": 18612
+      }
+    ],
+    "115": [
+      {
+        "name": "CASSANDRA HERNANDEZ",
+        "party": "D",
+        "incumbent": true,
+        "votes": 40300
+      },
+      {
+        "name": "DANNY ROSELLINI",
+        "party": "R",
+        "incumbent": false,
+        "votes": 22179
+      }
+    ],
+    "116": [
+      {
+        "name": "TREY MARTINEZ FISCHER",
+        "party": "D",
+        "incumbent": true,
+        "votes": 39225
+      },
+      {
+        "name": "RHETT ROSENQUEST SMITH",
+        "party": "R",
+        "incumbent": false,
+        "votes": 12529
+      }
+    ],
+    "117": [
+      {
+        "name": "PHILIP CORTEZ",
+        "party": "D",
+        "incumbent": true,
+        "votes": 44506
+      },
+      {
+        "name": "BEN MOSTYN",
+        "party": "R",
+        "incumbent": false,
+        "votes": 19692
+      }
+    ],
+    "118": [
+      {
+        "name": "KRISTIAN CARRANZA",
+        "party": "D",
+        "incumbent": false,
+        "votes": 42597
+      },
+      {
+        "name": "JORGE BORREGO",
+        "party": "R",
+        "incumbent": false,
+        "votes": 26451
+      }
+    ],
+    "119": [
+      {
+        "name": "ELIZABETH 'LIZ' CAMPOS",
+        "party": "D",
+        "incumbent": true,
+        "votes": 39039
+      },
+      {
+        "name": "MELVA PEREZ",
+        "party": "R",
+        "incumbent": false,
+        "votes": 15103
+      }
+    ],
+    "120": [
+      {
+        "name": "BARBARA GERVIN HAWKINS",
+        "party": "D",
+        "incumbent": true,
+        "votes": 37296
+      }
+    ],
+    "121": [
+      {
+        "name": "ZACK DUNN",
+        "party": "D",
+        "incumbent": false,
+        "votes": 45990
+      },
+      {
+        "name": "MARC LAHOOD",
+        "party": "R",
+        "incumbent": true,
+        "votes": 39076
+      }
+    ],
+    "122": [
+      {
+        "name": "MARK DORAZIO",
+        "party": "R",
+        "incumbent": true,
+        "votes": 50153
+      },
+      {
+        "name": "SHELLY NICKELS",
+        "party": "D",
+        "incumbent": false,
+        "votes": 48381
+      }
+    ],
+    "123": [
+      {
+        "name": "DIEGO BERNAL",
+        "party": "D",
+        "incumbent": true,
+        "votes": 44129
+      }
+    ],
+    "124": [
+      {
+        "name": "JOSEY GARCIA",
+        "party": "D",
+        "incumbent": true,
+        "votes": 32168
+      },
+      {
+        "name": "SYLVIA SOTO",
+        "party": "R",
+        "incumbent": false,
+        "votes": 11781
+      }
+    ],
+    "125": [
+      {
+        "name": "ADRIAN REYNA",
+        "party": "D",
+        "incumbent": false,
+        "votes": 45046
+      },
+      {
+        "name": "RICARDO 'RICK' MARTINEZ",
+        "party": "R",
+        "incumbent": false,
+        "votes": 21656
+      }
+    ],
+    "126": [
+      {
+        "name": "STEFANIE BORD",
+        "party": "D",
+        "incumbent": false,
+        "votes": 33976
+      },
+      {
+        "name": "STAN STANART",
+        "party": "R",
+        "incumbent": false,
+        "votes": 33711
+      }
+    ],
+    "127": [
+      {
+        "name": "MICHELLE WILLIAMS",
+        "party": "D",
+        "incumbent": false,
+        "votes": 40664
+      },
+      {
+        "name": "CHARLES CUNNINGHAM",
+        "party": "R",
+        "incumbent": true,
+        "votes": 38810
+      }
+    ],
+    "128": [
+      {
+        "name": "TOM BUTLER",
+        "party": "R",
+        "incumbent": false,
+        "votes": 31245
+      },
+      {
+        "name": "DESIREE KLAUS",
+        "party": "D",
+        "incumbent": false,
+        "votes": 23389
+      }
+    ],
+    "129": [
+      {
+        "name": "SCOTT BOWEN",
+        "party": "R",
+        "incumbent": false,
+        "votes": 37491
+      },
+      {
+        "name": "ALBERT WITTLIFF",
+        "party": "D",
+        "incumbent": false,
+        "votes": 36659
+      }
+    ],
+    "130": [
+      {
+        "name": "TOM OLIVERSON",
+        "party": "R",
+        "incumbent": false,
+        "votes": 46688
+      },
+      {
+        "name": "BRETT ROBINSON",
+        "party": "D",
+        "incumbent": false,
+        "votes": 33032
+      }
+    ],
+    "131": [
+      {
+        "name": "STACI CHILDS",
+        "party": "D",
+        "incumbent": false,
+        "votes": 36238
+      },
+      {
+        "name": "SCOTT WHITMARSH",
+        "party": "R",
+        "incumbent": false,
+        "votes": 6200
+      }
+    ],
+    "132": [
+      {
+        "name": "SARA MCGEE",
+        "party": "D",
+        "incumbent": false,
+        "votes": 45498
+      },
+      {
+        "name": "MIKE SCHOFIELD",
+        "party": "R",
+        "incumbent": true,
+        "votes": 39065
+      }
+    ],
+    "133": [
+      {
+        "name": "MANO DEAYALA",
+        "party": "R",
+        "incumbent": true,
+        "votes": 35546
+      },
+      {
+        "name": "JOSH WALLENSTEIN",
+        "party": "D",
+        "incumbent": false,
+        "votes": 31391
+      }
+    ],
+    "134": [
+      {
+        "name": "ANN JOHNSON",
+        "party": "D",
+        "incumbent": true,
+        "votes": 59810
+      },
+      {
+        "name": "MIKE MICHNA",
+        "party": "R",
+        "incumbent": false,
+        "votes": 29712
+      }
+    ],
+    "135": [
+      {
+        "name": "ODUS E. EVBAGHARU",
+        "party": "D",
+        "incumbent": false,
+        "votes": 37727
+      },
+      {
+        "name": "LIZ RAMOS",
+        "party": "R",
+        "incumbent": false,
+        "votes": 18267
+      }
+    ],
+    "136": [
+      {
+        "name": "JOHN H. BUCY, III",
+        "party": "D",
+        "incumbent": true,
+        "votes": 47180
+      },
+      {
+        "name": "THEODORE SCHRAMM",
+        "party": "R",
+        "incumbent": false,
+        "votes": 20143
+      }
+    ],
+    "137": [
+      {
+        "name": "GENE WU",
+        "party": "D",
+        "incumbent": true,
+        "votes": 18225
+      },
+      {
+        "name": "HELEN ZHOU",
+        "party": "R",
+        "incumbent": false,
+        "votes": 7682
+      }
+    ],
+    "138": [
+      {
+        "name": "TYLER SMITH",
+        "party": "D",
+        "incumbent": false,
+        "votes": 34242
+      },
+      {
+        "name": "LACEY HULL",
+        "party": "R",
+        "incumbent": true,
+        "votes": 31713
+      }
+    ],
+    "139": [
+      {
+        "name": "CHARLENE WARD JOHNSON",
+        "party": "D",
+        "incumbent": true,
+        "votes": 43818
+      },
+      {
+        "name": "KYLE HARDING",
+        "party": "R",
+        "incumbent": false,
+        "votes": 12168
+      }
+    ],
+    "140": [
+      {
+        "name": "ARMANDO LUCIO WALLE",
+        "party": "D",
+        "incumbent": true,
+        "votes": 24239
+      },
+      {
+        "name": "LAURA GARCIA DELEON",
+        "party": "R",
+        "incumbent": false,
+        "votes": 5602
+      }
+    ],
+    "141": [
+      {
+        "name": "SENFRONIA THOMPSON",
+        "party": "D",
+        "incumbent": true,
+        "votes": 31457
+      },
+      {
+        "name": "JULIE HUNT",
+        "party": "R",
+        "incumbent": false,
+        "votes": 4722
+      }
+    ],
+    "142": [
+      {
+        "name": "HAROLD V. DUTTON, JR",
+        "party": "D",
+        "incumbent": true,
+        "votes": 39716
+      },
+      {
+        "name": "HEIDI HALL",
+        "party": "R",
+        "incumbent": false,
+        "votes": 9373
+      }
+    ],
+    "143": [
+      {
+        "name": "ANA HERNANDEZ",
+        "party": "D",
+        "incumbent": true,
+        "votes": 27101
+      },
+      {
+        "name": "FRANK SALAZAR",
+        "party": "R",
+        "incumbent": false,
+        "votes": 7743
+      }
+    ],
+    "144": [
+      {
+        "name": "MARY ANN PEREZ",
+        "party": "D",
+        "incumbent": true,
+        "votes": 26214
+      },
+      {
+        "name": "DAVID FLORES",
+        "party": "R",
+        "incumbent": false,
+        "votes": 11077
+      }
+    ],
+    "145": [
+      {
+        "name": "CHRISTINA MORALES",
+        "party": "D",
+        "incumbent": true,
+        "votes": 43345
+      },
+      {
+        "name": "INOCENSIA MORENO",
+        "party": "R",
+        "incumbent": false,
+        "votes": 12532
+      }
+    ],
+    "146": [
+      {
+        "name": "LAUREN ASHLEY SIMMONS",
+        "party": "D",
+        "incumbent": true,
+        "votes": 42782
+      },
+      {
+        "name": "ALEXANDRIA NICOLE BUTLER",
+        "party": "R",
+        "incumbent": false,
+        "votes": 8714
+      }
+    ],
+    "147": [
+      {
+        "name": "JOLANDA JONES",
+        "party": "D",
+        "incumbent": true,
+        "votes": 50601
+      },
+      {
+        "name": "THEODIS DANIEL",
+        "party": "R",
+        "incumbent": false,
+        "votes": 9432
+      }
+    ],
+    "148": [
+      {
+        "name": "PENNY MORALES SHAW",
+        "party": "D",
+        "incumbent": true,
+        "votes": 32202
+      },
+      {
+        "name": "AMANDA LABRIE",
+        "party": "R",
+        "incumbent": false,
+        "votes": 15360
+      }
+    ],
+    "149": [
+      {
+        "name": "DARLENE BREAUX",
+        "party": "D",
+        "incumbent": false,
+        "votes": 28799
+      },
+      {
+        "name": "DAVE BENNETT",
+        "party": "R",
+        "incumbent": false,
+        "votes": 13232
+      }
+    ],
+    "150": [
+      {
+        "name": "A'YONNA KELLUM",
+        "party": "D",
+        "incumbent": false,
+        "votes": 34766
+      },
+      {
+        "name": "VALOREE SWANSON",
+        "party": "R",
+        "incumbent": true,
+        "votes": 33935
+      }
+    ]
+  }
+}

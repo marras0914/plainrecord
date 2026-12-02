@@ -61,6 +61,12 @@ const zipFile = JSON.parse(readFileSync(resolve(ROOT, `public/data/zips_${SESSIO
 // From the Secretary of State, via scripts/fetch_ballot.mjs. Re-run that before
 // a build if the state's certified list may have changed.
 const ballot = JSON.parse(readFileSync(resolve(ROOT, 'data/ballot_2026_house.json'), 'utf8'));
+// Who won, via scripts/fetch_results.mjs. Printed only once the file says the
+// state canvass is done; until then the pages keep the ballot block. Running
+// RESULTS_DRAFT=1 prints the pre-canvass count for a local look, never on Vercel.
+const results = JSON.parse(readFileSync(resolve(ROOT, 'data/results_2026_house.json'), 'utf8'));
+const SHOW_RESULTS = !!results._meta.canvassed || process.env.RESULTS_DRAFT === '1';
+if (results._meta.electionId !== ballot._meta.electionId) throw new Error('results and ballot files are for different elections');
 // The same boundaries the /charts map and the locate-me lookup use.
 const topo = loadTopo(resolve(ROOT, 'public/data/boundaries_tx.topo.json'));
 
@@ -258,6 +264,64 @@ function ballotBlock(m, lang) {
   <p class="small">${esc(c.results)} <a href="${RESULTS_URL}" rel="noopener" target="_blank">${esc(c.resultsLink)}</a></p>`;
 }
 
+// --- who won -----------------------------------------------------------------
+//
+// Replaces the ballot block once the state canvass is in (Marco, 17 Nov 2026).
+// Same id, so links to #ballot and the share card keep working. Where the seat
+// changes hands, the page says plainly that its record is the outgoing
+// member's: this site has no House votes for anyone first elected in 2026.
+
+/** Whether the winner is the member this page is about, by the same surname rule as incumbentOf. */
+function winnerIsMember(m, w) {
+  const [first, ...rest] = nameTokens(m.n);
+  const last = rest.at(-1) ?? first;
+  const seat = results.seats[m.d];
+  let hits = seat.filter((c) => nameTokens(c.name).includes(last));
+  if (hits.length > 1) hits = hits.filter((c) => nameTokens(c.name).includes(first));
+  if (hits.length > 1) throw new Error(`HD-${m.d}: ${hits.length} result rows match ${m.n}; check by hand`);
+  const same = hits[0] === w;
+  // The state marks incumbents "(I)", but not consistently: on election night
+  // Shelley Luther (HD-62, a member of the 89th) carried no mark. So the mark is
+  // a cross-check printed at the end of the build, not a rule.
+  if (!m.left && same !== w.incumbent) markMismatch.add(`HD-${m.d} ${w.name}: same member by name ${same}, state's (I) mark ${w.incumbent}`);
+  return same;
+}
+const markMismatch = new Set();
+
+// One decimal, US style in both languages, as the site writes 3,546.
+const pctOf = (n, total) => `${(100 * n / total).toFixed(1)}%`;
+const fmtVotes = (n) => n.toLocaleString('en-US');
+
+function canvassDate(lang) {
+  const [y, mo, d] = results._meta.canvassed?.split('-').map(Number) ?? [];
+  if (!y) return null;
+  const month = new Date(Date.UTC(y, mo - 1, d)).toLocaleString(lang === 'es' ? 'es' : 'en', { month: 'long', timeZone: 'UTC' });
+  return lang === 'es' ? `${d} de ${month} de ${y}` : `${d} ${month} ${y}`;
+}
+
+function resultBlock(m, lang) {
+  const c = COPY[lang];
+  const seat = results.seats[m.d];
+  const total = seat.reduce((t, x) => t + x.votes, 0);
+  const w = seat[0];
+  const share = pctOf(w.votes, total, lang);
+  const same = winnerIsMember(m, w);
+  const winner = ballotName(w.name);
+  const lead = same
+    ? (seat.length === 1 ? c.wonAgainUnopposed(m) : c.wonAgain(m, share))
+    : c.newMember(m, winner, BALLOT_PARTY[lang][w.party], share);
+  const items = seat.map((x) => {
+    const tags = [BALLOT_PARTY[lang][x.party], c.votesOf(fmtVotes(x.votes), pctOf(x.votes, total, lang))];
+    if (x === w) tags.push(c.won);
+    return `<li><b>${esc(ballotName(x.name))}</b> <span class="small">${esc(tags.join(' · '))}</span></li>`;
+  }).join('');
+  const when = canvassDate(lang);
+  return `<h2 id="ballot">${esc(c.h2won(m))}</h2>
+  <p${same ? '' : ' class="seatnote"'}>${esc(lead)}</p>
+  <ul class="stand">${items}</ul>
+  <p class="small">${esc(when ? c.resultsNote(when) : c.resultsDraft)} <a href="${esc(results._meta.source)}" rel="nofollow noopener" target="_blank">${esc(c.resultsSource)}</a></p>`;
+}
+
 // --- where the district is ---------------------------------------------------
 //
 // From data/district_places_2020.json (scripts/build_district_places.mjs): the
@@ -384,6 +448,16 @@ const COPY = {
     results: 'Who won is on the Texas Secretary of State’s results page. This site reports voting records, not election results.',
     resultsLink: 'Official results',
     ballotSource: 'The state’s candidate list',
+    // Who won (added 2 Dec 2026), shown once the state canvass is in.
+    h2won: (m) => `Who won District ${m.d} on November 3, 2026`,
+    wonAgain: (m, share) => `${m.n} held this seat in the 89th Legislature and won it again with ${share} of the vote, so the record on this page is the record of the member who returns in January.`,
+    wonAgainUnopposed: (m) => `${m.n} held this seat in the 89th Legislature and won it again unopposed, so the record on this page is the record of the member who returns in January.`,
+    newMember: (m, w, party, share) => `${w} (${party}) won the seat with ${share} of the vote and takes it when the 90th Legislature meets on 12 January 2027. The record on this page is that of ${m.n}, who held the seat in the 89th Legislature; this site has no Texas House votes for ${w} yet.`,
+    votesOf: (n, share) => `${n} votes (${share})`,
+    won: 'won',
+    resultsNote: (date) => `Official results from the Texas Secretary of State, after the state canvass of ${date}.`,
+    resultsDraft: 'Count as published before the state canvass. Not official.',
+    resultsSource: 'The state’s results page',
     printUrl: (m) => `rightnleft.com/district/${m.d}`,
     h2head: 'How they voted on the bills people have heard of',
     headNote: 'These seven drew the most attention of the 67 this site publishes. Every member has a position on record for each one, whichever way they went.',
@@ -457,6 +531,16 @@ const COPY = {
     ballotWriteIn: 'candidatura declarada por voto escrito; el nombre no aparece impreso en la boleta',
     ballotNote: (date) => `Según la certificación de la Secretaría de Estado de Texas, consultada el ${date}. Este sitio solo tiene historial de votos de los miembros de la 89.ª Legislatura. Su boleta incluía muchas otras contiendas, y la boleta de muestra de su condado las mostraba todas.`,
     ballotSource: 'La lista de candidatos del estado',
+    // Quién ganó (2 Dec 2026), shipped under Marco's standing approval of 17 Nov.
+    h2won: (m) => `Quién ganó el Distrito ${m.d} el 3 de noviembre de 2026`,
+    wonAgain: (m, share) => `${m.n} ocupó este escaño en la 89.ª Legislatura y lo volvió a ganar con el ${share} de los votos, así que el historial de esta página es el de quien regresa en enero.`,
+    wonAgainUnopposed: (m) => `${m.n} ocupó este escaño en la 89.ª Legislatura y lo volvió a ganar sin oposición, así que el historial de esta página es el de quien regresa en enero.`,
+    newMember: (m, w, party, share) => `${w} (${party}) ganó el escaño con el ${share} de los votos y lo ocupará cuando la 90.ª Legislatura se reúna el 12 de enero de 2027. El historial de esta página es el de ${m.n}, quien ocupó el escaño en la 89.ª Legislatura; este sitio todavía no tiene votos de ${w} en la Cámara de Texas.`,
+    votesOf: (n, share) => `${n} votos (${share})`,
+    won: 'ganó',
+    resultsNote: (date) => `Resultados oficiales de la Secretaría de Estado de Texas, después del escrutinio estatal del ${date}.`,
+    resultsDraft: 'Conteo publicado antes del escrutinio estatal. No es oficial.',
+    resultsSource: 'La página de resultados del estado',
     results: 'Quién ganó aparece en la página de resultados de la Secretaría de Estado de Texas. Este sitio informa sobre historiales de votación, no sobre resultados electorales.',
     resultsLink: 'Resultados oficiales',
     printUrl: (m) => `rightnleft.com/distrito/${m.d}`,
@@ -557,7 +641,7 @@ function render(m, lang) {
   <h1>${esc(c.title(m))}</h1>
   <p class="lede">${esc(c.lede(m, r))}</p>
   ${m.left ? `<p>${esc(c.left(m, new Date(`${m.left}T12:00:00Z`).toLocaleDateString(lang === 'es' ? 'es-US' : 'en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })))}</p>` : ''}
-  ${ballotBlock(m, lang)}
+  ${SHOW_RESULTS ? resultBlock(m, lang) : ballotBlock(m, lang)}
   ${whereBlock(m, lang)}
   ${crossBlock}
   ${headBlock}
@@ -686,4 +770,8 @@ for (const lang of ['en', 'es']) {
 console.log(`  /districts and /distritos written, linking all ${members.members.length} members`);
 
 console.log(`\n  ${n} district pages written (${chosen.length} members of the 89th x 2 languages, plus 2 index pages)\n`);
+if (SHOW_RESULTS) {
+  console.log(`  who won: ${results._meta.canvassed ? `official, canvass of ${results._meta.canvassed}` : 'DRAFT, pre-canvass count (RESULTS_DRAFT=1)'}`);
+  for (const x of markMismatch) console.log(`  check: ${x}`);
+}
 
