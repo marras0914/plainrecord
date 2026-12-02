@@ -175,7 +175,13 @@ const composeDistrict = (url) => ({
     // "holds the seat now" tag. When not, lift the page's sentence that says so.
     const running = !!after('ballot', 'ul.stand').querySelector('li .small')
       && [...after('ballot', 'ul.stand').querySelectorAll('li .small')].some((s) => s.textContent.includes('·'));
-    const note = running ? '' : `<p class="note">${after('ballot', 'p').textContent}</p>`;
+    // After the canvass the block is who won (build_district_pages.mjs
+    // resultBlock): every row carries a "·", so "running" is always true there,
+    // and the sentence to lift is the one marked .seatnote, present only where
+    // the seat changes hands.
+    const seatnote = after('ballot', 'p.seatnote');
+    const note = seatnote ? `<p class="note">${seatnote.textContent}</p>`
+      : running ? '' : `<p class="note">${after('ballot', 'p').textContent}</p>`;
     const c = document.createElement('div');
     c.className = 'card-og dist';
     c.innerHTML = `<h1>${h1}</h1><p class="sub">${where}</p>`
