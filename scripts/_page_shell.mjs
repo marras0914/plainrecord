@@ -33,7 +33,10 @@ export const SITE = 'https://rightnleft.com';
  * quietly start showing a different election; the index carries the current
  * returns and the archive of past ones. Verified reachable 12 Nov 2026.
  */
-export const RESULTS_URL = 'https://www.sos.state.tx.us/elections/historical/index.shtml';
+// The Secretary of State's index of results by year. Its old address,
+// sos.state.tx.us/elections/historical/index.shtml, began redirecting to a
+// generic page when the SOS rebuilt its site (found 2 Dec 2026).
+export const RESULTS_URL = 'https://www.sos.texas.gov/elections/research-election-data';
 
 /**
  * The visit count, the same Vercel Web Analytics the quiz loads through

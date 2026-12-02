@@ -47,7 +47,7 @@ export function spaceOf(path) {
 export const SPACES = ['Front page', 'Quiz', 'Policy', 'Religion', 'Economics', 'Other'];
 
 // contexto: the retired Spanish Context hub, which now redirects but still shows up.
-const SPANISH = /^\/(es|fe|economia|politica|distritos|distrito|proyectos|proyecto|contienda|graficas|hoja|maestros|acerca|contexto)(\/|$)/;
+const SPANISH = /^\/(es|fe|economia|politica|distritos|distrito|proyectos|proyecto|contienda|graficas|hoja|maestros|acerca|escanos|contexto)(\/|$)/;
 export const isSpanish = (path) => SPANISH.test(path);
 
 // ---------------------------------------------------------------------------

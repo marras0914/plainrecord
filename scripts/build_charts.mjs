@@ -17,7 +17,7 @@
  * human read.
  */
 
-import { mkdirSync, writeFileSync, readFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve, join } from 'node:path';
 import { SITE, esc, loadFaces, document_, sheetLine } from './_page_shell.mjs';
@@ -68,6 +68,10 @@ const n = (x) => x.toLocaleString('en-US');
 const districtPath = (d, lang) => (lang === 'es' ? `distrito/${d}` : `district/${d}`);
 // "Raymond (42)" read as an age or a percentage, so the district is named.
 const listNames = (rs, and, dist) => rs.map((r) => `${r.n} (${dist(r.d)})`).join(', ').replace(/, ([^,]*)$/, ` ${and} $1`);
+
+// The seat maps exist only once the 2026 results are canvassed
+// (build_seats_page.mjs, which runs before this); link them only then.
+const SEATS = existsSync(resolve(ROOT, 'public/seats/index.html'));
 
 const INSETS = {
   en: ['Houston', 'Dallas-Fort Worth', 'Austin', 'San Antonio'],
@@ -132,6 +136,7 @@ const COPY = {
       [`${SITE}/districts`, 'Find your representative by ZIP code'],
       ...quiz.items.filter((i) => i.headline).map((it) => [`${SITE}/${billPath(it.billId, 'en')}`, `${it.billId}, ${it.label}: every member's vote`]),
       [`${SITE}/open-data`, 'Download every vote as data'],
+      ...(SEATS ? [[`${SITE}/seats`, 'Who won each Texas House seat, 2022 to 2026: the maps']] : []),
     ],
     tryCta: 'Take the quiz',
     discloseLabel: 'Who made this.',
@@ -192,6 +197,7 @@ const COPY = {
         const es = read(`public/data/quiz_${SESSION}.es.json`).items[it.billId].label;
         return [`${SITE}/${billPath(it.billId, 'es')}`, `${it.billId}, ${es}: el voto de cada integrante`];
       }),
+      ...(SEATS ? [[`${SITE}/escanos`, 'Quién ganó cada escaño de la Cámara de Texas, de 2022 a 2026: los mapas']] : []),
     ],
     tryCta: 'Haga el cuestionario',
     discloseLabel: 'Quién lo hizo.',

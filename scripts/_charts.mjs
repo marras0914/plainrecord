@@ -385,6 +385,58 @@ export function mapSvg(topo, rates, L, districtHref, insets) {
   return { mainSvg, insetSvgs, legendHtml };
 }
 
+/**
+ * The 150 seats coloured by the party that won them, for the seat maps
+ * (build_seats_page.mjs). Same projection, frame and insets as mapSvg.
+ *
+ * `seats` maps district -> { party: 'D'|'R', flipped, tip, href }. A flipped
+ * seat gets an outline drawn in a second pass, on top of every fill, because a
+ * stroke on the district's own path is half covered by whichever neighbour is
+ * drawn after it. `id` keeps the title ids unique when several maps share a
+ * page.
+ */
+export function partyMapSvg(topo, seats, L, insets, id) {
+  const draw = (v, filterBox) => {
+    const gs = topo.geoms.filter((g) => !filterBox || filterBox(g));
+    const fills = gs.map((g) => {
+      const s = seats.get(g.d);
+      if (!s) throw new Error(`partyMapSvg ${id}: no seat for district ${g.d}`);
+      const path = `<path class="dist ${s.party}" d="${v.pathOf(g.polys)}"><title>${esc(s.tip)}</title></path>`;
+      return s.href ? `<a href="${s.href}">${path}</a>` : path;
+    }).join('');
+    const lines = gs.filter((g) => seats.get(g.d).flipped)
+      .map((g) => `<path class="flipline" d="${v.pathOf(g.polys)}"/>`).join('');
+    return fills + lines;
+  };
+  const W = 608, H = 560;
+  const state = view(topo, STATE_BOX, W, H);
+  let main = draw(state);
+  for (const ins of insets) {
+    const [a, b] = state.project(ins.box[0], ins.box[3]);
+    const [c, d] = state.project(ins.box[2], ins.box[1]);
+    main += `<rect class="inbox" x="${f1(Math.min(a, c))}" y="${f1(Math.min(b, d))}" width="${f1(Math.abs(c - a))}" height="${f1(Math.abs(d - b))}"/>`;
+  }
+  const mainSvg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="${id}-t"><title id="${id}-t">${esc(L.alt)}</title>${main}</svg>`;
+  const IW = 296, IH = 230;
+  const insetSvgs = insets.map((ins, k) => {
+    const v = view(topo, ins.box, IW, IH);
+    const inBox = (g) => {
+      for (const poly of g.polys) for (const i of poly[0]) {
+        for (const [lon, lat] of topo.arcs[i >= 0 ? i : ~i]) {
+          if (lon >= ins.box[0] && lon <= ins.box[2] && lat >= ins.box[1] && lat <= ins.box[3]) return true;
+        }
+      }
+      return false;
+    };
+    return `<figure class="inset"><svg viewBox="0 0 ${IW} ${IH}" role="img" aria-labelledby="${id}-i${k}">`
+      + `<title id="${id}-i${k}">${esc(L.insetAlt(ins.name))}</title>`
+      + `<defs><clipPath id="${id}-c${k}"><rect width="${IW}" height="${IH}" rx="8"/></clipPath></defs>`
+      + `<g clip-path="url(#${id}-c${k})">${draw(v, inBox)}</g></svg>`
+      + `<figcaption class="small">${esc(ins.name)}</figcaption></figure>`;
+  });
+  return { mainSvg, insetSvgs };
+}
+
 // ---------------------------------------------------------------------------
 // 5. The locator on each district page
 // ---------------------------------------------------------------------------

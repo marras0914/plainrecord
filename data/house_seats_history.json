@@ -1,0 +1,2196 @@
+{
+  "_meta": {
+    "what": "The winner of each Texas House seat in the 2022 and 2024 general elections, on the district lines still in use in 2026.",
+    "sources": {
+      "sos": "Texas Secretary of State results archive, https://results.texas-election.com/races",
+      "lrl": "Legislative Reference Library of Texas, members by Legislature, https://lrl.texas.gov/legeLeaders/members/membersearch.cfm?leg=88 (2022 uncontested seats only)"
+    },
+    "share": "Winner share of the vote in percent; null where the race was uncontested.",
+    "fetched": "2026-12-02"
+  },
+  "years": {
+    "2022": {
+      "election": "2022 NOVEMBER 8TH GENERAL ELECTION",
+      "archiveVersion": 242,
+      "legislature": 88,
+      "totals": {
+        "D": 64,
+        "R": 86
+      },
+      "filledFromLrl": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        10,
+        11,
+        12,
+        16,
+        18,
+        21,
+        25,
+        29,
+        30,
+        32,
+        36,
+        38,
+        40,
+        43,
+        58,
+        59,
+        60,
+        62,
+        64,
+        68,
+        72,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        88,
+        89,
+        90,
+        91,
+        96,
+        101,
+        104,
+        106,
+        109,
+        110,
+        113,
+        116,
+        126,
+        127,
+        130,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        146,
+        147
+      ],
+      "seats": {
+        "1": {
+          "name": "Gary VanDeaver",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "2": {
+          "name": "Jill Dutton / Bryan Slaton",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "3": {
+          "name": "Cecil Bell, Jr.",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "4": {
+          "name": "KEITH BELL",
+          "party": "R",
+          "share": 77.3,
+          "contested": true,
+          "source": "sos"
+        },
+        "5": {
+          "name": "Cole Hefner",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "6": {
+          "name": "MATT SCHAEFER",
+          "party": "R",
+          "share": 73.3,
+          "contested": true,
+          "source": "sos"
+        },
+        "7": {
+          "name": "Jay Dean",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "8": {
+          "name": "CODY HARRIS",
+          "party": "R",
+          "share": 88,
+          "contested": true,
+          "source": "sos"
+        },
+        "9": {
+          "name": "TRENT ASHBY",
+          "party": "R",
+          "share": 82.4,
+          "contested": true,
+          "source": "sos"
+        },
+        "10": {
+          "name": "Brian Harrison",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "11": {
+          "name": "Travis Clardy",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "12": {
+          "name": "Kyle Kacal",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "13": {
+          "name": "ANGELIA ORR",
+          "party": "R",
+          "share": 77.5,
+          "contested": true,
+          "source": "sos"
+        },
+        "14": {
+          "name": "JOHN RANEY",
+          "party": "R",
+          "share": 68.1,
+          "contested": true,
+          "source": "sos"
+        },
+        "15": {
+          "name": "STEVE TOTH",
+          "party": "R",
+          "share": 65.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "16": {
+          "name": "Will Metcalf",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "17": {
+          "name": "STAN GERDES",
+          "party": "R",
+          "share": 64.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "18": {
+          "name": "Ernest Bailes",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "19": {
+          "name": "ELLEN TROXCLAIR",
+          "party": "R",
+          "share": 72.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "20": {
+          "name": "TERRY M.  WILSON",
+          "party": "R",
+          "share": 59.1,
+          "contested": true,
+          "source": "sos"
+        },
+        "21": {
+          "name": "Dade Phelan",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "22": {
+          "name": "CHRISTIAN  \"MANUEL\" HAYES",
+          "party": "D",
+          "share": 56.5,
+          "contested": true,
+          "source": "sos"
+        },
+        "23": {
+          "name": "TERRI LEO-WILSON",
+          "party": "R",
+          "share": 63.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "24": {
+          "name": "GREG BONNEN",
+          "party": "R",
+          "share": 68,
+          "contested": true,
+          "source": "sos"
+        },
+        "25": {
+          "name": "Cody Vasut",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "26": {
+          "name": "JACEY JETTON",
+          "party": "R",
+          "share": 60.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "27": {
+          "name": "RON REYNOLDS",
+          "party": "D",
+          "share": 70.3,
+          "contested": true,
+          "source": "sos"
+        },
+        "28": {
+          "name": "GARY GATES",
+          "party": "R",
+          "share": 61.6,
+          "contested": true,
+          "source": "sos"
+        },
+        "29": {
+          "name": "Ed Thompson",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "30": {
+          "name": "Geanie Morrison",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "31": {
+          "name": "RYAN GUILLEN",
+          "party": "R",
+          "share": 71.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "32": {
+          "name": "Todd Hunter",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "33": {
+          "name": "JUSTIN HOLLAND",
+          "party": "R",
+          "share": 65.1,
+          "contested": true,
+          "source": "sos"
+        },
+        "34": {
+          "name": "ABEL HERRERO",
+          "party": "D",
+          "share": 57.6,
+          "contested": true,
+          "source": "sos"
+        },
+        "35": {
+          "name": "OSCAR LONGORIA",
+          "party": "D",
+          "share": 64.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "36": {
+          "name": "Sergio Muñoz, Jr.",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "37": {
+          "name": "JANIE LOPEZ",
+          "party": "R",
+          "share": 51.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "38": {
+          "name": "Erin Elizabeth Gámez",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "39": {
+          "name": "ARMANDO \"MANDO\" MARTINEZ",
+          "party": "D",
+          "share": 64.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "40": {
+          "name": "Terry Canales",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "41": {
+          "name": "BOBBY GUERRA",
+          "party": "D",
+          "share": 57,
+          "contested": true,
+          "source": "sos"
+        },
+        "42": {
+          "name": "RICHARD PEÑA RAYMOND",
+          "party": "D",
+          "share": 71.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "43": {
+          "name": "J.M. Lozano",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "44": {
+          "name": "JOHN KUEMPEL",
+          "party": "R",
+          "share": 69.3,
+          "contested": true,
+          "source": "sos"
+        },
+        "45": {
+          "name": "ERIN ZWIENER",
+          "party": "D",
+          "share": 59.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "46": {
+          "name": "SHERYL COLE",
+          "party": "D",
+          "share": 75.5,
+          "contested": true,
+          "source": "sos"
+        },
+        "47": {
+          "name": "VIKKI GOODWIN",
+          "party": "D",
+          "share": 61.3,
+          "contested": true,
+          "source": "sos"
+        },
+        "48": {
+          "name": "DONNA HOWARD",
+          "party": "D",
+          "share": 79.6,
+          "contested": true,
+          "source": "sos"
+        },
+        "49": {
+          "name": "GINA HINOJOSA",
+          "party": "D",
+          "share": 83.4,
+          "contested": true,
+          "source": "sos"
+        },
+        "50": {
+          "name": "JAMES TALARICO",
+          "party": "D",
+          "share": 76.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "51": {
+          "name": "MARIA LUISA \"LULU\" FLORES",
+          "party": "D",
+          "share": 84.4,
+          "contested": true,
+          "source": "sos"
+        },
+        "52": {
+          "name": "CAROLINE HARRIS",
+          "party": "R",
+          "share": 55.9,
+          "contested": true,
+          "source": "sos"
+        },
+        "53": {
+          "name": "ANDREW S. MURR",
+          "party": "R",
+          "share": 79.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "54": {
+          "name": "BRAD BUCKLEY",
+          "party": "R",
+          "share": 63,
+          "contested": true,
+          "source": "sos"
+        },
+        "55": {
+          "name": "HUGH D. SHINE",
+          "party": "R",
+          "share": 61.1,
+          "contested": true,
+          "source": "sos"
+        },
+        "56": {
+          "name": "CHARLES  DOC  ANDERSON",
+          "party": "R",
+          "share": 70.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "57": {
+          "name": "RICHARD HAYES",
+          "party": "R",
+          "share": 65.3,
+          "contested": true,
+          "source": "sos"
+        },
+        "58": {
+          "name": "DeWayne Burns",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "59": {
+          "name": "Shelby Slawson",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "60": {
+          "name": "Glenn Rogers",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "61": {
+          "name": "FREDERICK FRAZIER",
+          "party": "R",
+          "share": 58.3,
+          "contested": true,
+          "source": "sos"
+        },
+        "62": {
+          "name": "Reggie Smith",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "63": {
+          "name": "BEN BUMGARNER",
+          "party": "R",
+          "share": 55.9,
+          "contested": true,
+          "source": "sos"
+        },
+        "64": {
+          "name": "Lynn Stucky",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "65": {
+          "name": "KRONDA THIMESCH",
+          "party": "R",
+          "share": 59.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "66": {
+          "name": "MATT SHAHEEN",
+          "party": "R",
+          "share": 60.4,
+          "contested": true,
+          "source": "sos"
+        },
+        "67": {
+          "name": "JEFF LEACH",
+          "party": "R",
+          "share": 59.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "68": {
+          "name": "David Spiller",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "69": {
+          "name": "JAMES B. FRANK",
+          "party": "R",
+          "share": 79.1,
+          "contested": true,
+          "source": "sos"
+        },
+        "70": {
+          "name": "MIHAELA ELIZABETH PLESA",
+          "party": "D",
+          "share": 50.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "71": {
+          "name": "STAN LAMBERT",
+          "party": "R",
+          "share": 81,
+          "contested": true,
+          "source": "sos"
+        },
+        "72": {
+          "name": "Drew Darby",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "73": {
+          "name": "CARRIE ISAAC",
+          "party": "R",
+          "share": 70.4,
+          "contested": true,
+          "source": "sos"
+        },
+        "74": {
+          "name": "EDDIE MORALES",
+          "party": "D",
+          "share": 55.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "75": {
+          "name": "MARY E. GONZÁLEZ",
+          "party": "D",
+          "share": 75.9,
+          "contested": true,
+          "source": "sos"
+        },
+        "76": {
+          "name": "SULEMAN LALANI",
+          "party": "D",
+          "share": 57.3,
+          "contested": true,
+          "source": "sos"
+        },
+        "77": {
+          "name": "Lina Ortega",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "78": {
+          "name": "Joe Moody",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "79": {
+          "name": "Claudia Ordaz",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "80": {
+          "name": "Tracy O. King",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "81": {
+          "name": "Brooks Landgraf",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "82": {
+          "name": "Tom Craddick",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "83": {
+          "name": "Dustin Burrows",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "84": {
+          "name": "Carl H. Tepper",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "85": {
+          "name": "STAN KITZMAN",
+          "party": "R",
+          "share": 73.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "86": {
+          "name": "John Smithee",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "87": {
+          "name": "FOUR PRICE",
+          "party": "R",
+          "share": 87.1,
+          "contested": true,
+          "source": "sos"
+        },
+        "88": {
+          "name": "Ken King",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "89": {
+          "name": "Candy Noble",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "90": {
+          "name": "Ramon Romero, Jr.",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "91": {
+          "name": "Stephanie Klick",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "92": {
+          "name": "SALMAN BHOJANI",
+          "party": "D",
+          "share": 58,
+          "contested": true,
+          "source": "sos"
+        },
+        "93": {
+          "name": "NATE SCHATZLINE",
+          "party": "R",
+          "share": 59.9,
+          "contested": true,
+          "source": "sos"
+        },
+        "94": {
+          "name": "TONY TINDERHOLT",
+          "party": "R",
+          "share": 56.6,
+          "contested": true,
+          "source": "sos"
+        },
+        "95": {
+          "name": "NICOLE COLLIER",
+          "party": "D",
+          "share": 74.9,
+          "contested": true,
+          "source": "sos"
+        },
+        "96": {
+          "name": "David Cook",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "97": {
+          "name": "CRAIG GOLDMAN",
+          "party": "R",
+          "share": 58.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "98": {
+          "name": "GIOVANNI CAPRIGLIONE",
+          "party": "R",
+          "share": 66.3,
+          "contested": true,
+          "source": "sos"
+        },
+        "99": {
+          "name": "CHARLIE GEREN",
+          "party": "R",
+          "share": 61.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "100": {
+          "name": "VENTON C. JONES",
+          "party": "D",
+          "share": 85.1,
+          "contested": true,
+          "source": "sos"
+        },
+        "101": {
+          "name": "Chris Turner",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "102": {
+          "name": "ANA-MARIA RAMOS",
+          "party": "D",
+          "share": 62.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "103": {
+          "name": "RAFAEL M. ANCHÍA",
+          "party": "D",
+          "share": 75.5,
+          "contested": true,
+          "source": "sos"
+        },
+        "104": {
+          "name": "Jessica González",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "105": {
+          "name": "TERRY MEZA",
+          "party": "D",
+          "share": 55.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "106": {
+          "name": "Jared Patterson",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "107": {
+          "name": "VICTORIA NEAVE CRIADO",
+          "party": "D",
+          "share": 72.9,
+          "contested": true,
+          "source": "sos"
+        },
+        "108": {
+          "name": "MORGAN MEYER",
+          "party": "R",
+          "share": 56.4,
+          "contested": true,
+          "source": "sos"
+        },
+        "109": {
+          "name": "Carl Sherman, Sr.",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "110": {
+          "name": "Toni Rose",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "111": {
+          "name": "YVONNE DAVIS",
+          "party": "D",
+          "share": 79.1,
+          "contested": true,
+          "source": "sos"
+        },
+        "112": {
+          "name": "ANGIE CHEN BUTTON",
+          "party": "R",
+          "share": 54.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "113": {
+          "name": "Rhetta Bowers",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "114": {
+          "name": "JOHN BRYANT",
+          "party": "D",
+          "share": 66,
+          "contested": true,
+          "source": "sos"
+        },
+        "115": {
+          "name": "JULIE JOHNSON",
+          "party": "D",
+          "share": 56.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "116": {
+          "name": "Trey Martinez Fischer",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "117": {
+          "name": "PHILIP CORTEZ",
+          "party": "D",
+          "share": 62.6,
+          "contested": true,
+          "source": "sos"
+        },
+        "118": {
+          "name": "JOHN LUJAN",
+          "party": "R",
+          "share": 51.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "119": {
+          "name": "ELIZABETH  \"LIZ\" CAMPOS",
+          "party": "D",
+          "share": 78,
+          "contested": true,
+          "source": "sos"
+        },
+        "120": {
+          "name": "BARBARA GERVIN-HAWKINS",
+          "party": "D",
+          "share": 67.5,
+          "contested": true,
+          "source": "sos"
+        },
+        "121": {
+          "name": "STEVE ALLISON",
+          "party": "R",
+          "share": 55,
+          "contested": true,
+          "source": "sos"
+        },
+        "122": {
+          "name": "MARK DORAZIO",
+          "party": "R",
+          "share": 56,
+          "contested": true,
+          "source": "sos"
+        },
+        "123": {
+          "name": "DIEGO BERNAL",
+          "party": "D",
+          "share": 66.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "124": {
+          "name": "JOSEY GARCIA",
+          "party": "D",
+          "share": 67,
+          "contested": true,
+          "source": "sos"
+        },
+        "125": {
+          "name": "RAY LOPEZ",
+          "party": "D",
+          "share": 62.4,
+          "contested": true,
+          "source": "sos"
+        },
+        "126": {
+          "name": "Sam Harless",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "127": {
+          "name": "Charles Cunningham",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "128": {
+          "name": "BRISCOE CAIN",
+          "party": "R",
+          "share": 70.5,
+          "contested": true,
+          "source": "sos"
+        },
+        "129": {
+          "name": "DENNIS PAUL",
+          "party": "R",
+          "share": 60.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "130": {
+          "name": "Tom Oliverson",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "131": {
+          "name": "ALMA A. ALLEN",
+          "party": "D",
+          "share": 80.5,
+          "contested": true,
+          "source": "sos"
+        },
+        "132": {
+          "name": "MIKE SCHOFIELD",
+          "party": "R",
+          "share": 59.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "133": {
+          "name": "MANO DEAYALA",
+          "party": "R",
+          "share": 61.4,
+          "contested": true,
+          "source": "sos"
+        },
+        "134": {
+          "name": "ANN JOHNSON",
+          "party": "D",
+          "share": 61.6,
+          "contested": true,
+          "source": "sos"
+        },
+        "135": {
+          "name": "JON ROSENTHAL",
+          "party": "D",
+          "share": 57.6,
+          "contested": true,
+          "source": "sos"
+        },
+        "136": {
+          "name": "JOHN H. BUCY III",
+          "party": "D",
+          "share": 61.3,
+          "contested": true,
+          "source": "sos"
+        },
+        "137": {
+          "name": "GENE WU",
+          "party": "D",
+          "share": 76,
+          "contested": true,
+          "source": "sos"
+        },
+        "138": {
+          "name": "LACEY HULL",
+          "party": "R",
+          "share": 57.1,
+          "contested": true,
+          "source": "sos"
+        },
+        "139": {
+          "name": "Jarvis Johnson",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "140": {
+          "name": "Armando Walle",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "141": {
+          "name": "Senfronia Thompson",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "142": {
+          "name": "Harold V. Dutton, Jr.",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "143": {
+          "name": "Ana Hernandez",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "144": {
+          "name": "Mary Ann Perez",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "145": {
+          "name": "CHRISTINA MORALES",
+          "party": "D",
+          "share": 71.3,
+          "contested": true,
+          "source": "sos"
+        },
+        "146": {
+          "name": "Shawn Thierry",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "147": {
+          "name": "Jolanda",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "lrl"
+        },
+        "148": {
+          "name": "PENNY MORALES SHAW",
+          "party": "D",
+          "share": 55.5,
+          "contested": true,
+          "source": "sos"
+        },
+        "149": {
+          "name": "HUBERT VO",
+          "party": "D",
+          "share": 59.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "150": {
+          "name": "VALOREE SWANSON",
+          "party": "R",
+          "share": 60.7,
+          "contested": true,
+          "source": "sos"
+        }
+      }
+    },
+    "2024": {
+      "election": "2024 NOVEMBER 5TH GENERAL ELECTION",
+      "archiveVersion": 1012,
+      "legislature": 89,
+      "totals": {
+        "D": 62,
+        "R": 88
+      },
+      "filledFromLrl": [],
+      "seats": {
+        "1": {
+          "name": "GARY VANDEAVER",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "2": {
+          "name": "BRENT A. MONEY",
+          "party": "R",
+          "share": 80.6,
+          "contested": true,
+          "source": "sos"
+        },
+        "3": {
+          "name": "CECIL BELL JR",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "4": {
+          "name": "KEITH BELL",
+          "party": "R",
+          "share": 69.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "5": {
+          "name": "COLE HEFNER",
+          "party": "R",
+          "share": 98.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "6": {
+          "name": "DANIEL ALDERS",
+          "party": "R",
+          "share": 71.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "7": {
+          "name": "JAY DEAN",
+          "party": "R",
+          "share": 74.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "8": {
+          "name": "CODY HARRIS",
+          "party": "R",
+          "share": 81.4,
+          "contested": true,
+          "source": "sos"
+        },
+        "9": {
+          "name": "TRENT ASHBY",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "10": {
+          "name": "BRIAN HARRISON",
+          "party": "R",
+          "share": 98.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "11": {
+          "name": "JOANNE SHOFNER",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "12": {
+          "name": "TREY WHARTON",
+          "party": "R",
+          "share": 76.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "13": {
+          "name": "ANGELIA ORR",
+          "party": "R",
+          "share": 76.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "14": {
+          "name": "PAUL DYSON",
+          "party": "R",
+          "share": 60.5,
+          "contested": true,
+          "source": "sos"
+        },
+        "15": {
+          "name": "STEVE TOTH",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "16": {
+          "name": "WILL METCALF",
+          "party": "R",
+          "share": 80.4,
+          "contested": true,
+          "source": "sos"
+        },
+        "17": {
+          "name": "STAN GERDES",
+          "party": "R",
+          "share": 66.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "18": {
+          "name": "JANIS HOLT",
+          "party": "R",
+          "share": 86.6,
+          "contested": true,
+          "source": "sos"
+        },
+        "19": {
+          "name": "ELLEN TROXCLAIR",
+          "party": "R",
+          "share": 70.9,
+          "contested": true,
+          "source": "sos"
+        },
+        "20": {
+          "name": "TERRY M. WILSON",
+          "party": "R",
+          "share": 59.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "21": {
+          "name": "DADE PHELAN",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "22": {
+          "name": "CHRISTIAN MANUEL",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "23": {
+          "name": "TERRI LEO WILSON",
+          "party": "R",
+          "share": 66.9,
+          "contested": true,
+          "source": "sos"
+        },
+        "24": {
+          "name": "GREG BONNEN",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "25": {
+          "name": "CODY THANE VASUT",
+          "party": "R",
+          "share": 61,
+          "contested": true,
+          "source": "sos"
+        },
+        "26": {
+          "name": "MATT MORGAN",
+          "party": "R",
+          "share": 59.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "27": {
+          "name": "RONALD REYNOLDS",
+          "party": "D",
+          "share": 69.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "28": {
+          "name": "GARY GATES",
+          "party": "R",
+          "share": 60.6,
+          "contested": true,
+          "source": "sos"
+        },
+        "29": {
+          "name": "JEFFREY BARRY",
+          "party": "R",
+          "share": 61.5,
+          "contested": true,
+          "source": "sos"
+        },
+        "30": {
+          "name": "AJ LOUDERBACK",
+          "party": "R",
+          "share": 77,
+          "contested": true,
+          "source": "sos"
+        },
+        "31": {
+          "name": "RYAN GUILLEN",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "32": {
+          "name": "TODD HUNTER",
+          "party": "R",
+          "share": 68.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "33": {
+          "name": "KATRINA PIERSON",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "34": {
+          "name": "DENISE VILLALOBOS",
+          "party": "R",
+          "share": 55.4,
+          "contested": true,
+          "source": "sos"
+        },
+        "35": {
+          "name": "OSCAR LONGORIA",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "36": {
+          "name": "SERGIO MUÑOZ JR",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "37": {
+          "name": "JANIE LOPEZ",
+          "party": "R",
+          "share": 55,
+          "contested": true,
+          "source": "sos"
+        },
+        "38": {
+          "name": "ERIN ELIZABETH GAMEZ",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "39": {
+          "name": "ARMANDO \"MANDO\" MARTINEZ",
+          "party": "D",
+          "share": 60.9,
+          "contested": true,
+          "source": "sos"
+        },
+        "40": {
+          "name": "TERRY CANALES",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "41": {
+          "name": "BOBBY GUERRA",
+          "party": "D",
+          "share": 53.5,
+          "contested": true,
+          "source": "sos"
+        },
+        "42": {
+          "name": "RICHARD PENA RAYMOND",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "43": {
+          "name": "J.M. LOZANO",
+          "party": "R",
+          "share": 66.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "44": {
+          "name": "ALAN SCHOOLCRAFT",
+          "party": "R",
+          "share": 65.1,
+          "contested": true,
+          "source": "sos"
+        },
+        "45": {
+          "name": "ERIN ZWIENER",
+          "party": "D",
+          "share": 56.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "46": {
+          "name": "SHERYL COLE",
+          "party": "D",
+          "share": 73.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "47": {
+          "name": "VIKKI GOODWIN",
+          "party": "D",
+          "share": 60.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "48": {
+          "name": "DONNA HOWARD",
+          "party": "D",
+          "share": 83,
+          "contested": true,
+          "source": "sos"
+        },
+        "49": {
+          "name": "GINA HINOJOSA",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "50": {
+          "name": "JAMES TALARICO",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "51": {
+          "name": "MARIA LUISA \"LULU\" FLORES",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "52": {
+          "name": "CAROLINE HARRIS DAVILA",
+          "party": "R",
+          "share": 56.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "53": {
+          "name": "WES VIRDELL",
+          "party": "R",
+          "share": 76.6,
+          "contested": true,
+          "source": "sos"
+        },
+        "54": {
+          "name": "BRAD BUCKLEY",
+          "party": "R",
+          "share": 61.1,
+          "contested": true,
+          "source": "sos"
+        },
+        "55": {
+          "name": "HILLARY HICKLAND",
+          "party": "R",
+          "share": 57.4,
+          "contested": true,
+          "source": "sos"
+        },
+        "56": {
+          "name": "PAT CURRY",
+          "party": "R",
+          "share": 68.6,
+          "contested": true,
+          "source": "sos"
+        },
+        "57": {
+          "name": "RICHARD HAYES",
+          "party": "R",
+          "share": 58.3,
+          "contested": true,
+          "source": "sos"
+        },
+        "58": {
+          "name": "HELEN KERWIN",
+          "party": "R",
+          "share": 82.1,
+          "contested": true,
+          "source": "sos"
+        },
+        "59": {
+          "name": "SHELBY SLAWSON",
+          "party": "R",
+          "share": 80.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "60": {
+          "name": "MIKE OLCOTT",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "61": {
+          "name": "KERESA RICHARDSON",
+          "party": "R",
+          "share": 59.6,
+          "contested": true,
+          "source": "sos"
+        },
+        "62": {
+          "name": "SHELLEY LUTHER",
+          "party": "R",
+          "share": 77.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "63": {
+          "name": "BEN BUMGARNER",
+          "party": "R",
+          "share": 55.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "64": {
+          "name": "ANDY HOPPER",
+          "party": "R",
+          "share": 63.1,
+          "contested": true,
+          "source": "sos"
+        },
+        "65": {
+          "name": "MITCH LITTLE",
+          "party": "R",
+          "share": 60.3,
+          "contested": true,
+          "source": "sos"
+        },
+        "66": {
+          "name": "MATT SHAHEEN",
+          "party": "R",
+          "share": 61.1,
+          "contested": true,
+          "source": "sos"
+        },
+        "67": {
+          "name": "JEFF LEACH",
+          "party": "R",
+          "share": 60.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "68": {
+          "name": "DAVID SPILLER",
+          "party": "R",
+          "share": 87.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "69": {
+          "name": "JAMES B FRANK",
+          "party": "R",
+          "share": 78.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "70": {
+          "name": "MIHAELA ELIZABETH PLESA",
+          "party": "D",
+          "share": 52.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "71": {
+          "name": "STAN LAMBERT",
+          "party": "R",
+          "share": 81,
+          "contested": true,
+          "source": "sos"
+        },
+        "72": {
+          "name": "DREW DARBY",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "73": {
+          "name": "CARRIE ISAAC",
+          "party": "R",
+          "share": 71.5,
+          "contested": true,
+          "source": "sos"
+        },
+        "74": {
+          "name": "EDDIE MORALES JR",
+          "party": "D",
+          "share": 51.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "75": {
+          "name": "MARY E. GONZALEZ",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "76": {
+          "name": "SULEMAN LALANI",
+          "party": "D",
+          "share": 56.5,
+          "contested": true,
+          "source": "sos"
+        },
+        "77": {
+          "name": "VINCENT \"VINCE\" PEREZ",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "78": {
+          "name": "JOE MOODY",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "79": {
+          "name": "CLAUDIA ORDAZ",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "80": {
+          "name": "DON MCLAUGHLIN JR",
+          "party": "R",
+          "share": 59.5,
+          "contested": true,
+          "source": "sos"
+        },
+        "81": {
+          "name": "BROOKS LANDGRAF",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "82": {
+          "name": "TOM CRADDICK",
+          "party": "R",
+          "share": 82.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "83": {
+          "name": "DUSTIN BURROWS",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "84": {
+          "name": "CARL H. TEPPER",
+          "party": "R",
+          "share": 64.1,
+          "contested": true,
+          "source": "sos"
+        },
+        "85": {
+          "name": "STAN KITZMAN",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "86": {
+          "name": "JOHN SMITHEE",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "87": {
+          "name": "CAROLINE FAIRLY",
+          "party": "R",
+          "share": 79.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "88": {
+          "name": "KEN KING",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "89": {
+          "name": "CANDY NOBLE",
+          "party": "R",
+          "share": 60.6,
+          "contested": true,
+          "source": "sos"
+        },
+        "90": {
+          "name": "RAMON ROMERO JR",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "91": {
+          "name": "DAVID LOWE",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "92": {
+          "name": "SALMAN BHOJANI",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "93": {
+          "name": "NATE SCHATZLINE",
+          "party": "R",
+          "share": 60.6,
+          "contested": true,
+          "source": "sos"
+        },
+        "94": {
+          "name": "TONY TINDERHOLT",
+          "party": "R",
+          "share": 55.6,
+          "contested": true,
+          "source": "sos"
+        },
+        "95": {
+          "name": "NICOLE COLLIER",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "96": {
+          "name": "DAVID COOK",
+          "party": "R",
+          "share": 57.4,
+          "contested": true,
+          "source": "sos"
+        },
+        "97": {
+          "name": "JOHN MCQUEENEY",
+          "party": "R",
+          "share": 58.1,
+          "contested": true,
+          "source": "sos"
+        },
+        "98": {
+          "name": "GIOVANNI CAPRIGLIONE",
+          "party": "R",
+          "share": 65.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "99": {
+          "name": "CHARLIE GEREN",
+          "party": "R",
+          "share": 62.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "100": {
+          "name": "VENTON JONES",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "101": {
+          "name": "CHRIS TURNER",
+          "party": "D",
+          "share": 64.9,
+          "contested": true,
+          "source": "sos"
+        },
+        "102": {
+          "name": "ANA-MARIA RAMOS",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "103": {
+          "name": "RAFAEL ANCHIA",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "104": {
+          "name": "JESSICA GONZALEZ",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "105": {
+          "name": "TERRY MEZA",
+          "party": "D",
+          "share": 54.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "106": {
+          "name": "JARED PATTERSON",
+          "party": "R",
+          "share": 60.6,
+          "contested": true,
+          "source": "sos"
+        },
+        "107": {
+          "name": "LINDA GARCIA",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "108": {
+          "name": "MORGAN MEYER",
+          "party": "R",
+          "share": 57.6,
+          "contested": true,
+          "source": "sos"
+        },
+        "109": {
+          "name": "AICHA DAVIS",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "110": {
+          "name": "TONI ROSE",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "111": {
+          "name": "YVONNE DAVIS",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "112": {
+          "name": "ANGIE CHEN BUTTON",
+          "party": "R",
+          "share": 53.9,
+          "contested": true,
+          "source": "sos"
+        },
+        "113": {
+          "name": "RHETTA ANDREWS BOWERS",
+          "party": "D",
+          "share": 56.6,
+          "contested": true,
+          "source": "sos"
+        },
+        "114": {
+          "name": "JOHN BRYANT",
+          "party": "D",
+          "share": 62.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "115": {
+          "name": "CASSANDRA HERNANDEZ",
+          "party": "D",
+          "share": 54.3,
+          "contested": true,
+          "source": "sos"
+        },
+        "116": {
+          "name": "TREY MARTINEZ FISCHER",
+          "party": "D",
+          "share": 66,
+          "contested": true,
+          "source": "sos"
+        },
+        "117": {
+          "name": "PHILIP CORTEZ",
+          "party": "D",
+          "share": 58,
+          "contested": true,
+          "source": "sos"
+        },
+        "118": {
+          "name": "JOHN LUJAN III",
+          "party": "R",
+          "share": 51.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "119": {
+          "name": "ELIZABETH  \"LIZ\" CAMPOS",
+          "party": "D",
+          "share": 63.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "120": {
+          "name": "BARBARA GERVIN-HAWKINS",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "121": {
+          "name": "MARC LAHOOD",
+          "party": "R",
+          "share": 52.5,
+          "contested": true,
+          "source": "sos"
+        },
+        "122": {
+          "name": "MARK DORAZIO",
+          "party": "R",
+          "share": 58.1,
+          "contested": true,
+          "source": "sos"
+        },
+        "123": {
+          "name": "DIEGO BERNAL",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "124": {
+          "name": "JOSEY GARCIA",
+          "party": "D",
+          "share": 61.5,
+          "contested": true,
+          "source": "sos"
+        },
+        "125": {
+          "name": "RAY LOPEZ",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "126": {
+          "name": "E. SAM HARLESS",
+          "party": "R",
+          "share": 99,
+          "contested": true,
+          "source": "sos"
+        },
+        "127": {
+          "name": "CHARLES CUNNINGHAM",
+          "party": "R",
+          "share": 60.5,
+          "contested": true,
+          "source": "sos"
+        },
+        "128": {
+          "name": "BRISCOE CAIN",
+          "party": "R",
+          "share": 68.2,
+          "contested": true,
+          "source": "sos"
+        },
+        "129": {
+          "name": "DENNIS PAUL",
+          "party": "R",
+          "share": 60.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "130": {
+          "name": "TOM OLIVERSON",
+          "party": "R",
+          "share": 68.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "131": {
+          "name": "ALMA A. ALLEN",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "132": {
+          "name": "MIKE SCHOFIELD",
+          "party": "R",
+          "share": 58.8,
+          "contested": true,
+          "source": "sos"
+        },
+        "133": {
+          "name": "MANO DEAYALA",
+          "party": "R",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "134": {
+          "name": "ANN JOHNSON",
+          "party": "D",
+          "share": 61.3,
+          "contested": true,
+          "source": "sos"
+        },
+        "135": {
+          "name": "JON E. ROSENTHAL",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "136": {
+          "name": "JOHN H. BUCY III",
+          "party": "D",
+          "share": 62,
+          "contested": true,
+          "source": "sos"
+        },
+        "137": {
+          "name": "GENE WU",
+          "party": "D",
+          "share": 76.3,
+          "contested": true,
+          "source": "sos"
+        },
+        "138": {
+          "name": "LACEY HULL",
+          "party": "R",
+          "share": 57,
+          "contested": true,
+          "source": "sos"
+        },
+        "139": {
+          "name": "CHARLENE WARD JOHNSON",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "140": {
+          "name": "ARMANDO LUCIO WALLE",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "141": {
+          "name": "SENFRONIA THOMPSON",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "142": {
+          "name": "HAROLD V. DUTTON JR",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "143": {
+          "name": "ANA HERNANDEZ",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "144": {
+          "name": "MARY ANN PEREZ",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "145": {
+          "name": "CHRISTINA MORALES",
+          "party": "D",
+          "share": null,
+          "contested": false,
+          "source": "sos"
+        },
+        "146": {
+          "name": "LAUREN ASHLEY SIMMONS",
+          "party": "D",
+          "share": 77.7,
+          "contested": true,
+          "source": "sos"
+        },
+        "147": {
+          "name": "JOLANDA  JONES",
+          "party": "D",
+          "share": 74.5,
+          "contested": true,
+          "source": "sos"
+        },
+        "148": {
+          "name": "PENNY MORALES SHAW",
+          "party": "D",
+          "share": 54.9,
+          "contested": true,
+          "source": "sos"
+        },
+        "149": {
+          "name": "HUBERT VO",
+          "party": "D",
+          "share": 57,
+          "contested": true,
+          "source": "sos"
+        },
+        "150": {
+          "name": "VALOREE SWANSON",
+          "party": "R",
+          "share": 59.9,
+          "contested": true,
+          "source": "sos"
+        }
+      }
+    }
+  }
+}

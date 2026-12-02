@@ -35,7 +35,7 @@ const PUB = join(ROOT, 'public');
 // Pages first, from the current inputs, so the cards are lifted from exactly
 // what will ship. They are built again at the end to point at the new images.
 const buildPages = () => {
-  for (const s of ['build_bill_pages.mjs', 'build_charts.mjs', 'build_district_pages.mjs']) {
+  for (const s of ['build_bill_pages.mjs', 'build_charts.mjs', 'build_district_pages.mjs', 'build_seats_page.mjs']) {
     execFileSync(process.execPath, [join(ROOT, 'scripts', s)], { stdio: 'inherit' });
   }
 };
@@ -198,6 +198,37 @@ const composeDistrict = (url) => ({
   },
 });
 
+// /seats: the two maps side by side, 2024 then 2026, each under its own
+// heading, with the page's legend. Title and subtitle are the page's section
+// heading and its 2026 sentence, so the card says nothing the page does not.
+const SEATS_CSS = `
+.card-og.seats h1{font-size:40px;margin-bottom:4px}
+.card-og.seats .sub{font-size:20px;margin:0 0 8px}
+.card-og.seats .pair{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card-og.seats .pair figure{margin:0;display:flex;flex-direction:column;min-height:0}
+.card-og.seats .pair p{margin:0 0 4px;font-size:19px;font-weight:600}
+.card-og.seats .pair svg{flex:1;min-height:0;width:100%;height:100%}
+.card-og.seats .foot .legend{display:flex;gap:18px;padding:0;list-style:none}
+`;
+const composeSeats = (url) => ({
+  args: { url },
+  fn: ({ url, css }) => {
+    const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+    const fig = (y) => {
+      const h = document.getElementById(`m${y}`);
+      const svg = h.nextElementSibling.querySelector('svg').outerHTML;
+      return `<figure><p>${h.textContent}</p><div class="chart" style="flex:1;min-height:0;display:flex">${svg}</div></figure>`;
+    };
+    const sub = document.getElementById('m2026').parentElement.querySelector('#m2026 ~ p:not(.small)')?.textContent ?? '';
+    const c = document.createElement('div');
+    c.className = 'card-og seats';
+    c.innerHTML = `<h1>${document.getElementById('before-after').textContent}</h1><p class="sub">${sub}</p>`
+      + `<div class="pair">${fig(2024)}${fig(2026)}</div>`
+      + `<div class="foot">${document.querySelector('ul.legend').outerHTML}<span class="url">${url}</span></div>`;
+    document.body.appendChild(c);
+  },
+});
+
 mkdirSync(join(PUB, 'share'), { recursive: true });
 mkdirSync(join(PUB, 'charts', 'img'), { recursive: true });
 
@@ -209,6 +240,11 @@ for (const lang of ['en', 'es']) {
   }
   const cpath = lang === 'es' ? '/graficas/' : '/charts/';
   await card(cpath, join(PUB, 'share', `charts-${lang}.png`), composeCharts(`rightnleft.com${cpath.replace(/\/$/, '')}`));
+  // Only once build_seats_page.mjs has written the page, i.e. after the canvass.
+  const spath = lang === 'es' ? '/escanos/' : '/seats/';
+  if (existsSync(join(PUB, spath, 'index.html'))) {
+    await card(spath, join(PUB, 'share', `seats-${lang}.png`), composeSeats(`rightnleft.com${spath.replace(/\/$/, '')}`), CARD_CSS + SEATS_CSS);
+  }
 }
 
 // 298 district cards, six at a time. Only the districts that have a page: the
