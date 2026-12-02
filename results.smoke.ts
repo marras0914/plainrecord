@@ -51,5 +51,25 @@ if (canvassed) {
   check(showsWinner.length === 0, 'before the canvass, no district page shows a winner', showsWinner.length ? showsWinner[0].path : `${pages.length} pages keep the ballot`);
 }
 
+// The seat maps (build_seats_page.mjs) follow the same rule: no page, data file
+// or share card before the canvass, all of them after it.
+const seatFiles = ['public/seats/index.html', 'public/escanos/index.html', 'public/data/house_seats.json'];
+const present = seatFiles.filter((p) => existsSync(p));
+if (canvassed) {
+  check(present.length === seatFiles.length, 'after the canvass, the seat maps and their data file exist', `${present.length} of ${seatFiles.length}`);
+} else {
+  check(present.length === 0, 'before the canvass, no seat-map page or data file exists', present.join(', ') || 'none');
+  const cards = ['public/share/seats-en.png', 'public/share/seats-es.png'].filter((p) => existsSync(p));
+  check(cards.length === 0, 'before the canvass, no seat-map share card exists', cards.join(', ') || 'none');
+}
+
+const history = JSON.parse(readFileSync('data/house_seats_history.json', 'utf8'));
+for (const [y, want] of [['2022', { D: 64, R: 86 }], ['2024', { D: 62, R: 88 }]] as const) {
+  const t = { D: 0, R: 0 } as Record<string, number>;
+  for (const s of Object.values(history.years[y].seats) as { party: string }[]) t[s.party] = (t[s.party] ?? 0) + 1;
+  check(t.D === want.D && t.R === want.R && Object.keys(history.years[y].seats).length === 150,
+    `${y} seats match the Legislative Reference Library's first-day count`, `${t.D} D / ${t.R} R`);
+}
+
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

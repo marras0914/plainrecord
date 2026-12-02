@@ -40,6 +40,11 @@ export const CARD_INPUTS = [
   'scripts/build_district_pages.mjs',
   'data/ballot_2026_house.json',
   'data/district_places_2020.json',
+  // Who won (2 Dec 2026): the district cards lift that block once canvassed,
+  // and the seat-map card is drawn from these.
+  'data/results_2026_house.json',
+  'data/house_seats_history.json',
+  'scripts/build_seats_page.mjs',
 ];
 
 export function inputsHash() {
@@ -72,3 +77,4 @@ export const billCard = (slug, lang) => `${SITE}/share/bill-${slug}-${lang}.png`
 export const chartsCard = (lang) => `${SITE}/share/charts-${lang}.png`;
 export const districtCard = (d, lang) => `${SITE}/share/district-${d}-${lang}.png`;
 export const chartDownload = (id, lang) => `/charts/img/${id}-${lang}.png`;
+export const seatsCard = (lang) => `${SITE}/share/seats-${lang}.png`;

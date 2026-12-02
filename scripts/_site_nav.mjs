@@ -78,7 +78,7 @@ const NAV = Object.fromEntries(['en', 'es'].map((L) => [L, [
 /** Which space a page belongs to, from its own URL. The front page belongs to none. */
 export function sectionOf(canonical) {
   const path = canonical.replace(SITE, '') || '/';
-  if (/^\/(policy|politica|quiz|districts|distritos|district|distrito|bills|proyectos|bill|proyecto|race|contienda|charts|graficas)(\/|$)/.test(path)) return 'policy';
+  if (/^\/(policy|politica|quiz|districts|distritos|district|distrito|bills|proyectos|bill|proyecto|race|contienda|charts|graficas|seats|escanos)(\/|$)/.test(path)) return 'policy';
   if (/^\/es\/cuestionario(\/|$)/.test(path)) return 'policy';
   if (/^\/(faith|fe)(\/|$)/.test(path)) return 'religion';
   if (/^\/(economy|economia)(\/|$)/.test(path)) return 'economics';

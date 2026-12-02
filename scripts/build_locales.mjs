@@ -535,7 +535,7 @@ say(missingKeys.size === 0, 'every data-i18n key exists in copy.json',
   // The two district indexes. They are hubs rather than leaves: before they
   // existed every district page had exactly one crawlable inbound link, its own
   // translation, so the whole set was unreachable except through the sitemap.
-  for (const dir of ['districts', 'distritos', 'bills', 'proyectos', POLICY_PATH.en.slice(1), POLICY_PATH.es.slice(1), 'economy', 'economia', 'economy/explore', 'economia/explorar', 'economy/methodology', 'economia/metodologia', ...Object.keys(FAITH_LABELS).map((p) => p.slice(1)), 'open-data', 'classroom', 'maestros', 'about', 'acerca', 'charts', 'graficas']) {
+  for (const dir of ['districts', 'distritos', 'bills', 'proyectos', POLICY_PATH.en.slice(1), POLICY_PATH.es.slice(1), 'economy', 'economia', 'economy/explore', 'economia/explorar', 'economy/methodology', 'economia/metodologia', ...Object.keys(FAITH_LABELS).map((p) => p.slice(1)), 'open-data', 'classroom', 'maestros', 'about', 'acerca', 'seats', 'escanos', 'charts', 'graficas']) {
     const shipped = await access(resolve(DIST, `${dir}/index.html`)).then(() => true, () => false);
     if (shipped) docs.push({ loc: `${SITE}/${dir}`, priority: '0.9' });
   }
@@ -665,6 +665,8 @@ say(missingKeys.size === 0, 'every data-i18n key exists in copy.json',
     if (path === '/classroom') return 'Free classroom worksheet for Texas Government, in English';
     if (path === '/maestros') return 'Free classroom worksheet for Texas Government, in Spanish';
     if (path === '/about') return 'Why use this site: what it offers a Texas voter, how to check it, and who made it, in English';
+    if (path === '/seats') return 'Maps of who won each Texas House seat in 2022, 2024 and 2026, and every seat that changed party, in English';
+    if (path === '/escanos') return 'Maps of who won each Texas House seat in 2022, 2024 and 2026, and every seat that changed party, in Spanish';
     if (path === '/acerca') return 'Why use this site: what it offers a Texas voter, how to check it, and who made it, in Spanish';
     if (path === '/bills') return 'Index of the seven headline bills, in English';
     if (path === '/proyectos') return 'Index of the seven headline bills, in Spanish';
