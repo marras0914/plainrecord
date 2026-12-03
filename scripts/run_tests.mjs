@@ -28,6 +28,7 @@ const SUITES = [
   'page_dates.smoke.ts',
   'theme_toggle.smoke.ts',
   'descriptions.smoke.ts',
+  'share_tags.smoke.ts',
   'results.smoke.ts',
   'valence.smoke.ts',
   'econ_control.smoke.ts',

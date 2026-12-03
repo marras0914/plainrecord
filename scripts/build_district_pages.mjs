@@ -754,6 +754,7 @@ for (const lang of ['en', 'es']) {
   const html = document_({
     lang, title: c.indexTitle, docTitle: c.indexDocTitle, siteName: c.siteName, desc: c.indexDesc,
     canonical, altHref, altLabel: c.langSwitch, otherLang: c.other,
+    ogImage: `${SITE}/${lang === 'es' ? 'og.es.png' : 'og.png'}`,
     faces, kicker: c.kicker, body, scripts: ['/js/zip-lookup.js'],
     jsonld: {
       '@context': 'https://schema.org', '@type': 'CollectionPage',
