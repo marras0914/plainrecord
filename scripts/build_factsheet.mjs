@@ -354,6 +354,12 @@ const pageFor = (L, qrSvg) => `<!doctype html>
 <meta property="og:description" content="${esc(L.meta)}">
 <meta property="og:url" content="${L.canonical}">
 <meta property="og:image" content="${SITE}/${L.lang === 'es' ? 'og.es.png' : 'og.png'}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="${esc(L.title)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="${esc(L.title)}">
 <meta property="og:locale" content="${L.lang === 'es' ? 'es_US' : 'en_US'}">
 <meta property="og:type" content="article">
 <script type="application/ld+json">${jsonldFor(L)}</script>

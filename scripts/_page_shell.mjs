@@ -295,10 +295,23 @@ export const sheetLine = (lang) => (lang === 'es'
  * results show about 60 characters, and a page whose h1 is already long lost
  * its tail to " | The Purple Strip". og:title keeps the h1 wording either way.
  */
-export function document_({ lang, title, docTitle, siteName, desc, canonical, altHref, altLabel, otherLang, ogImage, jsonld, faces, kicker, body, scripts = [], head = '' }) {
+/*
+ * The share card is also the page's image for search (3 Dec 2026: no page's
+ * JSON-LD named one). A single node gets `image`; an @graph is left alone,
+ * since which node the card belongs to is the builder's call.
+ */
+function withImage(ld, image) {
+  if (!image || ld['@graph'] || ld.image) return ld;
+  return { ...ld, image };
+}
+
+export function document_({ lang, title, docTitle, siteName, desc, canonical, altHref, altLabel, otherLang, ogImage, ogAlt, jsonld, faces, kicker, body, scripts = [], head = '' }) {
   // A string here gets stringified again and ships as one quoted string, which
   // Google rejects as 'Invalid top level element'. /districts did exactly that.
   if (typeof jsonld !== 'object' || jsonld === null) throw new Error('document_: jsonld must be an object, got ' + typeof jsonld);
+  // /districts and /distritos shipped og:image="undefined" until 3 Dec 2026,
+  // so a shared link to the lookup showed no picture.
+  if (!/^https:\/\/\S+\.png$/.test(ogImage ?? '')) throw new Error(`document_: ogImage for ${canonical} must be an absolute .png URL, got ${ogImage}`);
   // Search results show about 160 characters of a description and cut the
   // rest. On 25 Nov 2026, 56 pages ran past it, the longest to 306.
   if ([...desc].length > DESC_MAX) throw new Error(`document_: description for ${canonical} is ${[...desc].length} characters, over ${DESC_MAX}: ${desc}`);
@@ -319,14 +332,17 @@ ${otherLang ? `<link rel="alternate" hreflang="${lang}" href="${canonical}">
 <meta property="og:image" content="${ogImage}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="${esc(ogAlt ?? title)}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="${esc(ogAlt ?? title)}">
 ${ICON_LINKS}${head ? `\n${head}` : ''}
 <script src="/js/theme.js"></script>
 ${ANALYTICS}
 <link rel="preload" href="/fonts/lexend-latin-300-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/newsreader-latin-400-600.woff2" as="font" type="font/woff2" crossorigin>
 <style>${css(faces)}</style>
-<script type="application/ld+json">${JSON.stringify(jsonld)}</script>
+<script type="application/ld+json">${JSON.stringify(withImage(jsonld, ogImage))}</script>
 ${scripts.map((s) => `<script src="${s}" defer></script>\n`).join('')}</head>
 <body>
 <main>
